@@ -75,5 +75,12 @@
     "sha256": "ab0ef893de2d5f0e2c2eb14839e2fef15b76946ee1d0c1d191a21ade29bdd39f",
     "signer": "3c7cd35c523ba1f60749272b76dc7e7afc6325a810effc308df9d2c9ada6d7a1",
     "tag": "v0.27.0"
+  },
+  "org.foss.photoeditor": {
+    "asset": "app-default-preview.apk",
+    "project": "photo-editor",
+    "sha256": "a27f5c7e0d2ac2a67e1c94c9e7ebf8657ff7e48c1c25cff318564c6b10a6e82e",
+    "signer": "17a8b47822375586424f8d652685fbfb5cc15066dea224021f8df20195507a78",
+    "tag": "v1.30.0"
   }
 }

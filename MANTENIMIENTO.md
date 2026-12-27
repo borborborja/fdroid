@@ -11,7 +11,7 @@ Guarda una copia privada y cifrada de la configuración y del almacén de firma.
 
 ## Comprobar nuevas versiones
 
-Con GitHub CLI autenticado, ejecuta `python3 tools/review.py`. Verás las nuevas versiones estables y los APK disponibles de los proyectos ya registrados. La revisión es de solo lectura. Por ejemplo, Grabadora conserva la versión 1.3.0 porque su versión 1.3.1 incluye un APK de depuración.
+Con GitHub CLI autenticado, ejecuta `python3 tools/review.py`. Verás las nuevas versiones estables y los APK disponibles de los proyectos registrados y de los repositorios públicos de la cuenta que todavía faltan. Para decidir si una variante es instalable, revisa su firma y el manifiesto, incluso si se llama `preview`. La revisión es de solo lectura. Por ejemplo, Grabadora conserva la versión 1.3.0 porque su versión 1.3.1 incluye un APK de depuración.
 
 El comando de firma busca `config.yml` y el almacén original fuera de Git en `~/.local/share/fdroid/borborborja/`. La carpeta `cache/` solo contiene copias de los APK públicos. Instala las dependencias con `python3 -m pip install -r requirements.txt` en un entorno virtual y añade `apksigner` y `aapt` al PATH.
 

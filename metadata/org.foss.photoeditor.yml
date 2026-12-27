@@ -1,0 +1,15 @@
+Categories:
+- Graphics
+License: Apache-2.0
+SourceCode: https://github.com/borborborja/photo-editor
+IssueTracker: https://github.com/borborborja/photo-editor/issues
+Changelog: https://github.com/borborborja/photo-editor/releases
+Name: Photo Editor
+Summary: Edita fotografías con filtros y ajustes de luz y color. Requiere Android
+  11 y ARM64.
+Description: Recorta y ajusta tus fotos en Android. Esta versión para procesadores
+  ARM64 requiere Android 11 o posterior.
+CurrentVersion: 1.30.0
+CurrentVersionCode: 163
+AllowedAPKSigningKeys:
+- 17a8b47822375586424f8d652685fbfb5cc15066dea224021f8df20195507a78
