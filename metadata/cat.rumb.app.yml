@@ -7,7 +7,9 @@ Changelog: https://github.com/borborborja/rumb/releases
 Name: Rumb
 Summary: Graba rutas GPS y consulta mapas sin conexión al caminar o pedalear.
 Description: Graba rutas GPS y consulta mapas sin conexión al caminar o pedalear.
+  La versión de Wear OS 3 o posterior registra tus actividades desde el reloj y permite
+  enviarlas al móvil.
 CurrentVersion: 1.91.0
-CurrentVersionCode: 176
+CurrentVersionCode: 1000176
 AllowedAPKSigningKeys:
 - ae63a9d06c558a74e039bb5b1c86b0b14ccc684e9c57cbaad971696ae23eb4fd

@@ -10,15 +10,83 @@ from urllib.parse import quote
 
 ROOT = Path(__file__).resolve().parents[1]
 APPS = json.loads((ROOT / "apps.json").read_text())
-
-
-WATCH = json.loads((ROOT / "wear/apps.json").read_text())
+WATCH = {pkg: app["wear"] for pkg, app in APPS.items() if "wear" in app}
 
 
 def slot(record):
     """Clave de propuesta separada del identificador Android real."""
     pkg = record["package"]
     return "wear:" + pkg if record["device"] == "Wear OS" and pkg in WATCH else pkg
+
+
+def variants(package, app):
+    """Un APK principal y, solo si comparte paquete, otro para el reloj."""
+    if "wear" not in app:
+        return (app,)
+    watch = app["wear"]
+    if (app.get("device", "Móvil") != "Móvil" or watch.get("device") != "Wear OS"
+            or watch["project"] != app["project"] or watch["signer"] != app["signer"]
+            or watch["sha256"] == app["sha256"]):
+        raise ValueError(f"Variante de reloj incorrecta en {package}")
+    return app, watch
+
+
+def apk_name(package, code, secondary):
+    # Dos APK de la misma versión pueden compartir incluso el versionCode (Haul).
+    if not valid_ref(package) or type(code) is not int or code <= 0:
+        raise ValueError(f"Nombre o código incorrecto en {package}")
+    suffix = "_wear" if secondary else ""
+    return f"{package}_{code}{suffix}.apk"
+
+
+def version_by_device(entry, watch):
+    """Identifica la variante por las funciones requeridas, sin depender del orden."""
+    matches = []
+    for version in entry["versions"].values():
+        features = version["manifest"].get("features", [])
+        required = any(f["name"] == "android.hardware.type.watch" and f.get("required", True)
+                       for f in features)
+        if required == watch:
+            matches.append(version)
+    if len(matches) > 1:
+        raise ValueError("Hay más de una versión para el mismo dispositivo")
+    return matches[0] if matches else None
+
+
+def checked_versions(package, app, entry):
+    """Devuelve las versiones aprobadas en orden principal, reloj."""
+    records = variants(package, app)
+    if len(entry["versions"]) != len(records):
+        raise ValueError(f"Faltan o sobran variantes de {package}")
+    result = []
+    for i, record in enumerate(records):
+        version = version_by_device(entry, record.get("device") == "Wear OS")
+        if not version or version.get("releaseChannels"):
+            raise ValueError(f"Falta una versión estable de {package}")
+        file, manifest = version["file"], version["manifest"]
+        if manifest["signer"]["sha256"] != [record["signer"]]:
+            raise ValueError(f"Certificado diferente en {package}")
+        if file["sha256"] != record["sha256"] or entry["versions"].get(file["sha256"]) != version:
+            raise ValueError(f"El índice y el manifiesto difieren en {package}")
+        if file["name"] != "/" + apk_name(package, manifest["versionCode"], i != 0):
+            raise ValueError(f"Nombre de APK inválido en {package}")
+        result.append((record, version))
+    return result
+
+
+def check_v1(package, packages, checked):
+    """Los dos formatos deben ofrecer los mismos APK y requisitos de reloj."""
+    versions = packages[package]
+    if len(versions) != len(checked):
+        raise ValueError(f"Número de APK incorrecto en el índice v1 de {package}")
+    by_name = {v["apkName"]: v for v in versions}
+    for record, version in checked:
+        old = by_name.get(version["file"]["name"][1:])
+        if (not old or old["hash"] != record["sha256"] or old["signer"] != record["signer"]
+                or old["versionCode"] != version["manifest"]["versionCode"]
+                or ("android.hardware.type.watch" in old.get("features", []))
+                != (record.get("device") == "Wear OS")):
+            raise ValueError(f"El índice v1 difiere del v2 en {package}")
 
 
 def sha256(file):
@@ -60,19 +128,8 @@ def assemble(folder, apps=APPS):
         raise ValueError("Firma de nuevo el catálogo tras cambiar apps.json")
 
     def get_apk(package):
-        versions = index["packages"][package]["versions"]
-        if len(versions) != 1:
-            raise ValueError(f"Se esperaba una versión de {package}")
-        version = next(iter(versions.values()))
-        file = version["file"]
-        if file["sha256"] != apps[package]["sha256"]:
-            raise ValueError(f"El índice y el manifiesto difieren en {package}")
-        if apps[package]["signer"] not in version["manifest"]["signer"]["sha256"]:
-            raise ValueError(f"Certificado diferente en {package}")
-        path = file["name"]
-        if not re.fullmatch("/" + re.escape(package) + r"_[0-9]+\.apk", path):
-            raise ValueError(f"Nombre de APK inválido en {package}")
-        acquire(package, repo / path[1:], record=apps[package])
+        for record, version in checked_versions(package, apps[package], index["packages"][package]):
+            acquire(package, repo / version["file"]["name"][1:], record=record)
 
     with ThreadPoolExecutor(4) as pool:
         list(pool.map(get_apk, apps))
@@ -83,4 +140,5 @@ if __name__ == "__main__":
     parser.add_argument("site", type=Path)
     site = parser.parse_args().site
     assemble(site)
-    assemble(site / "wear", WATCH)
+    # Mantener operativa la fuente anterior durante la comprobación de la migración.
+    assemble(site / "wear", json.loads((ROOT / "wear/apps.json").read_text()))

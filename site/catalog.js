@@ -16,6 +16,15 @@ query.addEventListener('input', () => {
   document.querySelector('#none').hidden = count > 0
 })
 
+// Un enlace de la ayuda puede apuntar a una ficha oculta por la búsqueda.
+document.querySelectorAll('.migration a').forEach(link => {
+  link.addEventListener('click', () => {
+    if (!document.getElementById(link.hash.slice(1))?.hidden) return
+    query.value = ''
+    query.dispatchEvent(new Event('input'))
+  })
+})
+
 copy.hidden = false
 copy.addEventListener('click', async () => {
   try {

@@ -14,7 +14,7 @@
 <section class="hero">
 <div>
 <h1>Mis apps para Android</h1>
-<p>Abre este enlace en F-Droid y pulsa <strong>Añadir repositorio</strong>. Desde el ordenador, escanea el código QR con el móvil.</p>
+<p>Un catálogo para móvil, Wear OS y Android TV. Abre el enlace o escanea el código QR y pulsa <strong>Añadir repositorio</strong> en F-Droid.</p>
 <div class="actions"><a class="install" href="fdroidrepos://@@SHARE@@">Añadir a F-Droid <span aria-hidden="true">↗</span></a><button type="button" id="copy" hidden>Copiar enlace</button></div>
 <details><summary>Dirección y huella SHA-256</summary>
 <label for="address">Enlace con la huella incluida</label><input id="address" value="https://@@SHARE@@" readonly>
@@ -24,7 +24,8 @@
 </div>
 <a class="qr" href="./qr.png"><img src="./qr.png" width="180" height="180" alt="Ampliar el código QR para añadir el repositorio en F-Droid"></a>
 </section>
-<p class="watch-link"><a href="./wear/">Ver aplicaciones para Wear OS ↗</a></p>
+<details class="migration"><summary>¿Ya usabas el catálogo de Wear OS?</summary>
+<p>Añade <strong>Borja · Apps</strong> si todavía no lo tienes, actualiza el índice y elimina la fuente <strong>Borja · Wear OS</strong>. Tus aplicaciones seguirán instaladas. En <a href="#com.bor_devs.shoplist">Haul</a> y <a href="#cat.rumb.app">Rumb</a> puedes elegir el APK de móvil o de reloj.</p></details>
 <div class="tools"><h2>Aplicaciones <span id="amount">@@TOTAL@@</span></h2><input id="query" type="search" aria-label="Buscar aplicaciones" placeholder="Buscar por nombre o función" hidden></div>
 <ul>@@CARDS@@</ul>
 <p id="none" hidden role="status">No hay coincidencias. Prueba con otra palabra.</p>
