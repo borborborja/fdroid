@@ -75,6 +75,16 @@ class WatchChannel(unittest.TestCase):
         self.assertNotIn("org.fweardroid.wear", WATCH)
         self.assertEqual(slot(dict(package="org.fweardroid.wear",device="Wear OS")), "org.fweardroid.wear")
 
+    def test_only_the_main_catalog_is_published(self):
+        indexes = list((ROOT / "site").rglob("entry.jar"))
+        self.assertEqual(indexes, [ROOT / "site/repo/entry.jar"])
+        self.assertEqual(list((ROOT / "site").rglob("qr.png")), [ROOT / "site/qr.png"])
+        page = (ROOT / "site/index.html").read_text()
+        self.assertNotIn('href="./wear/', page)
+        for pkg in WATCH:
+            for _, version in checked_versions(pkg, APPS[pkg], review.CATALOG[pkg]):
+                self.assertIn('href="repo' + version["file"]["name"] + '"', page)
+
     def test_update_one_or_both_in_either_order(self):
         old = deepcopy(APPS[self.pkg])
         wear = dict(self.watch, package=self.pkg, sha256="a"*64, device="Wear OS")

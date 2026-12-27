@@ -20,11 +20,6 @@ def check_apk(package, record, apk, previous):
     if details["device"] != record.get("device", "Móvil"):
         raise ValueError(f"El APK no corresponde al dispositivo esperado en {package}")
     old = version_by_device(previous[package], watch) if package in previous else None
-    if old is None and watch and (ROOT / "site/wear/repo/index-v2.json").exists():
-        # Solo para comprobar el primer traslado desde el índice firmado anterior.
-        legacy = json.loads((ROOT / "site/wear/repo/index-v2.json").read_text())["packages"]
-        if package in legacy:
-            old = version_by_device(legacy[package], True)
     if old:
         manifest = old["manifest"]
         if manifest["signer"]["sha256"] != [record["signer"]] or details["code"] < manifest["versionCode"]:

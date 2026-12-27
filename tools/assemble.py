@@ -140,5 +140,3 @@ if __name__ == "__main__":
     parser.add_argument("site", type=Path)
     site = parser.parse_args().site
     assemble(site)
-    # Mantener operativa la fuente anterior durante la comprobación de la migración.
-    assemble(site / "wear", json.loads((ROOT / "wear/apps.json").read_text()))
