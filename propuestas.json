@@ -1,0 +1,58 @@
+{
+  "com.bor_devs.shoplist": {
+    "abi": "arm64-v8a armeabi-v7a x86 x86_64",
+    "asset": "Haul-v1.15.0.apk",
+    "code": 11500,
+    "device": "Móvil",
+    "package": "com.bor_devs.shoplist",
+    "project": "haul",
+    "sdk": 24,
+    "sha256": "cb2d2a860f28310e45252241adaff54265475841285c3ec4deaa9d17e978b797",
+    "signer": "5a57168c2c24413310aa1156b9545e0b3dcdc58a38fd7569aa2a2244b23914f3",
+    "tag": "v1.15.0",
+    "title": "Haul",
+    "version": "1.15.0"
+  },
+  "org.fweardroid.phone": {
+    "abi": "arm64-v8a armeabi-v7a x86 x86_64",
+    "asset": "NexoDroid-0.1.5-phone.apk",
+    "code": 7,
+    "device": "Móvil",
+    "package": "org.fweardroid.phone",
+    "project": "NexoDroid",
+    "sdk": 26,
+    "sha256": "97bcd3174659e29bec02fcfc0cc5960537bb2c0f640f31eaabe89b2f1431d64b",
+    "signer": "308917e09425ac73ab08152157820373b88ec11d793aa0dc1cf3747fffc5b62b",
+    "tag": "v0.1.5",
+    "title": "NexoDroid",
+    "version": "0.1.5"
+  },
+  "org.fweardroid.tv": {
+    "abi": "arm64-v8a armeabi-v7a x86 x86_64",
+    "asset": "NexoDroid-0.1.5-tv.apk",
+    "code": 7,
+    "device": "Android TV",
+    "package": "org.fweardroid.tv",
+    "project": "NexoDroid",
+    "sdk": 26,
+    "sha256": "915653754fdb1bb16d517580956e7dccc17e2ce600af36ba9ac8e8f9c588d578",
+    "signer": "308917e09425ac73ab08152157820373b88ec11d793aa0dc1cf3747fffc5b62b",
+    "tag": "v0.1.5",
+    "title": "NexoDroid",
+    "version": "0.1.5"
+  },
+  "org.fweardroid.wear": {
+    "abi": "arm64-v8a armeabi-v7a x86 x86_64",
+    "asset": "NexoDroid-0.1.5-wear.apk",
+    "code": 7,
+    "device": "Wear OS",
+    "package": "org.fweardroid.wear",
+    "project": "NexoDroid",
+    "sdk": 28,
+    "sha256": "09e1a81a42a6044b3374ceb68df559acccb9770cdf37b435e7cb7c92c329ba6b",
+    "signer": "308917e09425ac73ab08152157820373b88ec11d793aa0dc1cf3747fffc5b62b",
+    "tag": "v0.1.5",
+    "title": "NexoDroid",
+    "version": "0.1.5"
+  }
+}
