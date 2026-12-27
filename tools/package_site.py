@@ -10,9 +10,12 @@ import re
 import ssl
 import zipfile
 
-from assemble import ROOT, APPS, sha256
+from assemble import ROOT, APPS, WATCH, sha256
 
-site = ROOT / 'site'
+wear = sys.argv[2:] == ["--wear"]
+apps = WATCH if wear else APPS
+site = ROOT / 'site/wear' if wear else ROOT / 'site'
+site.mkdir(exist_ok=True)
 repo = Path(sys.argv[1]).resolve() / 'repo'
 entry = json.loads((repo / 'entry.json').read_text())
 index = json.loads((repo / 'index-v2.json').read_text())
@@ -25,9 +28,9 @@ for jar, name in [('entry.jar','entry.json'), ('index-v1.jar','index-v1.json'), 
     with zipfile.ZipFile(repo/jar) as archive:
         if archive.read(name) != (repo/name).read_bytes():
             raise ValueError(f'Contenido distinto en {name}')
-if index["repo"]["address"] != "https://borborborja.github.io/fdroid/repo":
+if index["repo"]["address"] != "https://borborborja.github.io/fdroid/" + ("wear/repo" if wear else "repo"):
     raise ValueError("Dirección del repositorio incorrecta")
-if set(index["packages"]) != set(APPS):
+if set(index["packages"]) != set(apps):
     raise ValueError("Faltan aplicaciones")
 files = {'entry.jar','entry.json','index-v1.jar','index-v1.json','index.jar','index.xml'}
 def check_file(info):
@@ -45,7 +48,7 @@ check_file(index['repo']['icon']['en-US'])
 cards=[]
 for package, app in index['packages'].items():
     meta = app['metadata']
-    info = APPS[package]
+    info = apps[package]
     version, = app['versions'].values()
     manifest = version['manifest']
     check_file(version['file'])
@@ -56,10 +59,15 @@ for package, app in index['packages'].items():
     title=meta['name']['en-US']
     summary=meta['summary']['en-US']
     release=escape(url+'/releases/tag/'+info['tag'])
+    if wear:
+        artifact = url+'/releases/download/'+info['tag']+'/'+info['asset']
+        primary = f'<a href="{escape(artifact)}">Descargar APK del reloj ↓</a>'
+    else:
+        primary = f'<a href="{release}">Ver versión ↗</a>'
     cards.append((title.casefold(),f'''<li>
 <article><img src="repo/{escape(icon)}" width="54" height="54" alt=""><div><h3>{escape(title)}</h3><small>v{escape(manifest['versionName'])}</small></div></article>
 <p>{escape(summary)}</p>
-<div class="meta"><a href="{release}">Ver versión ↗</a><a href="{escape(url)}">Código</a></div>
+<div class="meta">{primary}<a href="{escape(url)}">Código</a></div>
 </li>'''))
 out=site/'repo'
 if out.exists():
@@ -68,6 +76,15 @@ for name in files:
     (out/name).parent.mkdir(exist_ok=True,parents=True)
     shutil.copyfile(repo/name,out/name)
 html=(ROOT/'tools/home.html').read_text().replace('@@CARDS@@','\n'.join(c for _,c in sorted(cards)))
+if wear:
+    html=html.replace("Mis apps para Android","Apps para Wear OS")
+    html=html.replace("<title>Borja · Apps para F-Droid</title>","<title>Borja · Wear OS</title>")
+    start=html.index('<p>Abre este enlace')
+    end=html.index('<div class="actions">',start)
+    html=html[:start]+"""<p>Añade esta fuente en un cliente compatible con Wear OS o descarga el APK de cada ficha para instalarlo en el reloj. Para el teléfono, usa el <a href="../" style="color:#76e9ce;text-decoration:underline">catálogo de móvil</a>.</p>"""+html[end:]
+    html=re.sub('<p class="watch-link">.*?</p>', '',html)
+    for resource in ('style.css','catalog.js'):
+        shutil.copyfile(ROOT/'site'/resource,site/resource)
 share=index['repo']['address'].removeprefix('https://')+'?fingerprint='+fingerprint
 (site/'index.html').write_text(html.replace('@@TOTAL@@',str(len(cards))).replace('@@SHARE@@',share).replace('@@FINGERPRINT@@',fingerprint))
 (out/'index.html').write_text('''<!doctype html><html lang="es"><meta charset="utf-8">

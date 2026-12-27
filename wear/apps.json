@@ -1,0 +1,18 @@
+{
+  "cat.rumb.app": {
+    "asset": "WearOS-Rumb-v1.91.0.apk",
+    "device": "Wear OS",
+    "project": "rumb",
+    "sha256": "8f90d7983eb71d1e23229ba903d531e18ec4848288849a991cca7204e8efb43f",
+    "signer": "ae63a9d06c558a74e039bb5b1c86b0b14ccc684e9c57cbaad971696ae23eb4fd",
+    "tag": "v1.91.0"
+  },
+  "com.bor_devs.shoplist": {
+    "asset": "Haul-wear-v1.15.0.apk",
+    "device": "Wear OS",
+    "project": "haul",
+    "sha256": "ffc5a9c43c12107b687a415b76b63382406fcbf9433362e62304ee9b633c616e",
+    "signer": "5a57168c2c24413310aa1156b9545e0b3dcdc58a38fd7569aa2a2244b23914f3",
+    "tag": "v1.15.0"
+  }
+}

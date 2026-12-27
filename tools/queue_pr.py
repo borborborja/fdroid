@@ -7,7 +7,7 @@ import re
 import subprocess
 import sys
 
-from assemble import APPS, valid_ref
+from assemble import APPS, WATCH, slot, valid_ref
 
 BRANCH = "bot/actualizaciones"
 FILE = "propuestas.json"
@@ -19,7 +19,10 @@ REPO = OWNER + "/fdroid"
 def validate(plan):
     if not isinstance(plan, dict) or len(plan) > 500:
         raise ValueError("Propuesta incorrecta")
-    for package, record in plan.items():
+    for key_id, record in plan.items():
+        package = record["package"]
+        if key_id != slot(record):
+            raise ValueError("La variante no coincide con su identificador de propuesta")
         if not re.fullmatch(r"[a-zA-Z][a-zA-Z0-9_]*(?:\.[a-zA-Z][a-zA-Z0-9_]*)+", package):
             raise ValueError("Nombre de paquete incorrecto")
         if record["package"] != package or not valid_ref(record["project"], record["tag"], record["asset"]):
@@ -30,7 +33,9 @@ def validate(plan):
         if type(record["code"]) is not int or record["code"] <= 0:
             raise ValueError("Código de versión inválido")
         if package in APPS:
-            pinned = APPS[package]
+            pinned = WATCH[package] if key_id.startswith("wear:") else APPS[package]
+            if record["device"] != pinned.get("device", "Móvil"):
+                raise ValueError("La propuesta no corresponde al dispositivo registrado")
             if record["project"] != pinned["project"] or record["signer"] != pinned["signer"]:
                 raise ValueError(f"Cambio de proyecto o firma en {package}")
         for key in ("title", "version", "device", "abi"):
@@ -47,11 +52,13 @@ def description(plan):
              "Revisa las altas, las versiones y los certificados. Para aprobar y publicar, "
              "ejecuta `./publicar` en tu equipo desde la rama principal. "
              "La siguiente revisión diaria actualizará esta misma PR.", ""]
-    for app, record in sorted(plan.items()):
+    for key_id, record in sorted(plan.items()):
+        app = record["package"]
+        catalog = WATCH if key_id.startswith("wear:") else APPS
         project = record["project"]
         source = f"https://github.com/{OWNER}/{project}"
         tag = record["tag"]
-        old = APPS[app]["tag"] if app in APPS else "Alta"
+        old = catalog[app]["tag"] if app in catalog else "Alta"
         title = re.sub(r"[^\w .+()-]", "", record["title"])[:68] or app
         lines.extend([f"### {title} · {record['device']} · {old} → {tag}", "",
                       f"[`{record['asset']}`]({source}/releases/tag/{tag}) · "

@@ -17,3 +17,7 @@ Este repositorio reúne los APK originales de versiones estables públicas. Las 
 - La rama del robot solo propone `propuestas.json`. Si ya contiene trabajo firmado o cambios manuales, detente y examínalos. Nunca ejecutes código obtenido de la rama de propuestas.
 - Mantén la configuración privada y el almacén original fuera del repositorio y de Actions. No imprimas ni subas claves o contraseñas. No cambies la huella para resolver un error.
 - Para cambiar las herramientas ejecuta `python3 -B -m unittest discover -s tests`, revisa `git diff --check` y consulta [MANTENIMIENTO.md](MANTENIMIENTO.md).
+
+## Variantes que comparten paquete
+
+Las variantes Wear OS de Haul y Rumb usan el segundo índice firmado en `wear/`. El identificador de la propuesta es `wear:ID_DE_PAQUETE` y el identificador dentro del APK y de los índices se mantiene intacto. Compara los códigos de versión de reloj con su propio histórico. Después de desplegar ejecuta `./publicar --verificar` y comprueba las dos fuentes.
