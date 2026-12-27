@@ -38,3 +38,11 @@ El comando necesita Bash, Git, GitHub CLI autenticado con permisos de escritura,
 Si falla una descarga durante el despliegue, Pages conserva la última versión correcta. Consulta [las ejecuciones de Pages](https://github.com/borborborja/fdroid/actions/workflows/pages.yml), corrige el problema y reintenta la ejecución. Si la PR ya contiene los índices firmados tras un fallo de fusión, comprueba los archivos y el commit aprobado antes de completar la fusión. Las altas con varias variantes ambiguas se mantienen en revisión manual.
 
 GitHub puede suspender los flujos programados de repositorios públicos que acumulen 60 días sin actividad. Si ocurre, reactiva el flujo en Actions y lanza una revisión manual. Comprueba también el tamaño del sitio al añadir apps. GitHub Pages admite hasta 1 GB.
+
+## Variantes de reloj con el mismo identificador que el móvil
+
+Haul y Rumb comparten paquete y certificado entre móvil y reloj. Para que las actualizaciones lleguen al dispositivo adecuado, cada versión de reloj tiene su propio registro en `wear/apps.json` y su índice en `site/wear/repo/`. El catálogo principal continúa usando `apps.json` y `site/repo/`. Activa la fuente correspondiente al dispositivo. La web de Wear OS incluye el QR y enlaces de descarga a las publicaciones originales.
+
+La revisión agrupa los cambios de ambos catálogos en una sola PR. Usa `./publicar` y elige las aplicaciones que quieres publicar. El prefijo `wear:` solo identifica la variante de reloj dentro de la PR. Para omitirla usa `--omitir wear:ID_DE_PAQUETE`. Al firmar se comprueban el identificador original, el certificado del APK, el requisito de reloj en el manifiesto y el código anterior de esa misma variante. Para tareas manuales del índice de relojes usa `python3 tools/sign.py --wear`. La revisión de nuevas versiones se realiza con `python3 tools/review.py` y `./publicar --verificar` comprueba ambas fuentes.
+
+Para incorporar otro reloj que comparta identificador con el móvil, registra su publicación en `wear/apps.json`, indica `device: Wear OS`, prepara la ficha y el icono en `wear/metadata/` y firma el índice de reloj antes de subirlo. Las variantes con paquete distinto ya se pueden proponer como aplicaciones independientes.

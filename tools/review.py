@@ -8,10 +8,13 @@ import re
 import subprocess
 import tempfile
 
-from assemble import APPS, ROOT, acquire, valid_ref
+from assemble import APPS, ROOT, WATCH, acquire, slot, valid_ref
 
 OWNER = "borborborja"
 CATALOG = json.loads((ROOT / "site/repo/index-v2.json").read_text())["packages"]
+
+
+WATCH_INDEX = json.loads((ROOT / "site/wear/repo/index-v2.json").read_text())["packages"]
 
 
 def api(endpoint, query, extra=()):
@@ -76,13 +79,25 @@ def inspect_asset(project, tag, asset, known):
     for record in known.values():
         if record["sha256"] == digest[7:]:
             return None
+    for watch in WATCH.values():
+        if watch["project"] == project and watch["sha256"] == digest[7:]:
+            return None
     with tempfile.TemporaryDirectory() as folder:
         apk = Path(folder) / "app.apk"
         record = dict(project=project, tag=tag, asset=name, sha256=digest[7:])
         acquire(project, apk, record=record)
         details = inspect_apk(apk)
     app = details["package"]
-    if app in APPS:
+    if slot(details).startswith("wear:"):
+        if app not in known or WATCH[app]["project"] != project:
+            raise ValueError("El proyecto del reloj no coincide")
+        old, = WATCH_INDEX[app]["versions"].values()
+        if (details["signer"] != WATCH[app]["signer"] or details["signer"] != APPS[app]["signer"]
+                or [details["signer"]] != old["manifest"]["signer"]["sha256"]):
+            raise ValueError("Cambio de certificado en el reloj")
+        if details["code"] <= old["manifest"]["versionCode"]:
+            raise ValueError("El código de versión del reloj no ha aumentado")
+    elif app in APPS:
         if app in known and details["device"] != known[app].get("device", "Móvil"):
             raise ValueError(f"{details['device']} comparte identificador con otra variante")
         if app not in known:
@@ -124,7 +139,7 @@ def inspect(project):
             notes.append(f"{project} · {asset['name']} · {reason}")
             continue
         if proposal:
-            candidates.setdefault(proposal["package"], []).append(proposal)
+            candidates.setdefault(slot(proposal), []).append(proposal)
     updates = []
     for pkg, variants in candidates.items():
         if len(variants) > 1 and pkg in registered:
@@ -135,7 +150,7 @@ def inspect(project):
             notes.append(f"{project} · varias variantes para {pkg}, revisar manualmente")
         else:
             item = variants[0]
-            if pkg not in APPS:
+            if item["package"] not in APPS:
                 item.update(new_card(project, item["tag"], item["device"]))
             updates.append(item)
     return updates, notes
@@ -155,9 +170,9 @@ def scan():
             notes.extend(messages)
     proposals = {}
     for item in updates:
-        if item["package"] in proposals:
+        if slot(item) in proposals:
             raise ValueError("Dos proyectos proponen el mismo identificador")
-        proposals[item["package"]] = item
+        proposals[slot(item)] = item
     print(f"{len(names)} repositorios públicos revisados. {len(proposals)} propuestas.")
     for item in updates:
         print(item["project"], item["tag"], item["asset"])

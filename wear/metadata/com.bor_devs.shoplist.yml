@@ -1,0 +1,14 @@
+Categories:
+- Shopping
+License: Unknown
+SourceCode: https://github.com/borborborja/haul
+IssueTracker: https://github.com/borborborja/haul/issues
+Changelog: https://github.com/borborborja/haul/releases
+Name: Haul · Wear OS
+Summary: Lista de la compra y productos pendientes en el reloj.
+Description: Lista de la compra y productos pendientes en el reloj. Para relojes con
+  Wear OS 3 o posterior. Instala la versión de móvil desde el catálogo principal.
+CurrentVersion: 1.15.0
+CurrentVersionCode: 11500
+AllowedAPKSigningKeys:
+- 5a57168c2c24413310aa1156b9545e0b3dcdc58a38fd7569aa2a2244b23914f3

@@ -12,6 +12,15 @@ ROOT = Path(__file__).resolve().parents[1]
 APPS = json.loads((ROOT / "apps.json").read_text())
 
 
+WATCH = json.loads((ROOT / "wear/apps.json").read_text())
+
+
+def slot(record):
+    """Clave de propuesta separada del identificador Android real."""
+    pkg = record["package"]
+    return "wear:" + pkg if record["device"] == "Wear OS" and pkg in WATCH else pkg
+
+
 def sha256(file):
     with file.open("rb") as stream:
         return file_digest(stream, "sha256").hexdigest()
@@ -44,10 +53,10 @@ def acquire(package, target, cache=None, record=None):
     print(f"{package}  {tag}  OK", flush=True)
 
 
-def assemble(folder):
+def assemble(folder, apps=APPS):
     repo = folder / "repo"
     index = json.loads((repo / "index-v2.json").read_text())
-    if set(index["packages"]) != set(APPS):
+    if set(index["packages"]) != set(apps):
         raise ValueError("Firma de nuevo el catálogo tras cambiar apps.json")
 
     def get_apk(package):
@@ -56,20 +65,22 @@ def assemble(folder):
             raise ValueError(f"Se esperaba una versión de {package}")
         version = next(iter(versions.values()))
         file = version["file"]
-        if file["sha256"] != APPS[package]["sha256"]:
+        if file["sha256"] != apps[package]["sha256"]:
             raise ValueError(f"El índice y el manifiesto difieren en {package}")
-        if APPS[package]["signer"] not in version["manifest"]["signer"]["sha256"]:
+        if apps[package]["signer"] not in version["manifest"]["signer"]["sha256"]:
             raise ValueError(f"Certificado diferente en {package}")
         path = file["name"]
         if not re.fullmatch("/" + re.escape(package) + r"_[0-9]+\.apk", path):
             raise ValueError(f"Nombre de APK inválido en {package}")
-        acquire(package, repo / path[1:])
+        acquire(package, repo / path[1:], record=apps[package])
 
     with ThreadPoolExecutor(4) as pool:
-        list(pool.map(get_apk, APPS))
+        list(pool.map(get_apk, apps))
 
 
 if __name__ == "__main__":
     parser = argparse.ArgumentParser()
     parser.add_argument("site", type=Path)
-    assemble(parser.parse_args().site)
+    site = parser.parse_args().site
+    assemble(site)
+    assemble(site / "wear", WATCH)

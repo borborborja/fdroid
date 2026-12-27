@@ -10,7 +10,7 @@ import tempfile
 import time
 
 
-from assemble import APPS, ROOT, acquire, valid_ref
+from assemble import ROOT, APPS, WATCH, acquire, valid_ref
 from queue_pr import BRANCH, FILE, OWNER, REPO, api, validate
 from review import inspect_apk
 
@@ -47,7 +47,9 @@ def render_icon(folder, item, path):
 def prepare(folder, plan):
     import yaml
     catalog = APPS.copy()
-    for pkg, item in plan.items():
+    watches = WATCH.copy()
+    for key, item in plan.items():
+        pkg = item["package"]
         apk = folder / "candidate.apk"
         acquire(pkg, apk, record=item)
         actual = inspect_apk(apk)
@@ -66,18 +68,26 @@ def prepare(folder, plan):
             ficha = folder / "metadata" / (pkg+".yml")
             ficha.write_text(yaml.safe_dump(doc, allow_unicode=True, sort_keys=False))
             render_icon(folder, item, folder/"metadata"/pkg/"en-US/icon.png")
-        catalog[pkg] = {k:item[k] for k in ("project","tag","asset","sha256","signer")}
+        target = watches if key.startswith("wear:") else catalog
+        target[pkg] = {k:item[k] for k in ("project","tag","asset","sha256","signer")}
         if item['device'] != 'Móvil':
-            catalog[pkg]['device'] = item['device']
+            target[pkg]['device'] = item['device']
         cache = Path.home()/".local/share/fdroid"/OWNER/"cache"
         cache.mkdir(mode=0o700,parents=True,exist_ok=True)
         shutil.copyfile(apk,cache/item["sha256"])
         apk.unlink()
     (folder/"apps.json").write_text(json.dumps(catalog,indent=2,sort_keys=True)+"\n")
-    subprocess.run([sys.executable,"tools/sign.py"], cwd=folder, check=True)
+    if catalog != APPS:
+        subprocess.run([sys.executable,"tools/sign.py"], cwd=folder, check=True)
+    if watches != WATCH:
+        (folder/"wear/apps.json").write_text(json.dumps(watches,indent=2,sort_keys=True)+"\n")
+        subprocess.run([sys.executable,"tools/sign.py","--wear"], cwd=folder, check=True)
     packages = json.loads((folder/"site/repo/index-v2.json").read_text())["packages"]
-    for pkg, item in plan.items():
-        version, = packages[pkg]["versions"].values()
+    watch_index = json.loads((folder/"site/wear/repo/index-v2.json").read_text())["packages"]
+    for key, item in plan.items():
+        source = watch_index if key.startswith("wear:") else packages
+        pkg = item["package"]
+        version, = source[pkg]["versions"].values()
         if version["file"]["sha256"] != item["sha256"] or version["manifest"]["versionCode"] != item["code"]:
             raise ValueError(f"El índice generado difiere para {pkg}")
 
@@ -106,9 +116,9 @@ def wait_pages(commit):
 
 def confirm(plan):
     for pkg, item in plan.items():
-        print(f"{APPS.get(pkg,{}).get('tag','ALTA')} → {item['tag']}  {pkg}  {item['device']}")
+        print(f"{(WATCH if pkg.startswith("wear:") else APPS).get(item["package"],{}).get('tag','ALTA')} → {item['tag']}  {pkg}  {item['device']}")
         print(f"  {item['project']} · {item['asset']} · código {item['code']}")
-        if pkg not in APPS:
+        if item["package"] not in APPS:
             print("  Nuevo certificado",item["signer"])
     print("Se aprobarán estas aplicaciones, se firmará el índice y se fusionará la PR.")
     if input("Escribe PUBLICAR para continuar: ").strip() != "PUBLICAR":
@@ -165,7 +175,7 @@ def main():
         git("worktree","add","--quiet","--detach",str(folder),base)
         try:
             prepare(folder,plan)
-            git("add","--","metadata","apps.json","site",cwd=folder)
+            git("add","--","metadata","apps.json","site","wear",cwd=folder)
             print(git("diff","--cached","--stat",cwd=folder))
             if opts.ensayo:
                 print("Ensayo correcto. La copia temporal se descarta.")
