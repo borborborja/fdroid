@@ -1,18 +1,40 @@
-# Mantenimiento del catálogo
+# Mantener el catálogo
 
-Utiliza Python 3.11 o posterior con fdroidserver 2.4.6 y PyYAML, Android SDK con aapt y apksigner, JDK 17, curl y qrencode. Define ANDROID_HOME y añade las herramientas de compilación de Android al PATH.
+## Uso diario
 
-1. Revisa la versión estable en el repositorio público de la aplicación. Descarga el APK de móvil y comprueba su SHA-256 con el publicado por GitHub. Utiliza `apksigner verify --print-certs archivo.apk` y `aapt dump badging archivo.apk` para cotejar la firma, el identificador, la versión y el estado de depuración.
-2. En `apps.json` actualiza `tag`, `asset` y `sha256`. Conserva `signer` para las actualizaciones. Si añades un paquete nuevo, crea una ficha `metadata/ID.yml` y su icono `metadata/ID/en-US/icon.png`. Comprueba los permisos, el origen y la licencia antes de aprobarlo.
-3. Ejecuta `python3 tools/sign.py` desde la raíz con el entorno de F-Droid activo. Revisa el resumen de versiones y los cambios con `git diff`. La actualización debe incrementar el código de versión de Android.
-4. Confirma los archivos públicos y sube los cambios a main. Consulta [el despliegue de Pages](https://github.com/borborborja/fdroid/actions/workflows/pages.yml) y comprueba la actualización en F-Droid.
+Cada día a las **05:17 UTC** GitHub Actions revisa los repositorios públicos de la cuenta. En la España peninsular son las 06:17 en invierno y las 07:17 en verano. GitHub puede retrasar la ejecución. También puedes pulsar [Run workflow](https://github.com/borborborja/fdroid/actions/workflows/revision.yml) en la rama main.
 
-Guarda una copia privada y cifrada de la configuración y del almacén de firma. La misma clave mantiene la identidad del catálogo entre versiones. GitHub Pages admite hasta 1 GB por sitio. Revisa el tamaño al incorporar nuevas apps.
+En cada proyecto se consulta la última publicación estable marcada por GitHub. Se comprueban los archivos APK adjuntos, incluidas las variantes de distintas plataformas. Los borradores, las versiones preliminares, los paquetes de depuración y las aplicaciones privadas quedan fuera. Cuando falta un archivo instalable se conserva la versión ya publicada. La revisión de una publicación nueva detecta los archivos por su contenido y verifica el SHA-256 de GitHub, la firma y el manifiesto.
 
-## Comprobar nuevas versiones
+Las aplicaciones registradas deben conservar el identificador, la firma y el dispositivo, además de aumentar el código de versión. Las variantes de reloj con el mismo identificador que la app móvil requieren revisión manual. Cada variante con identificador independiente tiene su propia ficha. Los conflictos quedan en el resumen de Actions.
 
-Con GitHub CLI autenticado, ejecuta `python3 tools/review.py`. Verás las nuevas versiones estables y los APK disponibles de los proyectos registrados y de los repositorios públicos de la cuenta que todavía faltan. Para decidir si una variante es instalable, revisa su firma y el manifiesto, incluso si se llama `preview`. La revisión es de solo lectura. Por ejemplo, Grabadora conserva la versión 1.3.0 porque su versión 1.3.1 incluye un APK de depuración.
+## Una PR y un comando
 
-El comando de firma busca `config.yml` y el almacén original fuera de Git en `~/.local/share/fdroid/borborborja/`. La carpeta `cache/` solo contiene copias de los APK públicos. Instala las dependencias con `python3 -m pip install -r requirements.txt` en un entorno virtual y añade `apksigner` y `aapt` al PATH.
+La rama reservada `bot/actualizaciones` agrupa todas las aplicaciones pendientes en `propuestas.json`. El flujo reutiliza la PR abierta, evita cambios idénticos y conserva las ediciones firmadas. Si no hay propuestas, no crea una PR. La rama puede actualizarse cuando aparezcan nuevas versiones. Revisa el resumen que muestra tu terminal antes de aprobar.
 
-Después del despliegue, comprueba los índices v1 y v2 con `python3 tools/verify.py`. La verificación descarga los iconos y todos los APK del sitio para cotejar sus sumas con el índice firmado.
+**Deja la PR abierta para el comando local.** El botón de fusión en GitHub integraría la propuesta todavía sin firmar. En este equipo abre una terminal en la raíz de la copia local de fdroid y ejecuta
+
+```sh
+./publicar
+```
+
+El comando pide escribir `PUBLICAR`. Descarga otra vez los APK propuestos, valida sus hashes, certificados y versiones, y prepara las fichas nuevas con el icono del proyecto o el del catálogo. Genera índices firmados en una copia temporal de main. Si la PR cambia durante el proceso, se detiene antes de fusionarla. Al confirmar, sube los archivos firmados a la PR, la fusiona, actualiza la copia local y espera a que Pages publique y verifique las descargas.
+
+- `./publicar --ensayo` ejecuta la firma y la comprobación en una copia temporal. Descarta los índices resultantes.
+- `./publicar --omitir org.ejemplo.app` deja ese paquete fuera de la publicación actual. Se puede repetir la opción. La revisión siguiente puede volver a proponerlo.
+- `./publicar --verificar` verifica los dos índices remotos y descarga todos los iconos y APK para cotejar sus SHA-256.
+- `python3 tools/review.py` consulta las versiones públicas desde local con GitHub CLI, en modo de solo lectura.
+
+Para nuevas aplicaciones, revisa especialmente el origen y la primera huella de firma. Las fichas se generan con el título, la licencia, la descripción y el icono disponibles en el proyecto. Puedes ajustar el texto en `metadata/` en una revisión de mantenimiento independiente.
+
+## Operación y recuperación
+
+La revisión usa dos trabajos separados. El que examina los APK tiene acceso de lectura. El que mantiene la PR solo recibe datos JSON y necesita permisos de escritura en el contenido y las pull requests del catálogo. En este repositorio está activada la opción de GitHub para que los flujos puedan crear PR. El flujo deja la aprobación y la firma al propietario.
+
+La clave y la configuración local viven en `~/.local/share/fdroid/borborborja/`. Conserva una copia privada y cifrada del almacén original y de `config.yml` con permisos 600. El archivo opcional `entorno` fija las rutas de las herramientas locales. La carpeta `cache/` solo contiene copias de los APK públicos. Si cambias de equipo, restaura la misma clave, la configuración privada y las rutas del SDK. El cliente identifica el catálogo mediante la huella original.
+
+El comando necesita Bash, Git, GitHub CLI autenticado con permisos de escritura, JDK 17, Android SDK con Build Tools 34.0.0, curl, qrencode y Python 3.11 o posterior con las dependencias de `requirements.txt`. Desde un clon nuevo define ANDROID_HOME y JAVA_HOME, añade el JDK al PATH y configura el entorno con `python3 -m venv .venv` y `.venv/bin/pip install -r requirements.txt`.
+
+Si falla una descarga durante el despliegue, Pages conserva la última versión correcta. Consulta [las ejecuciones de Pages](https://github.com/borborborja/fdroid/actions/workflows/pages.yml), corrige el problema y reintenta la ejecución. Si la PR ya contiene los índices firmados tras un fallo de fusión, comprueba los archivos y el commit aprobado antes de completar la fusión. Las altas con varias variantes ambiguas se mantienen en revisión manual.
+
+GitHub puede suspender los flujos programados de repositorios públicos que acumulen 60 días sin actividad. Si ocurre, reactiva el flujo en Actions y lanza una revisión manual. Comprueba también el tamaño del sitio al añadir apps. GitHub Pages admite hasta 1 GB.

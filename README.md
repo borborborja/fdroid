@@ -17,10 +17,18 @@ D4D0019541D8043E98534A6CE28688BC205C8585EEDA401DCA66AA3DE4134D5D
 
 Esta fuente independiente distribuye los APK originales de versiones públicas seleccionadas de GitHub. Cada app conserva su firma. Para actualizar una instalación existente, Android necesita que coincidan el paquete y la firma. Los requisitos de procesador y de versión de Android pueden limitar las aplicaciones que ves en el móvil.
 
-## Publicación
+## Publicar una actualización
 
-[apps.json](apps.json) identifica la versión, el archivo, su SHA-256 y su certificado de firma. Cada aplicación tiene una ficha en [metadata](metadata). El catálogo incluye una versión por aplicación. El responsable revisa y firma cada actualización en su equipo.
+Publica el APK firmado en GitHub Releases en el proyecto de la aplicación. La [revisión diaria](https://github.com/borborborja/fdroid/actions/workflows/revision.yml) reúne las novedades en [una sola PR](https://github.com/borborborja/fdroid/pulls). Puedes lanzar la revisión desde **Actions → Revisar aplicaciones → Run workflow**.
 
-GitHub Actions descarga los APK aprobados, comprueba los hashes y publica el sitio en GitHub Pages. Si cambia un archivo o falla una descarga, se mantiene el último despliegue correcto. Los APK quedan fuera del historial de Git. La clave privada se conserva exclusivamente en el equipo que firma los índices.
+Después de revisar la propuesta, ejecuta en el equipo de firma, desde la raíz de este repositorio en main
 
-Consulta [cómo actualizar o añadir una app](MANTENIMIENTO.md).
+```sh
+./publicar
+```
+
+Comprueba la selección y escribe **PUBLICAR** para firmar, fusionar la PR y verificar el catálogo. Usa `./publicar --ensayo` para probar todo el proceso de firma en una copia temporal antes de decidir.
+
+Los APK se descargan desde las publicaciones originales al desplegar el sitio. La clave que firma el índice se guarda en el equipo del propietario.
+
+[Guía de mantenimiento](MANTENIMIENTO.md) · [Instrucciones para Codex](AGENTS.md)
