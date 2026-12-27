@@ -9,24 +9,23 @@ import sys
 import tempfile
 import time
 
-import yaml
-from PIL import Image
 
 from assemble import APPS, ROOT, acquire, valid_ref
 from queue_pr import BRANCH, FILE, OWNER, REPO, api, validate
 from review import inspect_apk
 
 
-def run(*cmd, cwd=ROOT):
-    return subprocess.check_output(cmd, cwd=cwd, text=True).strip()
+def run(*cmd, cwd=None):
+    return subprocess.check_output(cmd, cwd=ROOT if cwd is None else cwd, text=True).strip()
 
 
-def git(*args, cwd=ROOT):
+def git(*args, cwd=None):
     return run("git", "-c", "credential.helper=", "-c", "credential.helper=!gh auth git-credential",
                *args, cwd=cwd)
 
 
 def render_icon(folder, item, path):
+    from PIL import Image
     path.parent.mkdir(parents=True, exist_ok=True)
     icon = item.get("icon")
     if not icon:
@@ -46,6 +45,7 @@ def render_icon(folder, item, path):
 
 
 def prepare(folder, plan):
+    import yaml
     catalog = APPS.copy()
     for pkg, item in plan.items():
         apk = folder / "candidate.apk"
@@ -129,6 +129,9 @@ def main():
         sys.exit("El catálogo se firma en el equipo local.")
     if git("status","--porcelain") or git("branch","--show-current")!="main":
         sys.exit("Usa una copia limpia de main. Conserva tus cambios locales antes de continuar.")
+    remote = git("remote", "get-url", "--push", "origin").removesuffix(".git")
+    if remote not in {f"https://github.com/{REPO}", f"git@github.com:{REPO}", f"ssh://git@github.com/{REPO}"}:
+        sys.exit("El remoto de publicación no coincide con el catálogo.")
     git("fetch","origin","main")
     base = git("rev-parse","origin/main")
     if git("rev-parse","HEAD")!=base:
