@@ -1,0 +1,13 @@
+Categories:
+- Sports
+License: Apache-2.0
+SourceCode: https://github.com/borborborja/rumb
+IssueTracker: https://github.com/borborborja/rumb/issues
+Changelog: https://github.com/borborborja/rumb/releases
+Name: Rumb
+Summary: Graba rutas GPS y consulta mapas sin conexión al caminar o pedalear.
+Description: Graba rutas GPS y consulta mapas sin conexión al caminar o pedalear.
+CurrentVersion: 1.91.0
+CurrentVersionCode: 176
+AllowedAPKSigningKeys:
+- ae63a9d06c558a74e039bb5b1c86b0b14ccc684e9c57cbaad971696ae23eb4fd

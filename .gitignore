@@ -1,0 +1,9 @@
+*.apk
+*.aab
+*.p12
+*.jks
+*.keystore
+config.yml
+.env*
+.venv/
+__pycache__/

@@ -1,0 +1,13 @@
+Categories:
+- Connectivity
+License: MIT
+SourceCode: https://github.com/borborborja/ollomi
+IssueTracker: https://github.com/borborborja/ollomi/issues
+Changelog: https://github.com/borborborja/ollomi/releases
+Name: Ollomi
+Summary: Conecta tu dispositivo Omi o Friend a tu propio servidor Ollomi.
+Description: Conecta tu dispositivo Omi o Friend a tu propio servidor Ollomi.
+CurrentVersion: 1.1.11
+CurrentVersionCode: 1001011
+AllowedAPKSigningKeys:
+- 04391a47bf5fb1cd0626fb5624272caff6a004ce8627fd9de623f7d81d7127d2

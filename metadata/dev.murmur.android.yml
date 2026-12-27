@@ -1,0 +1,13 @@
+Categories:
+- Multimedia
+License: MIT
+SourceCode: https://github.com/borborborja/murmur
+IssueTracker: https://github.com/borborborja/murmur/issues
+Changelog: https://github.com/borborborja/murmur/releases
+Name: Murmur
+Summary: Transcribe reuniones en catalán en el propio dispositivo. Requiere ARM64.
+Description: Transcribe reuniones en catalán en el propio dispositivo. Requiere ARM64.
+CurrentVersion: 0.16.0-android.2
+CurrentVersionCode: 2
+AllowedAPKSigningKeys:
+- f5cedc410b8f06537295c00e39efa34e076c6e367f947753ac9c7894af2ea27f

@@ -1,0 +1,13 @@
+Categories:
+- Writing
+License: GPL-3.0-only
+SourceCode: https://github.com/borborborja/neopen-companion
+IssueTracker: https://github.com/borborborja/neopen-companion/issues
+Changelog: https://github.com/borborborja/neopen-companion/releases
+Name: neopen
+Summary: Cuadernos, trazos y transcripciones para el bolígrafo Neo M1+.
+Description: Cuadernos, trazos y transcripciones para el bolígrafo Neo M1+.
+CurrentVersion: 0.27.0
+CurrentVersionCode: 43
+AllowedAPKSigningKeys:
+- 3c7cd35c523ba1f60749272b76dc7e7afc6325a810effc308df9d2c9ada6d7a1

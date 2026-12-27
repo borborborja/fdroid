@@ -1,0 +1,13 @@
+Categories:
+- Time
+License: AGPL-3.0-only
+SourceCode: https://github.com/borborborja/fem-ho
+IssueTracker: https://github.com/borborborja/fem-ho/issues
+Changelog: https://github.com/borborborja/fem-ho/releases
+Name: Fem-ho
+Summary: Tareas y calendario compartidos para organizar la casa.
+Description: Tareas y calendario compartidos para organizar la casa.
+CurrentVersion: 0.30.2
+CurrentVersionCode: 40
+AllowedAPKSigningKeys:
+- bf01d6940a170e13c7ce673fea31813d6361b76c128d24e91ac3840fc0fb46d3

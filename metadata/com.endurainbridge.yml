@@ -1,0 +1,13 @@
+Categories:
+- Sports
+License: Unknown
+SourceCode: https://github.com/borborborja/opentracks-endurain
+IssueTracker: https://github.com/borborborja/opentracks-endurain/issues
+Changelog: https://github.com/borborborja/opentracks-endurain/releases
+Name: Endurain Bridge
+Summary: Sincroniza tus actividades de OpenTracks con tu servidor Endurain.
+Description: Sincroniza tus actividades de OpenTracks con tu servidor Endurain.
+CurrentVersion: 0.1.9
+CurrentVersionCode: 9
+AllowedAPKSigningKeys:
+- bedb1a6f30444e51d803bde29e9d9a45815a3948f7a8776f04b52f9d2d793796

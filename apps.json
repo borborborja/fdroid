@@ -1,0 +1,79 @@
+{
+  "cat.plou": {
+    "asset": "plou-1.2.1.apk",
+    "project": "plou",
+    "sha256": "f9f5398a2fa75740a576f8ba8f22dd23cc9a05bfe8a878d74de826ca03c31193",
+    "signer": "3a283480f35a021ddd966f5ef1edc03b547625cd175c8d5747777367e2b70008",
+    "tag": "v1.2.1"
+  },
+  "cat.rumb.app": {
+    "asset": "Rumb-v1.91.0.apk",
+    "project": "rumb",
+    "sha256": "1c2e06efd6291e7b393f4ada771108d5e36d505fa03742d61957614c70224a47",
+    "signer": "ae63a9d06c558a74e039bb5b1c86b0b14ccc684e9c57cbaad971696ae23eb4fd",
+    "tag": "v1.91.0"
+  },
+  "com.bor_devs.shoplist": {
+    "asset": "Haul-v1.14.1.apk",
+    "project": "haul",
+    "sha256": "b8a735dceba8e6a4e07a0cba49425025b0f4e76f795177228c16234637347772",
+    "signer": "5a57168c2c24413310aa1156b9545e0b3dcdc58a38fd7569aa2a2244b23914f3",
+    "tag": "v1.14.1"
+  },
+  "com.borja.langtooldroid": {
+    "asset": "app-release.apk",
+    "project": "langtooldroid",
+    "sha256": "35d4daf37fb38f922584e71518995a692e6522a87585987a73d3e96930cf3cf7",
+    "signer": "6629729b5692cb612d9a10b62c0d7cd097f60441fc2a7ce75a1294773790ae13",
+    "tag": "v0.1.10"
+  },
+  "com.deskpad.app": {
+    "asset": "deskpad-v0.1.1.apk",
+    "project": "deskpad",
+    "sha256": "42244f984f36f114bb205492e9b7c4036c68f4bfb39c60dffc7fedf2c8c5d928",
+    "signer": "dc338e32d97ceaa0ecfee96b2b5c0a4eb971abe71e70f74620068187d60f8044",
+    "tag": "v0.1.1"
+  },
+  "com.endurainbridge": {
+    "asset": "Endurain-Bridge.apk",
+    "project": "opentracks-endurain",
+    "sha256": "620fabf74589f7427ac883495dba8337fe240ac84161aeb4db9475f6d52c6c12",
+    "signer": "bedb1a6f30444e51d803bde29e9d9a45815a3948f7a8776f04b52f9d2d793796",
+    "tag": "v0.1.9"
+  },
+  "com.gravo.grabadora": {
+    "asset": "grabadora-v1.3.0.apk",
+    "project": "gravo",
+    "sha256": "4aed9e9297a640c44817d7199e642899c0f050755fc354c5369226aaac807670",
+    "signer": "ff61afe608c9d4ae94124808e8ddc87d93ded05776d92216ed6cbb85751be064",
+    "tag": "v1.3.0"
+  },
+  "dev.murmur.android": {
+    "asset": "Murmur-0.16.0-android.2-arm64.apk",
+    "project": "murmur",
+    "sha256": "2d2366dd6e6f222aaf097c89bcf05e3fe62fcf899ed27e857837e2da95c37b02",
+    "signer": "f5cedc410b8f06537295c00e39efa34e076c6e367f947753ac9c7894af2ea27f",
+    "tag": "android-v0.16.0-2"
+  },
+  "ho.fem": {
+    "asset": "app-release.apk",
+    "project": "fem-ho",
+    "sha256": "5e8722fbea6ae9765d6141569d2a1994e2157107cd5c470766430926b7a18ff6",
+    "signer": "bf01d6940a170e13c7ce673fea31813d6361b76c128d24e91ac3840fc0fb46d3",
+    "tag": "v0.30.2"
+  },
+  "me.ollomi.app": {
+    "asset": "ollomi.apk",
+    "project": "ollomi",
+    "sha256": "ea723084b7bf52efb11e18f4199431cd24d5756301407a660488ce8813af5b41",
+    "signer": "04391a47bf5fb1cd0626fb5624272caff6a004ce8627fd9de623f7d81d7127d2",
+    "tag": "v1.1.11"
+  },
+  "net.micapum.neopen": {
+    "asset": "neopen.apk",
+    "project": "neopen-companion",
+    "sha256": "ab0ef893de2d5f0e2c2eb14839e2fef15b76946ee1d0c1d191a21ade29bdd39f",
+    "signer": "3c7cd35c523ba1f60749272b76dc7e7afc6325a810effc308df9d2c9ada6d7a1",
+    "tag": "v0.27.0"
+  }
+}

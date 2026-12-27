@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Borja · Apps para F-Droid</title>
+<meta name="description" content="Añade el catálogo de Borja a F-Droid. Busca las aplicaciones y consulta sus versiones de Android.">
+<link rel="icon" href="./icon.png">
+<link rel="stylesheet" href="./style.css">
+</head>
+<body>
+<header><nav><a href="./" class="brand"><img src="./icon.png" width="36" height="36" alt="">Borja <span>Apps</span></a><a href="https://github.com/borborborja/fdroid">GitHub ↗</a></nav></header>
+<main>
+<section class="hero">
+<div>
+<h1>Mis apps para Android</h1>
+<p>Abre este enlace en F-Droid y pulsa <strong>Añadir repositorio</strong>. Desde el ordenador, escanea el código QR con el móvil.</p>
+<div class="actions"><a class="install" href="fdroidrepos://@@SHARE@@">Añadir a F-Droid <span aria-hidden="true">↗</span></a><button type="button" id="copy" hidden>Copiar enlace</button></div>
+<details><summary>Dirección y huella SHA-256</summary>
+<label for="address">Enlace con la huella incluida</label><input id="address" value="https://@@SHARE@@" readonly>
+<code>@@FINGERPRINT@@</code>
+<p>En F-Droid, abre Ajustes → Repositorios, pulsa + y pega el enlace. Comprueba la huella antes de aceptar.</p>
+</details>
+</div>
+<a class="qr" href="./qr.png"><img src="./qr.png" width="180" height="180" alt="Ampliar el código QR para añadir el repositorio en F-Droid"></a>
+</section>
+<div class="tools"><h2>Aplicaciones <span id="amount">@@TOTAL@@</span></h2><input id="query" type="search" aria-label="Buscar aplicaciones" placeholder="Buscar por nombre o función" hidden></div>
+<ul>@@CARDS@@</ul>
+<p id="none" hidden role="status">No hay coincidencias. Prueba con otra palabra.</p>
+<footer>Repositorio independiente de borborborja. Cada APK conserva la firma de su publicación en GitHub. <a href="https://f-droid.org/es/">Descargar F-Droid</a></footer>
+</main>
+<script src="./catalog.js"></script>
+</body></html>

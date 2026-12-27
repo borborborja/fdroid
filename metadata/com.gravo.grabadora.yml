@@ -1,0 +1,13 @@
+Categories:
+- Multimedia
+License: Unknown
+SourceCode: https://github.com/borborborja/gravo
+IssueTracker: https://github.com/borborborja/gravo/issues
+Changelog: https://github.com/borborborja/gravo/releases
+Name: Grabadora
+Summary: Graba audio y organiza tus grabaciones en Android.
+Description: Graba audio y organiza tus grabaciones en Android.
+CurrentVersion: 1.3.0
+CurrentVersionCode: 4
+AllowedAPKSigningKeys:
+- ff61afe608c9d4ae94124808e8ddc87d93ded05776d92216ed6cbb85751be064
