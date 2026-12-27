@@ -70,6 +70,10 @@ for name in files:
 html=(ROOT/'tools/home.html').read_text().replace('@@CARDS@@','\n'.join(c for _,c in sorted(cards)))
 share=index['repo']['address'].removeprefix('https://')+'?fingerprint='+fingerprint
 (site/'index.html').write_text(html.replace('@@TOTAL@@',str(len(cards))).replace('@@SHARE@@',share).replace('@@FINGERPRINT@@',fingerprint))
+(out/'index.html').write_text('''<!doctype html><html lang="es"><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="refresh" content="0;url=../">
+<title>Borja · Apps</title><a href="../">Añadir el catálogo a F-Droid</a></html>''')
 shutil.copyfile(ROOT/'icon.png',site/'icon.png')
 subprocess.run(['qrencode','-l','M','-s','10','-m','4','-o',site/'qr.png','https://'+share],check=True)
 print(len(cards),'aplicaciones verificadas')

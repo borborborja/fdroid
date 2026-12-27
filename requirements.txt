@@ -1,0 +1,2 @@
+fdroidserver==2.4.6
+PyYAML>=6,<7
