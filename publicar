@@ -1,0 +1,16 @@
+#!/usr/bin/env bash
+set -eu
+cd "$(dirname "$0")"
+estado="$HOME/.local/share/fdroid/borborborja"
+if test -f "$estado/entorno"; then
+    source "$estado/entorno"
+fi
+export PATH="$estado/bin:$PWD/.venv/bin:$PATH"
+if [[ "${1:-}" != --help && "${1:-}" != -h ]];then
+    : "${ANDROID_HOME:?Define ANDROID_HOME para localizar el SDK de Android}"
+    export PATH="$ANDROID_HOME/build-tools/34.0.0:$PATH"
+    for cmd in gh fdroid apksigner aapt keytool jarsigner qrencode;do
+        command -v "$cmd" >/dev/null || { echo "Falta $cmd en PATH";exit 1; }
+    done
+fi
+exec python3 -B tools/publish.py "$@"

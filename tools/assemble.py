@@ -17,11 +17,15 @@ def sha256(file):
         return file_digest(stream, "sha256").hexdigest()
 
 
-def acquire(package, target, cache=None):
-    app = APPS[package]
+def valid_ref(*parts):
+    return all(isinstance(part, str) and re.fullmatch(r"[a-zA-Z0-9._+-]+", part)
+               and part not in {".", ".."} for part in parts)
+
+
+def acquire(package, target, cache=None, record=None):
+    app = record if record is not None else APPS[package]
     repo, tag, asset = (app[key] for key in ("project", "tag", "asset"))
-    if not all(re.fullmatch(r"[a-zA-Z0-9._+-]+", part) and part not in {".", ".."}
-               for part in (repo, tag, asset)):
+    if not valid_ref(repo, tag, asset) or not re.fullmatch(r"[0-9a-f]{64}", app["sha256"]):
         raise ValueError(f"Referencia inválida para {package}")
     url = f"https://github.com/borborborja/{repo}/releases/download/{quote(tag)}/{quote(asset)}"
     source = cache / app["sha256"] if cache else None
