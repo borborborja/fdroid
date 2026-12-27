@@ -20,6 +20,8 @@ jobs:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
         with:
           persist-credentials: false
+      - name: Comprobar reglas de versión y PR única
+        run: python3 -B -m unittest discover -s tests
       - name: Leer las versiones públicas y examinar los APK
         env:
           GH_TOKEN: ${{ github.token }}

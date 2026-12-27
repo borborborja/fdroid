@@ -7,7 +7,7 @@ Changelog: https://github.com/borborborja/haul/releases
 Name: Haul
 Summary: Lista de la compra compartida que funciona sin conexión.
 Description: Lista de la compra compartida que funciona sin conexión.
-CurrentVersion: 1.14.1
-CurrentVersionCode: 11401
+CurrentVersion: 1.15.0
+CurrentVersionCode: 11500
 AllowedAPKSigningKeys:
 - 5a57168c2c24413310aa1156b9545e0b3dcdc58a38fd7569aa2a2244b23914f3
