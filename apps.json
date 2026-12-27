@@ -11,14 +11,30 @@
     "project": "rumb",
     "sha256": "1c2e06efd6291e7b393f4ada771108d5e36d505fa03742d61957614c70224a47",
     "signer": "ae63a9d06c558a74e039bb5b1c86b0b14ccc684e9c57cbaad971696ae23eb4fd",
-    "tag": "v1.91.0"
+    "tag": "v1.91.0",
+    "wear": {
+      "asset": "WearOS-Rumb-v1.91.0.apk",
+      "device": "Wear OS",
+      "project": "rumb",
+      "sha256": "8f90d7983eb71d1e23229ba903d531e18ec4848288849a991cca7204e8efb43f",
+      "signer": "ae63a9d06c558a74e039bb5b1c86b0b14ccc684e9c57cbaad971696ae23eb4fd",
+      "tag": "v1.91.0"
+    }
   },
   "com.bor_devs.shoplist": {
     "asset": "Haul-v1.14.1.apk",
     "project": "haul",
     "sha256": "b8a735dceba8e6a4e07a0cba49425025b0f4e76f795177228c16234637347772",
     "signer": "5a57168c2c24413310aa1156b9545e0b3dcdc58a38fd7569aa2a2244b23914f3",
-    "tag": "v1.14.1"
+    "tag": "v1.14.1",
+    "wear": {
+      "asset": "Haul-wear-v1.15.0.apk",
+      "device": "Wear OS",
+      "project": "haul",
+      "sha256": "ffc5a9c43c12107b687a415b76b63382406fcbf9433362e62304ee9b633c616e",
+      "signer": "5a57168c2c24413310aa1156b9545e0b3dcdc58a38fd7569aa2a2244b23914f3",
+      "tag": "v1.15.0"
+    }
   },
   "com.borja.langtooldroid": {
     "asset": "app-release.apk",
@@ -84,26 +100,26 @@
     "tag": "v1.30.0"
   },
   "org.fweardroid.phone": {
-    "asset": "NexoDroid-0.1.4-phone.apk",
+    "asset": "NexoDroid-0.1.5-phone.apk",
     "project": "NexoDroid",
-    "sha256": "3ee02461232a9e7ba6faf048f8838226c407797dfcfffb768277417ec266b0ed",
+    "sha256": "97bcd3174659e29bec02fcfc0cc5960537bb2c0f640f31eaabe89b2f1431d64b",
     "signer": "308917e09425ac73ab08152157820373b88ec11d793aa0dc1cf3747fffc5b62b",
-    "tag": "v0.1.4"
+    "tag": "v0.1.5"
   },
   "org.fweardroid.tv": {
-    "asset": "NexoDroid-0.1.4-tv.apk",
+    "asset": "NexoDroid-0.1.5-tv.apk",
     "device": "Android TV",
     "project": "NexoDroid",
-    "sha256": "a8252861878c667c8236db843498b460e3ad742a447ed67a5840025178e895e9",
+    "sha256": "915653754fdb1bb16d517580956e7dccc17e2ce600af36ba9ac8e8f9c588d578",
     "signer": "308917e09425ac73ab08152157820373b88ec11d793aa0dc1cf3747fffc5b62b",
-    "tag": "v0.1.4"
+    "tag": "v0.1.5"
   },
   "org.fweardroid.wear": {
-    "asset": "NexoDroid-0.1.4-wear.apk",
+    "asset": "NexoDroid-0.1.5-wear.apk",
     "device": "Wear OS",
     "project": "NexoDroid",
-    "sha256": "69a452f5a70535952c45879535e56ae9f954b2593e298c6765e89d0502b37b9e",
+    "sha256": "09e1a81a42a6044b3374ceb68df559acccb9770cdf37b435e7cb7c92c329ba6b",
     "signer": "308917e09425ac73ab08152157820373b88ec11d793aa0dc1cf3747fffc5b62b",
-    "tag": "v0.1.4"
+    "tag": "v0.1.5"
   }
 }

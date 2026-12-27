@@ -9,7 +9,7 @@ Summary: Gestiona las apps de F-Droid de tu reloj Wear OS y tu Android TV desde 
   móvil.
 Description: Gestiona las apps de F-Droid de tu reloj Wear OS y tu Android TV desde
   el móvil.
-CurrentVersion: 0.1.4
-CurrentVersionCode: 6
+CurrentVersion: 0.1.5
+CurrentVersionCode: 7
 AllowedAPKSigningKeys:
 - 308917e09425ac73ab08152157820373b88ec11d793aa0dc1cf3747fffc5b62b

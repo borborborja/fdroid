@@ -8,13 +8,10 @@ import re
 import subprocess
 import tempfile
 
-from assemble import APPS, ROOT, WATCH, acquire, slot, valid_ref
+from assemble import APPS, ROOT, WATCH, acquire, slot, valid_ref, version_by_device
 
 OWNER = "borborborja"
 CATALOG = json.loads((ROOT / "site/repo/index-v2.json").read_text())["packages"]
-
-
-WATCH_INDEX = json.loads((ROOT / "site/wear/repo/index-v2.json").read_text())["packages"]
 
 
 def api(endpoint, query, extra=()):
@@ -88,23 +85,20 @@ def inspect_asset(project, tag, asset, known):
         acquire(project, apk, record=record)
         details = inspect_apk(apk)
     app = details["package"]
-    if slot(details).startswith("wear:"):
-        if app not in known or WATCH[app]["project"] != project:
-            raise ValueError("El proyecto del reloj no coincide")
-        old, = WATCH_INDEX[app]["versions"].values()
-        if (details["signer"] != WATCH[app]["signer"] or details["signer"] != APPS[app]["signer"]
-                or [details["signer"]] != old["manifest"]["signer"]["sha256"]):
-            raise ValueError("Cambio de certificado en el reloj")
-        if details["code"] <= old["manifest"]["versionCode"]:
-            raise ValueError("El código de versión del reloj no ha aumentado")
-    elif app in APPS:
-        if app in known and details["device"] != known[app].get("device", "Móvil"):
-            raise ValueError(f"{details['device']} comparte identificador con otra variante")
-        if app not in known:
+    if app in APPS:
+        pinned = WATCH[app] if slot(details).startswith("wear:") else APPS[app]
+        if app not in known or project != pinned["project"]:
             raise ValueError("identificador ya asignado a otro proyecto")
-        old, = CATALOG[app]["versions"].values()
-        if details["signer"] != APPS[app]["signer"] or [details["signer"]] != old["manifest"]["signer"]["sha256"]:
+        if details["device"] != pinned.get("device", "Móvil"):
+            raise ValueError(f"{details['device']} comparte identificador con otra variante")
+        old = version_by_device(CATALOG[app], details["device"] == "Wear OS")
+        if not old:
+            raise ValueError("falta la variante anterior en el índice")
+        if (details["signer"] != pinned["signer"] or pinned["signer"] != APPS[app]["signer"]
+                or [details["signer"]] != old["manifest"]["signer"]["sha256"]):
             raise ValueError("cambio de certificado")
+        if old["file"]["sha256"] != pinned["sha256"]:
+            raise ValueError("la variante anterior no coincide con el registro")
         if details["code"] <= old["manifest"]["versionCode"]:
             raise ValueError("el código de versión no ha aumentado")
     elif known and (details["device"] == "Móvil" or details["signer"] not in {a["signer"] for a in known.values()}):
@@ -142,8 +136,9 @@ def inspect(project):
             candidates.setdefault(slot(proposal), []).append(proposal)
     updates = []
     for pkg, variants in candidates.items():
-        if len(variants) > 1 and pkg in registered:
-            selected = [a for a in variants if a["asset"] == registered[pkg]["asset"]]
+        pinned = WATCH.get(pkg[5:]) if pkg.startswith("wear:") else registered.get(pkg)
+        if len(variants) > 1 and pinned:
+            selected = [a for a in variants if a["asset"] == pinned["asset"]]
             if selected:
                 variants = selected
         if len(variants) != 1:

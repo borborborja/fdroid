@@ -17,11 +17,11 @@ D4D0019541D8043E98534A6CE28688BC205C8585EEDA401DCA66AA3DE4134D5D
 
 Esta fuente independiente distribuye los APK originales de versiones públicas seleccionadas de GitHub. Cada app conserva su firma. Para actualizar una instalación existente, Android necesita que coincidan el paquete y la firma. Los requisitos de procesador y de versión de Android pueden limitar las aplicaciones que ves en el móvil.
 
-## Haul y Rumb en el reloj
+## Móvil, Wear OS y Android TV
 
-Abre el [catálogo para Wear OS](https://borborborja.github.io/fdroid/wear/) para descargar los APK del reloj o copia el [enlace de instalación con huella](https://borborborja.github.io/fdroid/wear/repo?fingerprint=D4D0019541D8043E98534A6CE28688BC205C8585EEDA401DCA66AA3DE4134D5D) en un cliente compatible. Para el móvil conserva el catálogo principal. Cada fuente utiliza el mismo certificado y su propio índice, porque cada pareja de APK comparte identificador de Android.
+Usa **Borja · Apps** en todos los dispositivos. [Haul](https://borborborja.github.io/fdroid/#com.bor_devs.shoplist) y [Rumb](https://borborborja.github.io/fdroid/#cat.rumb.app) incluyen un APK para móvil y otro para reloj en la misma ficha. En la web puedes elegir **Móvil** o **Wear OS**. En NexoDroid, selecciona el reloj, activa **Borja · Apps** en **Repos** y actualiza el índice.
 
-<img src="site/wear/qr.png" width="210" height="210" alt="Código QR de la fuente para Wear OS">
+Si utilizabas **Borja · Wear OS**, añade primero **Borja · Apps** si aún no la tienes. Actualiza el catálogo y elimina la fuente antigua de tu cliente. Las aplicaciones instaladas conservan su identificador, firma y datos.
 
 ## Publicar una actualización
 

@@ -14,7 +14,7 @@ import queue_pr
 
 BASE = "a"*40
 HEAD = "b"*40
-APP = next(iter(review.APPS))
+APP = next(pkg for pkg, app in review.APPS.items() if not app.get("device") and "wear" not in app)
 CURRENT = review.APPS[APP]
 OLD, = review.CATALOG[APP]["versions"].values()
 CODE = OLD["manifest"]["versionCode"]

@@ -6,7 +6,7 @@ Cada día a las **05:17 UTC** GitHub Actions revisa los repositorios públicos d
 
 En cada proyecto se consulta la última publicación estable marcada por GitHub. Se comprueban los archivos APK adjuntos, incluidas las variantes de distintas plataformas. Los borradores, las versiones preliminares, los paquetes de depuración y las aplicaciones privadas quedan fuera. Cuando falta un archivo instalable se conserva la versión ya publicada. La revisión de una publicación nueva detecta los archivos por su contenido y verifica el SHA-256 de GitHub, la firma y el manifiesto.
 
-Las aplicaciones registradas deben conservar el identificador, la firma y el dispositivo, además de aumentar el código de versión. Las variantes de reloj con el mismo identificador que la app móvil requieren revisión manual. Cada variante con identificador independiente tiene su propia ficha. Los conflictos quedan en el resumen de Actions.
+Las aplicaciones registradas deben conservar el identificador, la firma y el dispositivo, además de aumentar el código de versión. Las variantes de reloj con el mismo identificador que la app móvil se revisan por separado bajo la misma ficha. El alta inicial de una pareja de APK requiere revisión manual. Cada variante con identificador independiente tiene su propia ficha. Los conflictos quedan en el resumen de Actions.
 
 ## Una PR y un comando
 
@@ -22,7 +22,7 @@ El comando pide escribir `PUBLICAR`. Descarga otra vez los APK propuestos, valid
 
 - `./publicar --ensayo` ejecuta la firma y la comprobación en una copia temporal. Descarta los índices resultantes.
 - `./publicar --omitir org.ejemplo.app` deja ese paquete fuera de la publicación actual. Se puede repetir la opción. La revisión siguiente puede volver a proponerlo.
-- `./publicar --verificar` verifica los dos índices remotos y descarga todos los iconos y APK para cotejar sus SHA-256.
+- `./publicar --verificar` valida los índices v1 y v2 de la fuente y descarga todos los iconos y APK para cotejar sus SHA-256.
 - `python3 tools/review.py` consulta las versiones públicas desde local con GitHub CLI, en modo de solo lectura.
 
 Para nuevas aplicaciones, revisa especialmente el origen y la primera huella de firma. Las fichas se generan con el título, la licencia, la descripción y el icono disponibles en el proyecto. Puedes ajustar el texto en `metadata/` en una revisión de mantenimiento independiente.
@@ -41,8 +41,10 @@ GitHub puede suspender los flujos programados de repositorios públicos que acum
 
 ## Variantes de reloj con el mismo identificador que el móvil
 
-Haul y Rumb comparten paquete y certificado entre móvil y reloj. Para que las actualizaciones lleguen al dispositivo adecuado, cada versión de reloj tiene su propio registro en `wear/apps.json` y su índice en `site/wear/repo/`. El catálogo principal continúa usando `apps.json` y `site/repo/`. Activa la fuente correspondiente al dispositivo. La web de Wear OS incluye el QR y enlaces de descarga a las publicaciones originales.
+Haul y Rumb mantienen un único paquete por aplicación para conservar la sincronización entre el móvil y el reloj. Cada entrada de `apps.json` contiene la publicación de móvil y un objeto opcional `wear` con los datos del APK para Wear OS. Para el reloj se exigen el mismo proyecto y certificado, un SHA-256 propio y la función obligatoria `android.hardware.type.watch`. Las apps de reloj con identificador independiente, como NexoDroid, siguen usando un registro normal.
 
-La revisión agrupa los cambios de ambos catálogos en una sola PR. Usa `./publicar` y elige las aplicaciones que quieres publicar. El prefijo `wear:` solo identifica la variante de reloj dentro de la PR. Para omitirla usa `--omitir wear:ID_DE_PAQUETE`. Al firmar se comprueban el identificador original, el certificado del APK, el requisito de reloj en el manifiesto y el código anterior de esa misma variante. Para tareas manuales del índice de relojes usa `python3 tools/sign.py --wear`. La revisión de nuevas versiones se realiza con `python3 tools/review.py` y `./publicar --verificar` comprueba ambas fuentes.
+La revisión agrupa los cambios en una sola PR. Puedes omitir solo el reloj con `./publicar --omitir wear:ID_DE_PAQUETE` o solo el móvil con `./publicar --omitir ID_DE_PAQUETE`. El publicador compara las versiones con la variante que corresponda en el índice firmado. Actualizar una conserva la otra.
 
-Para incorporar otro reloj que comparta identificador con el móvil, registra su publicación en `wear/apps.json`, indica `device: Wear OS`, prepara la ficha y el icono en `wear/metadata/` y firma el índice de reloj antes de subirlo. Las variantes con paquete distinto ya se pueden proponer como aplicaciones independientes.
+El índice v2 identifica cada versión por el SHA-256 del archivo. Los nombres `PAQUETE_CODIGO.apk` y `PAQUETE_CODIGO_wear.apk` distinguen las descargas aunque coincidan los códigos. La ficha usa el mayor código estable de ambas variantes como `CurrentVersionCode` para que ninguna quede marcada como beta. El índice XML antiguo solo registra un APK por código. Conviene asignar códigos distintos a las próximas versiones para favorecer la compatibilidad con clientes antiguos.
+
+Para registrar una pareja nueva, comprueba los APK de GitHub, añade el registro `wear` dentro del paquete de móvil y conserva una sola ficha en `metadata/`. Ejecuta `python3 -B tools/sign.py` en el entorno de firma del propietario. Comprueba los dos archivos en los índices v1 y v2, las descargas en la web y la selección por dispositivo. Después de desplegar, ejecuta `./publicar --verificar`.
