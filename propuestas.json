@@ -1,0 +1,19 @@
+{
+  "cat.temps.watchface.collection": {
+    "abi": "Universal",
+    "asset": "TEMPS_20_esferes.apk",
+    "code": 1,
+    "device": "Wear OS",
+    "icon": "wear/icon.png",
+    "license": "Unknown",
+    "package": "cat.temps.watchface.collection",
+    "project": "temps-watchfaces",
+    "sdk": 33,
+    "sha256": "bae50b8aceb18c06a0d6f5683815913506934b4b8dd2a08230eeeecd5317b7c3",
+    "signer": "de38369008438d402a308b5d0b240d17fb53134a90a8f0c9330ea8ae4c14e459",
+    "summary": "20 esferes configurables per a Wear OS 4+, amb AOD AMOLED i complicacions natives.",
+    "tag": "v1.0.0",
+    "title": "TEMPS · 20 esferes",
+    "version": "1.0.0"
+  }
+}
