@@ -8,7 +8,7 @@ import sys
 import tempfile
 
 import yaml
-from assemble import ROOT, APPS, acquire, apk_name, variants, version_by_device
+from assemble import ROOT, APPS, acquire, apk_name, is_beta, variants, version_by_device
 from review import inspect_apk
 
 
@@ -44,7 +44,15 @@ def prepare_package(base, cache, package, app, previous):
     # F-Droid marca como beta todo código superior a CurrentVersionCode.
     # El histórico de cada variante se comprueba por separado en check_apk.
     current = max(builds, key=lambda a: a["code"])
-    doc.update(CurrentVersionCode=current["code"], CurrentVersion=current["version"])
+    if is_beta(package, app):
+        # Aún no hay una versión estable. En v1, que no tiene canales,
+        # identifica la prueba en cada idioma solo en la copia temporal.
+        doc.pop("CurrentVersion", None)
+        doc["CurrentVersionCode"] = 0
+        for summary in (base / "metadata" / package).glob("*/summary.txt"):
+            summary.write_text("Beta · " + summary.read_text())
+    else:
+        doc.update(CurrentVersionCode=current["code"], CurrentVersion=current["version"])
     path.write_text(yaml.safe_dump(doc, allow_unicode=True, sort_keys=False))
 
 

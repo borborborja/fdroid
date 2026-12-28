@@ -72,7 +72,10 @@ for package, app in index['packages'].items():
     else:
         subtitle = "v" + escape(versions[0][1]["manifest"]["versionName"])
         primary = f'<a href="{escape(url)}/releases/tag/{escape(info["tag"])}">Ver versión ↗</a>'
-        if not secondary:
+        if versions[0][1].get("releaseChannels") == ["Beta"]:
+            path = escape(versions[0][1]["file"]["name"])
+            primary = f'<a href="repo{path}" download aria-label="Descargar la beta de {escape(title)}">Descargar beta ↓</a>'
+        elif not secondary:
             path = escape(versions[0][1]["file"]["name"])
             secondary = f'<a href="repo{path}" download aria-label="Descargar APK de {escape(title)}">Descargar APK ↓</a>'
     cards.append((title.casefold(),f'''<li id="{escape(package)}">

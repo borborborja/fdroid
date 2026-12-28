@@ -1,0 +1,7 @@
+Con Mica Pocket puedes elegir la esfera, apagar la pantalla en reposo y mantener la conexión Bluetooth. Gestiona notas, avisos y agenda desde el teléfono. La app está en catalán y requiere Android 13 o posterior.
+
+Si usas la RC15 anterior, exporta las notas guardadas solo en el móvil y desinstala Mica antes de instalar esta versión. Ha cambiado la firma de Android.
+
+Para actualizar una Waveshare ESP32-S3 Touch AMOLED 1.75C de 32 MB con micaOS RC15, usa un teléfono con USB Host y un cable de datos. En Rellotge, pulsa «Instal·la per USB» y «Comprova el cable». Acepta el permiso y confirma con «Instal·la». El firmware viene incluido. Mantén el cable conectado hasta que arranque el reloj.
+
+Versión de prueba. El protocolo de escritura se ha comprobado en emulación. Falta validar el cable en un teléfono físico.

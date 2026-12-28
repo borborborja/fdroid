@@ -1,0 +1,15 @@
+Categories:
+- System
+License: Unknown
+SourceCode: https://github.com/borborborja/temps-watchfaces-v2
+IssueTracker: https://github.com/borborborja/temps-watchfaces-v2/issues
+Changelog: https://github.com/borborborja/temps-watchfaces-v2/releases
+Name: TEMPS · Vora · Wear OS
+Summary: Esfera independent TEMPS 2 per a Wear OS, amb fons, colors i complicacions
+  configurables.
+Description: Esfera independent TEMPS 2 per a Wear OS, amb fons, colors i complicacions
+  configurables.
+CurrentVersion: 2.0.0
+CurrentVersionCode: 1
+AllowedAPKSigningKeys:
+- 2d752a31478d67a706b47bc9db34faeddb9d77763788cb29ddcff4b4e0cb4fad
