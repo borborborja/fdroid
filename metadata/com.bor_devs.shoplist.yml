@@ -8,7 +8,7 @@ Name: Haul
 Summary: Lista de la compra compartida que funciona sin conexión.
 Description: Lista de la compra compartida que funciona sin conexión. La versión de
   Wear OS 3 o posterior permite consultar y marcar productos desde el reloj.
-CurrentVersion: 1.15.0
-CurrentVersionCode: 11500
+CurrentVersion: 1.16.0
+CurrentVersionCode: 11601
 AllowedAPKSigningKeys:
 - 5a57168c2c24413310aa1156b9545e0b3dcdc58a38fd7569aa2a2244b23914f3

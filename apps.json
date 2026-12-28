@@ -22,18 +22,18 @@
     }
   },
   "com.bor_devs.shoplist": {
-    "asset": "Haul-v1.14.1.apk",
+    "asset": "Haul-v1.16.0.apk",
     "project": "haul",
-    "sha256": "b8a735dceba8e6a4e07a0cba49425025b0f4e76f795177228c16234637347772",
+    "sha256": "d376fcf5bba114333e594f25a661bf4aa2def3c82bd323bed9a159fbd19e3ab0",
     "signer": "5a57168c2c24413310aa1156b9545e0b3dcdc58a38fd7569aa2a2244b23914f3",
-    "tag": "v1.14.1",
+    "tag": "v1.16.0",
     "wear": {
-      "asset": "Haul-wear-v1.15.0.apk",
+      "asset": "Haul-wear-v1.16.0.apk",
       "device": "Wear OS",
       "project": "haul",
-      "sha256": "ffc5a9c43c12107b687a415b76b63382406fcbf9433362e62304ee9b633c616e",
+      "sha256": "a6908a4d5c9ebc569e3b7eae2dcef8e8d22384ca75e152f0a11af6f91f4595f1",
       "signer": "5a57168c2c24413310aa1156b9545e0b3dcdc58a38fd7569aa2a2244b23914f3",
-      "tag": "v1.15.0"
+      "tag": "v1.16.0"
     }
   },
   "com.borja.langtooldroid": {
