@@ -1,3 +1,0 @@
-Connecta el mòbil al rellotge amb micaOS per personalitzar les esferes, transferir notes de veu i triar quins avisos vols veure al canell. També pots gravar i escoltar notes al mòbil.
-
-A Android 13 o posterior, obre Mica al telèfon. Al rellotge, ves a Apps → Bluetooth → Connecta i cerca el rellotge des del mòbil. Introdueix el codi de sis xifres que apareix a la pantalla del rellotge.

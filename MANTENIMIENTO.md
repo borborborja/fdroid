@@ -29,9 +29,9 @@ Para nuevas aplicaciones, revisa especialmente el origen y la primera huella de 
 
 ### Mica Pocket
 
-La [RC15 de Mica Pocket](https://github.com/borborborja/micaOS/releases/tag/micaOS-v0.9.0-rc15) es una excepción manual para Android 13 o posterior. Solo el SHA-256 aprobado de `cat.micaos.pocket` entra en el canal Beta. Hasta que haya una versión estable, `CurrentVersionCode` vale 0. El índice v2 indica el canal y el resumen traducido identifica la beta también en v1.
+[Mica Pocket 0.9.0-rc15.1](https://github.com/borborborja/micaOS/releases/tag/pocket-v0.9.0-rc15.1) reúne la configuración y la instalación USB para Android 13 o posterior. Es la única ficha del proyecto. La RC15 se firmó en otro equipo y su clave no está disponible aquí. Se retiró `cat.micaos.pocket` del catálogo y se registró `cat.micaos.android` con su propio certificado. La firma de los índices se conserva. Al migrar desde la RC15, exporta primero los datos que solo tengas en el móvil, desinstala Mica e instala Mica Pocket.
 
-La revisión diaria sigue buscando versiones estables. Para sustituir la RC15 debe aumentar el código de versión y conservarse el certificado. Si el proyecto cambia de clave, revisa la migración antes de publicar. Mantén las comprobaciones de firma. La excepción deja de aplicarse al cambiar el APK.
+Solo el SHA-256 aprobado del nuevo paquete se publica como Beta. Mientras no haya versión estable, `CurrentVersionCode` vale 0. El índice v2 indica el canal y el resumen traducido identifica la beta también en v1. Para las siguientes actualizaciones conserva el certificado de este paquete y aumenta el código de versión. La excepción caduca al cambiar el APK y la revisión diaria sigue buscando versiones estables.
 
 ### Negative Vibes
 

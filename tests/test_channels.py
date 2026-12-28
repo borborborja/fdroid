@@ -1,4 +1,4 @@
-"""El permiso para distribuir la RC15 no se hereda al cambiar de APK."""
+"""El permiso para distribuir Mica Pocket no se hereda al cambiar de APK."""
 import json
 from pathlib import Path
 import sys
@@ -10,13 +10,15 @@ from assemble import APPS, ROOT, checked_versions, is_beta
 
 class ReleaseChannels(unittest.TestCase):
     def test_only_approved_apk_is_beta(self):
-        digest = "80ec63ddd9e64c98359390020ebb3e6e7b6ffc2e5704d3470ae459ae49aeffc6"
-        for pkg, sha, beta in (("cat.micaos.pocket", digest, True),
-                               ("cat.micaos.pocket", "a" * 64, False),
+        digest = "b86c930ac03fee448a9ffa2ff52f047f97ff2589eac1bd2fef2ef9798ab57971"
+        for pkg, sha, beta in (("cat.micaos.android", digest, True),
+                               ("cat.micaos.android", "a" * 64, False),
+                               ("cat.micaos.pocket", digest, False),
+                               ("cat.micaos.android", "80ec63ddd9e64c98359390020ebb3e6e7b6ffc2e5704d3470ae459ae49aeffc6", False),
                                ("org.example.other", digest, False)):
             app = dict(sha256=sha, signer="b" * 64)
-            version = dict(file=dict(name=f"/{pkg}_15.apk", sha256=sha),
-                           manifest=dict(versionCode=15, signer=dict(sha256=[app["signer"]])))
+            version = dict(file=dict(name=f"/{pkg}_16.apk", sha256=sha),
+                           manifest=dict(versionCode=16, signer=dict(sha256=[app["signer"]])))
             entry = {"versions": {sha: version}}
             for channels in ([], ["Beta"], ["Beta", "Nightly"]):
                 with self.subTest(package=pkg, sha=sha, channels=channels):
@@ -26,6 +28,14 @@ class ReleaseChannels(unittest.TestCase):
                     else:
                         with self.assertRaises(ValueError):
                             checked_versions(pkg, app, entry)
+
+    def test_single_pocket_listing(self):
+        pocket = [pkg for pkg, app in APPS.items() if app["project"] == "micaOS"]
+        self.assertEqual(pocket, ["cat.micaos.android"])
+        for name in ("index-v1.json", "index-v2.json"):
+            index = json.loads((ROOT / "site/repo" / name).read_text())
+            self.assertNotIn("cat.micaos.pocket", index["packages"])
+            self.assertIn(pocket[0], index["packages"])
 
     def test_beta_listing_in_both_indexes_and_website(self):
         repo = ROOT / "site/repo"

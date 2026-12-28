@@ -1,3 +1,0 @@
-Connect your phone to your micaOS watch to customize watch faces, transfer voice notes and choose which notifications appear on your wrist. You can also record and play notes on your phone.
-
-On Android 13 or later, open Mica on your phone. On the watch, go to Apps → Bluetooth → Connecta, then search for the watch from your phone. Enter the six-digit code shown on the watch.

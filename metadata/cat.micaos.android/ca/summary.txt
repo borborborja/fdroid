@@ -1,0 +1,1 @@
+Configura micaOS per Bluetooth i actualitza el rellotge per USB.

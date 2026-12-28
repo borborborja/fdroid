@@ -1,3 +1,0 @@
-Conecta el móvil a tu reloj con micaOS para personalizar las esferas, transferir notas de voz y elegir qué avisos quieres ver en la muñeca. También puedes grabar y escuchar notas en el móvil.
-
-En Android 13 o posterior, abre Mica en el teléfono. En el reloj, entra en Apps → Bluetooth → Connecta y busca el reloj desde el móvil. Introduce el código de seis cifras que aparece en la pantalla del reloj.
