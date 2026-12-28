@@ -1,1 +1,1 @@
-Configura micaOS i actualitza o formata el rellotge per USB.
+Vincula la Mica per Bluetooth i actualitza el rellotge per USB.

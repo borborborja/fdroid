@@ -1,7 +1,9 @@
-Manage the display, Bluetooth, notes, notifications and calendar. The interface is in Catalan. Requires Android 13 or later. You can update Mica Pocket 0.9.0-rc15.1 directly. Only users of the older “Mica” app need to export phone notes before uninstalling it.
+Manage the display, notes, notifications and calendar. The interface is in Catalan. Requires Android 13 or later. You can update either of the last two Mica Pocket betas directly. If you still use the older “Mica” app, export your phone notes before uninstalling it.
 
-For a 32 MB Waveshare ESP32-S3 Touch AMOLED 1.75C running micaOS, use a data cable and a phone with USB Host. “Rellotge → Instal·la per USB” keeps your data by default. USB beta 2 firmware is included.
+For a 32 MB Waveshare ESP32-S3 Touch AMOLED 1.75C running micaOS, use a data cable and a phone with USB Host. Choose “Rellotge → Instal·la per USB → Actualitza i conserva les dades”. USB beta 3 is included and works without pairing the watch. Formatting is optional and permanently erases watch data.
 
-To erase all watch data, select “Instal·la i formata el rellotge”, tap “Comprova el cable”, grant USB access, type ESBORRA and tap “Formata”. Wait for the watch to confirm the reset and show its face again. On the watch, you can also use “Settings → Format watch”. Back up your files first. Erasing is permanent and requires pairing the watch again. Your phone data stays intact.
+Tap “Bluetooth” below the QR code on the watch or open “Apps → Bluetooth → Show Bluetooth PIN”. In Pocket, select “Connecta per Bluetooth”. If your previous pairing fails, open “Ajuda amb el PIN i l’enllaç”. You can recover the connection without formatting the watch.
 
-Beta software. Tested in emulation. The physical USB connection to a phone still needs testing.
+On the watch, open “Settings → Connections” and select “Bluetooth » Wi-Fi” to use known networks when your phone is out of range. When Bluetooth reconnects, the watch puts Wi-Fi to sleep. Enable “Sempre connectada” in Pocket for background reconnection.
+
+Beta software. Tested in emulation. USB and radio connections still need testing on physical devices.

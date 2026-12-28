@@ -1,7 +1,9 @@
-Gestiona la pantalla, el Bluetooth, las notas, los avisos y la agenda. La interfaz está en catalán y requiere Android 13 o posterior. Si tienes Mica Pocket 0.9.0-rc15.1, actualiza directamente. Solo si conservas la antigua app «Mica», exporta las notas del móvil antes de desinstalarla.
+Gestiona la pantalla, las notas, los avisos y la agenda. La interfaz está en catalán y requiere Android 13 o posterior. Puedes actualizar directamente las dos betas anteriores de Mica Pocket. Si aún usas la antigua app «Mica», exporta las notas del móvil antes de desinstalarla.
 
-Para la Waveshare ESP32-S3 Touch AMOLED 1.75C de 32 MB con micaOS, conecta un cable de datos a un móvil con USB Host. En «Rellotge → Instal·la per USB» se conservan los datos por defecto. El firmware USB beta 2 viene incluido.
+Para la Waveshare ESP32-S3 Touch AMOLED 1.75C de 32 MB con micaOS, conecta un cable de datos a un móvil con USB Host. En «Rellotge → Instal·la per USB» deja marcado «Actualitza i conserva les dades». Incluye USB beta 3 y funciona sin tener que vincular el reloj. El formateo es opcional y borra los datos del reloj de forma irreversible.
 
-Para borrar todos los datos del reloj, elige «Instal·la i formata el rellotge», pulsa «Comprova el cable», acepta el permiso USB, escribe ESBORRA y pulsa «Formata». Espera a que el reloj confirme el formateo y vuelva a la esfera. En el reloj también puedes hacerlo desde «Ajustes → Formatear». Haz una copia antes. El borrado es irreversible y tendrás que volver a vincular la Mica. Los datos del móvil se conservan.
+En el reloj pulsa «Bluetooth» bajo el QR o abre «Apps → Bluetooth → Mostrar PIN Bluetooth». En Pocket elige «Connecta per Bluetooth». Si el vínculo anterior falla, abre «Ajuda amb el PIN i l’enllaç». Puedes recuperar la conexión sin formatear.
 
-Versión de prueba. Se ha probado en emulación. Falta validar el cable en un teléfono físico.
+En «Ajustes → Conexiones» del reloj, elige “Bluetooth » Wi-Fi” para usar redes conocidas cuando se aleje el móvil. Al recuperar la conexión Bluetooth, el reloj dejará la Wi-Fi en reposo. En Pocket, activa «Sempre connectada» para reconectar en segundo plano.
+
+Versión de prueba. Se ha probado en emulación. Falta validar el cable y las conexiones en los dispositivos físicos.
