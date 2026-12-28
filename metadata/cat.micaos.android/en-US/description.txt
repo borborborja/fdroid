@@ -1,11 +1,9 @@
-Manage the display, notes, alerts and calendar on Android 13 or later. The interface is in Catalan. Beta 4 updates Mica Pocket in place. If you still use the original Mica app, export any notes stored only on your phone before removing it.
+Open “Rellotge → Catàleg” in Mica Pocket. Pick from 9 watch faces, 3 pets and 14 apps, transfer them over Bluetooth and confirm each change on your watch. Use “Instal·lats” to activate or uninstall content. Add trusted HTTPS sources under “Repositoris” and send their addresses to your watch.
 
-Connect a 32 MB Waveshare ESP32-S3 Touch AMOLED 1.75C to a USB Host phone with a data cable. In “Rellotge → Instal·la per USB”, keep “Actualitza i conserva les dades” selected. USB beta 4 is included and works without Bluetooth. Optional formatting permanently erases watch data.
+Beta 5 updates the same Android 13+ app in place. The interface is in Catalan. If you still use the original Mica app, export any notes stored only on your phone before switching.
 
-Toggle “Aixeca per activar” under “Rellotge → Pantalla i repòs”. Press BOOT once to open the watch. If locked, enter your PIN or pattern. On the watch, “Ajustos → Bloqueig → Bloqueja en repòs” lets you delay the lock for up to 30 minutes after automatic standby. Anyone can open the watch during that time.
+To install USB beta 5 on a 32 MB Waveshare ESP32-S3 Touch AMOLED 1.75C, connect it to a USB Host phone with a data cable. Under “Rellotge → Instal·la per USB”, keep “Actualitza i conserva les dades” selected. Formatting deletes your watch data.
 
-To open the power menu, hold BOOT and PWR together and release them when it appears. You can also tap the red button in quick settings.
+Open “Apps → Catàleg → Explora per Wi-Fi” directly on the watch. “Instal·lats” works offline too. Removing a repository keeps installed content. Uninstalling an app deletes its local data.
 
-Prioritize Bluetooth or known Wi-Fi networks under “Ajustos → Connexions”. In Pocket, turn on “Sempre connectada” to reconnect in the background. For help pairing again, open “Ajuda amb el PIN i l’enllaç”.
-
-Test release verified in emulation. The gesture and cable still need testing on physical devices.
+Pocket also manages display settings, notes, alerts, calendar events and Bluetooth reconnection. Tested with emulated Android and ESP32-S3 in QEMU. Testing on the physical board is pending.

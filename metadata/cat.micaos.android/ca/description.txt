@@ -1,11 +1,9 @@
-Gestiona la pantalla, les notes, els avisos i l’agenda. Cal Android 13 o posterior. La beta 4 actualitza la mateixa aplicació Mica Pocket. Si encara fas servir l’app antiga «Mica», exporta primer les notes que només tinguis al mòbil.
+A Mica Pocket, obre «Rellotge → Catàleg». Tria entre 9 esferes, 3 mascotes i 14 apps, envia-les per Bluetooth i confirma cada canvi a la Mica. A «Instal·lats» pots activar o desinstal·lar el contingut del rellotge. A «Repositoris» pots afegir fonts HTTPS de confiança i enviar-ne l’adreça al rellotge.
 
-Connecta la Waveshare ESP32-S3 Touch AMOLED 1.75C de 32 MB amb un cable de dades a un mòbil amb USB Host. A «Rellotge → Instal·la per USB» deixa marcada l’opció «Actualitza i conserva les dades». Inclou USB beta 4 i funciona sense Bluetooth. El format opcional esborra les dades del rellotge de manera irreversible.
+La beta 5 actualitza la mateixa aplicació d’Android 13 o posterior. Si encara fas servir l’app antiga «Mica», exporta primer les notes que només tinguis al mòbil.
 
-Activa o desactiva «Aixeca per activar» a «Rellotge → Pantalla i repòs». Prem BOOT un cop per obrir la Mica. Si ja està bloquejada, et demanarà el PIN o el patró. Al rellotge, «Ajustos → Bloqueig → Bloqueja en repòs» permet esperar fins a 30 minuts després del repòs automàtic. Durant l’espera qualsevol persona pot obrir el rellotge.
+Per instal·lar USB beta 5 a la Waveshare ESP32-S3 Touch AMOLED 1.75C de 32 MB, connecta-la per cable de dades a un mòbil amb USB Host. A «Rellotge → Instal·la per USB» deixa seleccionada «Actualitza i conserva les dades». Formatar esborra les dades del rellotge.
 
-Per obrir el menú d’apagada mantén premuts BOOT i PWR alhora i deixa’ls anar quan aparegui. També pots tocar el botó vermell del panell de dreceres.
+Ja pots obrir «Apps → Catàleg → Explora per Wi-Fi» directament a la Mica. «Instal·lats» funciona fins i tot sense connexió. Treure un repositori conserva el contingut instal·lat. Desinstal·lar una app elimina les dades locals que hi estan associades.
 
-Pots donar prioritat al Bluetooth o a les xarxes Wi-Fi conegudes des d’«Ajustos → Connexions». A Pocket, «Sempre connectada» permet recuperar l’enllaç en segon pla. Si et cal tornar a vincular la Mica, obre «Ajuda amb el PIN i l’enllaç».
-
-Versió de prova verificada en emulació. Falta provar el gest i el cable amb dispositius físics.
+Pocket també permet configurar la pantalla, gestionar les notes i els avisos, compartir l’agenda i recuperar la connexió Bluetooth. La versió de prova s’ha verificat amb Android emulat i ESP32-S3 en QEMU. Queda pendent la prova a la placa física.

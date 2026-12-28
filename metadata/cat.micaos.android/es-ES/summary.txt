@@ -1,1 +1,1 @@
-Configura la Mica, activa la pantalla al levantarla y actualiza por USB.
+Instala esferas, mascotas y apps en la Mica y actualízala por USB.
