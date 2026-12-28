@@ -1,0 +1,15 @@
+Categories:
+- System
+License: Unknown
+SourceCode: https://github.com/borborborja/temps-watchfaces
+IssueTracker: https://github.com/borborborja/temps-watchfaces/issues
+Changelog: https://github.com/borborborja/temps-watchfaces/releases
+Name: TEMPS · 20 esferes · Wear OS
+Summary: 20 esferes configurables per a Wear OS 4+, amb AOD AMOLED i complicacions
+  natives.
+Description: 20 esferes configurables per a Wear OS 4+, amb AOD AMOLED i complicacions
+  natives.
+CurrentVersion: 1.0.0
+CurrentVersionCode: 1
+AllowedAPKSigningKeys:
+- de38369008438d402a308b5d0b240d17fb53134a90a8f0c9330ea8ae4c14e459
