@@ -21,6 +21,14 @@
       "tag": "v1.91.0"
     }
   },
+  "cat.temps.watchface.collection": {
+    "asset": "TEMPS_20_esferes.apk",
+    "device": "Wear OS",
+    "project": "temps-watchfaces",
+    "sha256": "bae50b8aceb18c06a0d6f5683815913506934b4b8dd2a08230eeeecd5317b7c3",
+    "signer": "de38369008438d402a308b5d0b240d17fb53134a90a8f0c9330ea8ae4c14e459",
+    "tag": "v1.0.0"
+  },
   "com.bor_devs.shoplist": {
     "asset": "Haul-v1.16.0.apk",
     "project": "haul",
