@@ -1,9 +1,11 @@
-Manage the display, notes, notifications and calendar. The interface is in Catalan. Requires Android 13 or later. You can update either of the last two Mica Pocket betas directly. If you still use the older “Mica” app, export your phone notes before uninstalling it.
+Manage the display, notes, alerts and calendar on Android 13 or later. The interface is in Catalan. Beta 4 updates Mica Pocket in place. If you still use the original Mica app, export any notes stored only on your phone before removing it.
 
-For a 32 MB Waveshare ESP32-S3 Touch AMOLED 1.75C running micaOS, use a data cable and a phone with USB Host. Choose “Rellotge → Instal·la per USB → Actualitza i conserva les dades”. USB beta 3 is included and works without pairing the watch. Formatting is optional and permanently erases watch data.
+Connect a 32 MB Waveshare ESP32-S3 Touch AMOLED 1.75C to a USB Host phone with a data cable. In “Rellotge → Instal·la per USB”, keep “Actualitza i conserva les dades” selected. USB beta 4 is included and works without Bluetooth. Optional formatting permanently erases watch data.
 
-Tap “Bluetooth” below the QR code on the watch or open “Apps → Bluetooth → Show Bluetooth PIN”. In Pocket, select “Connecta per Bluetooth”. If your previous pairing fails, open “Ajuda amb el PIN i l’enllaç”. You can recover the connection without formatting the watch.
+Toggle “Aixeca per activar” under “Rellotge → Pantalla i repòs”. Press BOOT once to open the watch. If locked, enter your PIN or pattern. On the watch, “Ajustos → Bloqueig → Bloqueja en repòs” lets you delay the lock for up to 30 minutes after automatic standby. Anyone can open the watch during that time.
 
-On the watch, open “Settings → Connections” and select “Bluetooth » Wi-Fi” to use known networks when your phone is out of range. When Bluetooth reconnects, the watch puts Wi-Fi to sleep. Enable “Sempre connectada” in Pocket for background reconnection.
+To open the power menu, hold BOOT and PWR together and release them when it appears. You can also tap the red button in quick settings.
 
-Beta software. Tested in emulation. USB and radio connections still need testing on physical devices.
+Prioritize Bluetooth or known Wi-Fi networks under “Ajustos → Connexions”. In Pocket, turn on “Sempre connectada” to reconnect in the background. For help pairing again, open “Ajuda amb el PIN i l’enllaç”.
+
+Test release verified in emulation. The gesture and cable still need testing on physical devices.

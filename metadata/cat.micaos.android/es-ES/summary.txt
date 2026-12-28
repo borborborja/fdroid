@@ -1,1 +1,1 @@
-Vincula la Mica por Bluetooth y actualiza el reloj por USB.
+Configura la Mica, activa la pantalla al levantarla y actualiza por USB.

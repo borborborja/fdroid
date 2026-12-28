@@ -1,9 +1,11 @@
-Gestiona la pantalla, las notas, los avisos y la agenda. La interfaz está en catalán y requiere Android 13 o posterior. Puedes actualizar directamente las dos betas anteriores de Mica Pocket. Si aún usas la antigua app «Mica», exporta las notas del móvil antes de desinstalarla.
+Gestiona la pantalla, las notas, los avisos y la agenda desde Android 13 o posterior. La interfaz está en catalán. La beta 4 actualiza Mica Pocket en el mismo sitio. Si aún usas la aplicación antigua «Mica», exporta primero las notas que solo tengas en el móvil.
 
-Para la Waveshare ESP32-S3 Touch AMOLED 1.75C de 32 MB con micaOS, conecta un cable de datos a un móvil con USB Host. En «Rellotge → Instal·la per USB» deja marcado «Actualitza i conserva les dades». Incluye USB beta 3 y funciona sin tener que vincular el reloj. El formateo es opcional y borra los datos del reloj de forma irreversible.
+Conecta la Waveshare ESP32-S3 Touch AMOLED 1.75C de 32 MB a un móvil con USB Host mediante un cable de datos. En «Rellotge → Instal·la per USB» deja marcado «Actualitza i conserva les dades». USB beta 4 viene incluido y funciona sin Bluetooth. El formateo opcional borra los datos del reloj de forma irreversible.
 
-En el reloj pulsa «Bluetooth» bajo el QR o abre «Apps → Bluetooth → Mostrar PIN Bluetooth». En Pocket elige «Connecta per Bluetooth». Si el vínculo anterior falla, abre «Ajuda amb el PIN i l’enllaç». Puedes recuperar la conexión sin formatear.
+Activa o desactiva «Aixeca per activar» en «Rellotge → Pantalla i repòs». Pulsa BOOT una vez para abrir la Mica. Si ya está bloqueada, te pedirá el PIN o el patrón. En el reloj, «Ajustos → Bloqueig → Bloqueja en repòs» permite esperar hasta 30 minutos tras el reposo automático. Durante la espera, cualquiera puede acceder al reloj.
 
-En «Ajustes → Conexiones» del reloj, elige “Bluetooth » Wi-Fi” para usar redes conocidas cuando se aleje el móvil. Al recuperar la conexión Bluetooth, el reloj dejará la Wi-Fi en reposo. En Pocket, activa «Sempre connectada» para reconectar en segundo plano.
+Para abrir el menú de apagado, mantén pulsados BOOT y PWR a la vez y suéltalos en cuanto aparezca. También puedes tocar el botón rojo de los accesos rápidos.
 
-Versión de prueba. Se ha probado en emulación. Falta validar el cable y las conexiones en los dispositivos físicos.
+Puedes priorizar Bluetooth o las redes Wi-Fi conocidas desde «Ajustos → Connexions». En Pocket, «Sempre connectada» mantiene la reconexión en segundo plano. Si necesitas repetir la vinculación, abre «Ajuda amb el PIN i l’enllaç».
+
+Versión de prueba verificada en emulación. Falta probar el gesto y el cable en dispositivos físicos.
