@@ -1,1 +1,0 @@
-Manage your micaOS watch over Bluetooth from your phone.

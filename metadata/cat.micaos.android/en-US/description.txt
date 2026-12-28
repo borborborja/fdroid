@@ -1,0 +1,7 @@
+Choose a watch face, turn the screen off during standby and stay connected over Bluetooth. Manage notes, alerts and calendar events from your phone. The interface is in Catalan. Requires Android 13 or later.
+
+When moving from the original RC15, export any notes you keep only on your phone and uninstall Mica before installing this version. The Android signing certificate has changed.
+
+To update a 32 MB Waveshare ESP32-S3 Touch AMOLED 1.75C running micaOS RC15, use a phone with USB Host and a data cable. In Rellotge, tap “Instal·la per USB” and “Comprova el cable”. Grant USB access and confirm with “Instal·la”. The firmware is included. Leave the cable connected until the watch starts.
+
+Beta software. Flashing has been tested in emulation. The physical USB connection to a phone still needs testing.
