@@ -1,1 +1,1 @@
-Manage Mica, enable raise to wake and update over USB.
+Install faces, pets and apps on Mica and update your watch over USB.
