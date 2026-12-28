@@ -1,0 +1,1 @@
+Gestiona el rellotge amb micaOS per Bluetooth des del mòbil.

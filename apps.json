@@ -1,4 +1,11 @@
 {
+  "cat.micaos.pocket": {
+    "asset": "Mica-candidate.apk",
+    "project": "micaOS",
+    "sha256": "80ec63ddd9e64c98359390020ebb3e6e7b6ffc2e5704d3470ae459ae49aeffc6",
+    "signer": "0cf117b8a3ff3def69aa24d238519ce63a918a94b8f5bb9e91819c62616d9535",
+    "tag": "micaOS-v0.9.0-rc15"
+  },
   "cat.plou": {
     "asset": "plou-1.2.1.apk",
     "project": "plou",

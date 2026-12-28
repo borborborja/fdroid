@@ -1,0 +1,11 @@
+Categories:
+- Connectivity
+License: MIT
+WebSite: https://borborborja.github.io/micaOS/
+SourceCode: https://github.com/borborborja/micaOS
+IssueTracker: https://github.com/borborborja/micaOS/issues
+Changelog: https://github.com/borborborja/micaOS/releases
+Name: Mica Pocket
+CurrentVersionCode: 0
+AllowedAPKSigningKeys:
+- 0cf117b8a3ff3def69aa24d238519ce63a918a94b8f5bb9e91819c62616d9535
