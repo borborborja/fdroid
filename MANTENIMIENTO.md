@@ -27,6 +27,12 @@ El comando pide escribir `PUBLICAR`. Descarga otra vez los APK propuestos, valid
 
 Para nuevas aplicaciones, revisa especialmente el origen y la primera huella de firma. Las fichas se generan con el título, la licencia, la descripción y el icono disponibles en el proyecto. Puedes ajustar el texto en `metadata/` en una revisión de mantenimiento independiente.
 
+### Mica Pocket
+
+La [RC15 de Mica Pocket](https://github.com/borborborja/micaOS/releases/tag/micaOS-v0.9.0-rc15) es una excepción manual para Android 13 o posterior. Solo el SHA-256 aprobado de `cat.micaos.pocket` entra en el canal Beta. Hasta que haya una versión estable, `CurrentVersionCode` vale 0. El índice v2 indica el canal y el resumen traducido identifica la beta también en v1.
+
+La revisión diaria sigue buscando versiones estables. Para sustituir la RC15 debe aumentar el código de versión y conservarse el certificado. Si el proyecto cambia de clave, revisa la migración antes de publicar. Mantén las comprobaciones de firma. La excepción deja de aplicarse al cambiar el APK.
+
 ### Negative Vibes
 
 El APK firmado y su suma SHA-256 se publican en [Releases del catálogo](https://github.com/borborborja/fdroid/releases?q=negative-vibes) con etiquetas `negative-vibes-vX.Y.Z`. Para actualizarlo, comprueba el identificador `io.github.borborborja.negativevibes`, el certificado y el incremento del código de versión. Deja la publicación como la más reciente para que la detecte la revisión diaria.

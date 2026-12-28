@@ -13,6 +13,12 @@ APPS = json.loads((ROOT / "apps.json").read_text())
 WATCH = {pkg: app["wear"] for pkg, app in APPS.items() if "wear" in app}
 
 
+def is_beta(package, record):
+    """Excepción manual para el APK de Mica Pocket RC15, sin ampliar la revisión diaria."""
+    return (package == "cat.micaos.pocket"
+            and record["sha256"] == "80ec63ddd9e64c98359390020ebb3e6e7b6ffc2e5704d3470ae459ae49aeffc6")
+
+
 def slot(record):
     """Clave de propuesta separada del identificador Android real."""
     pkg = record["package"]
@@ -61,8 +67,9 @@ def checked_versions(package, app, entry):
     result = []
     for i, record in enumerate(records):
         version = version_by_device(entry, record.get("device") == "Wear OS")
-        if not version or version.get("releaseChannels"):
-            raise ValueError(f"Falta una versión estable de {package}")
+        expected = ["Beta"] if is_beta(package, record) else []
+        if not version or version.get("releaseChannels", []) != expected:
+            raise ValueError(f"Falta la versión de {package} en el canal aprobado")
         file, manifest = version["file"], version["manifest"]
         if manifest["signer"]["sha256"] != [record["signer"]]:
             raise ValueError(f"Certificado diferente en {package}")
