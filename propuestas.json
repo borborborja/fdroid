@@ -1,0 +1,19 @@
+{
+  "io.github.borborborja.negativevibes": {
+    "abi": "arm64-v8a x86_64",
+    "asset": "negative-vibes-android-0.1.0.apk",
+    "code": 1,
+    "device": "Móvil",
+    "icon": "metadata/io.github.borborborja.negativevibes/en-US/icon.png",
+    "license": "GPL-3.0-or-later",
+    "package": "io.github.borborborja.negativevibes",
+    "project": "fdroid",
+    "sdk": 26,
+    "sha256": "2936ca6ae1aad86253e9ce60cef8957f735400e2af9bfb01133ff343b68946d5",
+    "signer": "433610b1881dc2020e3acc4401d136ecf120d7077cc744d259cf64f5224ddadf",
+    "summary": "Revela negativos y diapositivas en el móvil. Escaneo por USB en pruebas.",
+    "tag": "negative-vibes-v0.1.0",
+    "title": "Negative Vibes",
+    "version": "0.1.0"
+  }
+}
