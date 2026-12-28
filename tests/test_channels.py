@@ -10,15 +10,16 @@ from assemble import APPS, ROOT, checked_versions, is_beta
 
 class ReleaseChannels(unittest.TestCase):
     def test_only_approved_apk_is_beta(self):
-        digest = "b86c930ac03fee448a9ffa2ff52f047f97ff2589eac1bd2fef2ef9798ab57971"
+        digest = "041485fd7061e0545c0d6f7b7480f24ab658d2b286e1146383ac8c582a276167"
         for pkg, sha, beta in (("cat.micaos.android", digest, True),
                                ("cat.micaos.android", "a" * 64, False),
                                ("cat.micaos.pocket", digest, False),
+                               ("cat.micaos.android", "b86c930ac03fee448a9ffa2ff52f047f97ff2589eac1bd2fef2ef9798ab57971", False),
                                ("cat.micaos.android", "80ec63ddd9e64c98359390020ebb3e6e7b6ffc2e5704d3470ae459ae49aeffc6", False),
                                ("org.example.other", digest, False)):
             app = dict(sha256=sha, signer="b" * 64)
-            version = dict(file=dict(name=f"/{pkg}_16.apk", sha256=sha),
-                           manifest=dict(versionCode=16, signer=dict(sha256=[app["signer"]])))
+            version = dict(file=dict(name=f"/{pkg}_17.apk", sha256=sha),
+                           manifest=dict(versionCode=17, signer=dict(sha256=[app["signer"]])))
             entry = {"versions": {sha: version}}
             for channels in ([], ["Beta"], ["Beta", "Nightly"]):
                 with self.subTest(package=pkg, sha=sha, channels=channels):

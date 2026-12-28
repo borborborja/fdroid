@@ -1,7 +1,7 @@
-Amb Mica Pocket pots triar l’esfera, apagar la pantalla en repòs i mantenir la connexió Bluetooth. Gestiona les notes, els avisos i l’agenda des del mòbil. Cal Android 13 o posterior.
+Gestiona la pantalla, el Bluetooth, les notes, els avisos i l’agenda. Cal Android 13 o posterior. Si tens Mica Pocket 0.9.0-rc15.1, actualitza-la directament. Només si encara fas servir l’app antiga «Mica», exporta primer les notes del mòbil abans de desinstal·lar-la.
 
-Si fas servir la RC15 anterior, exporta les notes que només tinguis al mòbil i desinstal·la Mica abans d’instal·lar aquesta versió. Ha canviat la signatura d’Android.
+Per a la Waveshare ESP32-S3 Touch AMOLED 1.75C de 32 MB amb micaOS, connecta un cable de dades a un mòbil amb USB Host. A «Rellotge → Instal·la per USB» es conserven les dades per defecte. El firmware USB beta 2 està inclòs.
 
-Per actualitzar una Waveshare ESP32-S3 Touch AMOLED 1.75C de 32 MB amb micaOS RC15, fes servir un mòbil amb USB Host i un cable de dades. A Rellotge, toca «Instal·la per USB» i «Comprova el cable». Accepta el permís i confirma amb «Instal·la». El firmware està inclòs. Mantén el cable connectat fins que arrenqui el rellotge.
+Per esborrar totes les dades del rellotge, tria «Instal·la i formata el rellotge», toca «Comprova el cable», accepta el permís USB, escriu ESBORRA i prem «Formata». Espera la confirmació del rellotge i que torni l’esfera. També pots fer-ho al rellotge des d’«Ajustos → Formata». Desa una còpia abans. És irreversible i hauràs de tornar a vincular la Mica. Les dades del mòbil es conserven.
 
-Versió de prova. S’ha comprovat el protocol d’escriptura en emulació. Falta validar el cable en un telèfon físic.
+Versió de prova. S’ha provat en emulació. Falta validar el cable en un telèfon físic.

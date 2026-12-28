@@ -1,7 +1,7 @@
-Choose a watch face, turn the screen off during standby and stay connected over Bluetooth. Manage notes, alerts and calendar events from your phone. The interface is in Catalan. Requires Android 13 or later.
+Manage the display, Bluetooth, notes, notifications and calendar. The interface is in Catalan. Requires Android 13 or later. You can update Mica Pocket 0.9.0-rc15.1 directly. Only users of the older “Mica” app need to export phone notes before uninstalling it.
 
-When moving from the original RC15, export any notes you keep only on your phone and uninstall Mica before installing this version. The Android signing certificate has changed.
+For a 32 MB Waveshare ESP32-S3 Touch AMOLED 1.75C running micaOS, use a data cable and a phone with USB Host. “Rellotge → Instal·la per USB” keeps your data by default. USB beta 2 firmware is included.
 
-To update a 32 MB Waveshare ESP32-S3 Touch AMOLED 1.75C running micaOS RC15, use a phone with USB Host and a data cable. In Rellotge, tap “Instal·la per USB” and “Comprova el cable”. Grant USB access and confirm with “Instal·la”. The firmware is included. Leave the cable connected until the watch starts.
+To erase all watch data, select “Instal·la i formata el rellotge”, tap “Comprova el cable”, grant USB access, type ESBORRA and tap “Formata”. Wait for the watch to confirm the reset and show its face again. On the watch, you can also use “Settings → Format watch”. Back up your files first. Erasing is permanent and requires pairing the watch again. Your phone data stays intact.
 
-Beta software. Flashing has been tested in emulation. The physical USB connection to a phone still needs testing.
+Beta software. Tested in emulation. The physical USB connection to a phone still needs testing.
