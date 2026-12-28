@@ -1,0 +1,5 @@
+Importa fitxers TIFF, DNG lineals d’escàner o PNM i organitza les fotos en rodets. Ajusta la llum i el color, elimina la pols i exporta les fotos sense modificar els originals. Pots provar el revelatge amb la imatge inclosa, sense compte ni escàner.
+
+Per escanejar per USB calen un escàner compatible i un dispositiu amb USB Host o OTG. A la versió 0.1.0 encara no s’ha verificat una captura completa per OTG en un telèfon físic.
+
+Cal Android 8 o posterior i un processador ARM64 o x86-64. L’edició i l’exportació local funcionen sense connexió. La integració opcional amb Google Fotos utilitza Google Play Services i requereix configurar l’accés a Google Cloud.

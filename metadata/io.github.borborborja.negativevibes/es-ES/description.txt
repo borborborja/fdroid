@@ -1,0 +1,5 @@
+Importa archivos TIFF, DNG lineales de escáner o PNM y organiza tus fotos en carretes. Ajusta la luz y el color, elimina el polvo y exporta las fotos sin modificar los originales. Puedes probar el revelado con la imagen incluida, sin cuenta ni escáner.
+
+La captura por USB requiere un escáner compatible y un dispositivo con USB Host u OTG. En la versión 0.1.0 aún no se ha verificado una captura completa por OTG en un teléfono físico.
+
+Requiere Android 8 o posterior y un procesador ARM64 o x86-64. La edición y la exportación local funcionan sin conexión. La integración opcional con Google Fotos utiliza Google Play Services y requiere configurar el acceso a Google Cloud.

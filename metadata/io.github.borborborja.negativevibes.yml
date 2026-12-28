@@ -1,0 +1,10 @@
+Categories:
+- Graphics
+License: GPL-3.0-or-later
+IssueTracker: https://github.com/borborborja/fdroid/issues
+Changelog: https://github.com/borborborja/fdroid/releases?q=negative-vibes
+Name: Negative Vibes
+CurrentVersion: 0.1.0
+CurrentVersionCode: 1
+AllowedAPKSigningKeys:
+- 433610b1881dc2020e3acc4401d136ecf120d7077cc744d259cf64f5224ddadf

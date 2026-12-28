@@ -27,6 +27,12 @@ El comando pide escribir `PUBLICAR`. Descarga otra vez los APK propuestos, valid
 
 Para nuevas aplicaciones, revisa especialmente el origen y la primera huella de firma. Las fichas se generan con el título, la licencia, la descripción y el icono disponibles en el proyecto. Puedes ajustar el texto en `metadata/` en una revisión de mantenimiento independiente.
 
+### Negative Vibes
+
+El APK firmado y su suma SHA-256 se publican en [Releases del catálogo](https://github.com/borborborja/fdroid/releases?q=negative-vibes) con etiquetas `negative-vibes-vX.Y.Z`. Para actualizarlo, comprueba el identificador `io.github.borborborja.negativevibes`, el certificado y el incremento del código de versión. Deja la publicación como la más reciente para que la detecte la revisión diaria.
+
+Al dar de alta una aplicación, el publicador conserva su ficha si ya existe en `metadata/` de main. La firma debe coincidir con `AllowedAPKSigningKeys`. El sitio utiliza el resumen en castellano cuando está disponible y ofrece la descarga del APK cuando la ficha carece de enlace al código.
+
 ## Operación y recuperación
 
 La revisión usa dos trabajos separados. El que examina los APK tiene acceso de lectura. El que mantiene la PR solo recibe datos JSON y necesita permisos de escritura en el contenido y las pull requests del catálogo. En este repositorio está activada la opción de GitHub para que los flujos puedan crear PR. El flujo deja la aprobación y la firma al propietario.

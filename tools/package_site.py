@@ -55,7 +55,8 @@ for package, app in index['packages'].items():
     icon=check_file(meta['icon']['en-US'])
     url='https://github.com/borborborja/'+info['project']
     title=meta['name']['en-US']
-    summary=meta['summary']['en-US']
+    summary=meta['summary'].get('es-ES') or meta['summary']['en-US']
+    secondary = f'<a href="{escape(url)}">Código</a>' if meta.get("sourceCode") else ""
     downloads = ""
     if len(versions) == 2:
         subtitle = "Móvil y Wear OS"
@@ -71,10 +72,13 @@ for package, app in index['packages'].items():
     else:
         subtitle = "v" + escape(versions[0][1]["manifest"]["versionName"])
         primary = f'<a href="{escape(url)}/releases/tag/{escape(info["tag"])}">Ver versión ↗</a>'
+        if not secondary:
+            path = escape(versions[0][1]["file"]["name"])
+            secondary = f'<a href="repo{path}" download aria-label="Descargar APK de {escape(title)}">Descargar APK ↓</a>'
     cards.append((title.casefold(),f'''<li id="{escape(package)}">
 <article><img src="repo/{escape(icon)}" width="54" height="54" alt=""><div><h3>{escape(title)}</h3><small>{subtitle}</small></div></article>
 <p>{escape(summary)}</p>
-{downloads}<div class="meta">{primary}<a href="{escape(url)}">Código</a></div>
+{downloads}<div class="meta">{primary}{secondary}</div>
 </li>'''))
 out=site/'repo'
 if out.exists():
