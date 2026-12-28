@@ -1,1 +1,1 @@
-Configure micaOS and update or reset your watch over USB.
+Pair Mica over Bluetooth and update your watch over USB.

@@ -29,7 +29,7 @@ Para nuevas aplicaciones, revisa especialmente el origen y la primera huella de 
 
 ### Mica Pocket
 
-[Mica Pocket 0.9.0-rc15.2](https://github.com/borborborja/micaOS/releases/tag/pocket-v0.9.0-rc15.2) se publica en la única ficha de micaOS. El código 17 actualiza la beta 16 directamente con la misma firma de `cat.micaos.android`. Incluye **USB beta 2** para Waveshare 1.75C de 32 MB. La instalación normal conserva los datos y el formateo requiere una confirmación aparte. La primera RC15 usaba `cat.micaos.pocket` y otro certificado. Para migrar desde aquella edición, exporta los datos que solo tengas en el móvil antes de desinstalar Mica.
+[Mica Pocket 0.9.0-rc15.3](https://github.com/borborborja/micaOS/releases/tag/pocket-v0.9.0-rc15.3) se publica en la única ficha de micaOS. El código 18 actualiza los códigos 16 y 17 con la misma firma de `cat.micaos.android`. Incluye **USB beta 3** para Waveshare 1.75C de 32 MB. El reloj permite elegir la prioridad entre Bluetooth y las redes conocidas y recuperar el PIN de vinculación. La instalación normal conserva los datos y el formateo requiere una confirmación aparte. La primera RC15 usaba `cat.micaos.pocket` y otro certificado. Para migrar desde aquella edición, exporta los datos que solo tengas en el móvil antes de desinstalar Mica.
 
 Solo el SHA-256 aprobado del nuevo paquete se publica como Beta. Mientras no haya versión estable, `CurrentVersionCode` vale 0. El índice v2 indica el canal y el resumen traducido identifica la beta también en v1. Para las siguientes actualizaciones conserva el certificado de este paquete y aumenta el código de versión. La excepción caduca al cambiar el APK y la revisión diaria sigue buscando versiones estables.
 

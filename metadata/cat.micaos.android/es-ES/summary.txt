@@ -1,1 +1,1 @@
-Configura micaOS y actualiza o formatea el reloj por USB.
+Vincula la Mica por Bluetooth y actualiza el reloj por USB.

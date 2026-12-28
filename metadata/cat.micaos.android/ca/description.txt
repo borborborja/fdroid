@@ -1,7 +1,9 @@
-Gestiona la pantalla, el Bluetooth, les notes, els avisos i l’agenda. Cal Android 13 o posterior. Si tens Mica Pocket 0.9.0-rc15.1, actualitza-la directament. Només si encara fas servir l’app antiga «Mica», exporta primer les notes del mòbil abans de desinstal·lar-la.
+Gestiona la pantalla, les notes, els avisos i l’agenda. Cal Android 13 o posterior. Pots actualitzar directament les dues betes anteriors de Mica Pocket. Si encara fas servir l’app antiga «Mica», exporta primer les notes del mòbil abans de desinstal·lar-la.
 
-Per a la Waveshare ESP32-S3 Touch AMOLED 1.75C de 32 MB amb micaOS, connecta un cable de dades a un mòbil amb USB Host. A «Rellotge → Instal·la per USB» es conserven les dades per defecte. El firmware USB beta 2 està inclòs.
+Per a la Waveshare ESP32-S3 Touch AMOLED 1.75C de 32 MB amb micaOS, connecta un cable de dades a un mòbil amb USB Host. A «Rellotge → Instal·la per USB» deixa marcada l’opció «Actualitza i conserva les dades». Inclou USB beta 3 i funciona sense haver vinculat el rellotge. El format és opcional i esborra les dades del rellotge de manera irreversible.
 
-Per esborrar totes les dades del rellotge, tria «Instal·la i formata el rellotge», toca «Comprova el cable», accepta el permís USB, escriu ESBORRA i prem «Formata». Espera la confirmació del rellotge i que torni l’esfera. També pots fer-ho al rellotge des d’«Ajustos → Formata». Desa una còpia abans. És irreversible i hauràs de tornar a vincular la Mica. Les dades del mòbil es conserven.
+Al rellotge, toca «Bluetooth» a sota del QR o obre «Apps → Bluetooth → Mostra el PIN Bluetooth». A Pocket, tria «Connecta per Bluetooth». Si l’enllaç antic falla, obre «Ajuda amb el PIN i l’enllaç». Pots recuperar la connexió sense formatar.
 
-Versió de prova. S’ha provat en emulació. Falta validar el cable en un telèfon físic.
+A «Ajustos → Connexions» del rellotge, tria “Bluetooth » Wi-Fi” per utilitzar les xarxes conegudes quan el mòbil sigui lluny. Quan torni la connexió Bluetooth, la Wi-Fi quedarà en repòs. A Pocket, activa «Sempre connectada» per reconnectar en segon pla.
+
+Versió de prova. S’ha provat en emulació. Falta validar el cable i les connexions als dispositius físics.
