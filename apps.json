@@ -78,6 +78,13 @@
     "signer": "bf01d6940a170e13c7ce673fea31813d6361b76c128d24e91ac3840fc0fb46d3",
     "tag": "v0.30.2"
   },
+  "io.github.borborborja.negativevibes": {
+    "asset": "negative-vibes-android-0.1.0.apk",
+    "project": "fdroid",
+    "sha256": "2936ca6ae1aad86253e9ce60cef8957f735400e2af9bfb01133ff343b68946d5",
+    "signer": "433610b1881dc2020e3acc4401d136ecf120d7077cc744d259cf64f5224ddadf",
+    "tag": "negative-vibes-v0.1.0"
+  },
   "me.ollomi.app": {
     "asset": "ollomi.apk",
     "project": "ollomi",
