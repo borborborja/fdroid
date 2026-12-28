@@ -1,0 +1,30 @@
+{
+  "com.bor_devs.shoplist": {
+    "abi": "arm64-v8a armeabi-v7a x86 x86_64",
+    "asset": "Haul-v1.16.0.apk",
+    "code": 11600,
+    "device": "Móvil",
+    "package": "com.bor_devs.shoplist",
+    "project": "haul",
+    "sdk": 24,
+    "sha256": "d376fcf5bba114333e594f25a661bf4aa2def3c82bd323bed9a159fbd19e3ab0",
+    "signer": "5a57168c2c24413310aa1156b9545e0b3dcdc58a38fd7569aa2a2244b23914f3",
+    "tag": "v1.16.0",
+    "title": "Haul",
+    "version": "1.16.0"
+  },
+  "wear:com.bor_devs.shoplist": {
+    "abi": "arm64-v8a armeabi-v7a x86 x86_64",
+    "asset": "Haul-wear-v1.16.0.apk",
+    "code": 11601,
+    "device": "Wear OS",
+    "package": "com.bor_devs.shoplist",
+    "project": "haul",
+    "sdk": 30,
+    "sha256": "a6908a4d5c9ebc569e3b7eae2dcef8e8d22384ca75e152f0a11af6f91f4595f1",
+    "signer": "5a57168c2c24413310aa1156b9545e0b3dcdc58a38fd7569aa2a2244b23914f3",
+    "tag": "v1.16.0",
+    "title": "Haul",
+    "version": "1.16.0"
+  }
+}
