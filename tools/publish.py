@@ -62,7 +62,6 @@ def apply_plan(plan):
 
 
 def prepare(folder, plan):
-    import yaml
     catalog = apply_plan(plan)
     for item in plan.values():
         pkg = item["package"]
@@ -71,7 +70,11 @@ def prepare(folder, plan):
         actual = inspect_apk(apk)
         if any(item.get(k) != v for k,v in actual.items()):
             sys.exit(f"Los datos descargados difieren de la PR en {pkg}")
-        if pkg not in APPS:
+        # Una ficha revisada en main puede preceder al primer APK público.
+        # sign.prepare_package comprueba su certificado antes de firmar.
+        ficha = folder / "metadata" / (pkg+".yml")
+        if pkg not in APPS and not ficha.is_file():
+            import yaml
             url = f"https://github.com/{OWNER}/{item['project']}"
             summary = " ".join(item["summary"].split())[:160]
             title = item["title"]
@@ -81,7 +84,6 @@ def prepare(folder, plan):
                        IssueTracker=url+"/issues", Changelog=url+"/releases", Name=title,
                        Summary=summary, Description=summary, CurrentVersion=item["version"],
                        CurrentVersionCode=item["code"], AllowedAPKSigningKeys=[item["signer"]])
-            ficha = folder / "metadata" / (pkg+".yml")
             ficha.write_text(yaml.safe_dump(doc, allow_unicode=True, sort_keys=False))
             render_icon(folder, item, folder/"metadata"/pkg/"en-US/icon.png")
         cache = Path.home()/".local/share/fdroid"/OWNER/"cache"

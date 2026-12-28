@@ -1,0 +1,5 @@
+Import TIFF, linear scanner DNG or PNM files and organize your photos into rolls. Adjust light and color, remove dust and export photos without changing your originals. Try the included sample without an account or a scanner.
+
+USB scanning requires a compatible scanner and a device with USB host or OTG support. We have yet to verify a full OTG scan on a physical phone with version 0.1.0.
+
+Requires Android 8 or later and an ARM64 or x86-64 processor. Editing and local export work offline. Optional Google Photos integration uses Google Play services and requires Google Cloud configuration.
