@@ -1,1 +1,1 @@
-Vincula la Mica per Bluetooth i actualitza el rellotge per USB.
+Configura la Mica, activa la pantalla en aixecar-la i actualitza per USB.

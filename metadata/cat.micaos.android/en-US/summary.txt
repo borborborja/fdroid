@@ -1,1 +1,1 @@
-Pair Mica over Bluetooth and update your watch over USB.
+Manage Mica, enable raise to wake and update over USB.
