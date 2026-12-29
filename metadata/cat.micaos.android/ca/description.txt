@@ -1,7 +1,9 @@
-La beta 9 actualitza la mateixa aplicació Mica Pocket. A «Rellotge → Notificacions del mòbil», tria les apps, dona accés a les notificacions d’Android i autoritza el rellotge. Pocket només envia per Bluetooth les notificacions de les apps marcades.
+La beta 10 actualitza la mateixa aplicació Mica Pocket. A «Rellotge → Taller → Mascotes → Mascota de ChatGPT» obre el full d’animacions original en PNG o WebP amb transparència. Pots comparar els dos acabats abans d’enviar la mascota. Píxel és el predeterminat i ocupa menys. Suau conserva més detall i requereix la beta 10 al rellotge. Si tens una mascota antiga pixelada, torna a importar el full original.
 
-Llisca avall des de l’esfera de la Mica i toca «Notificacions». Per defecte només veuràs de quina app provenen. Pots activar el text, les miniatures i les respostes. Quan l’app d’origen ho permeti, podràs triar una resposta ràpida o escriure’n una i confirmar-la. Amb «Esborra també al mòbil» pots retirar una notificació o totes les visibles que Android permet esborrar. Les converses es conserven.
+A «Rellotge → Assistent i veu» pots comprovar l’assistent, el dictat i el permís del rellotge. Per a OpenClaw, escaneja el QR o enganxa el codi temporal i toca «Envia al rellotge». Amb la beta 10, la Mica desbloquejada mostra el domini perquè el confirmis. Pocket t’indica si la petició ha arribat i quan ja pots obrir el xat.
 
-A «Rellotge → Actualització i formatatge», si tens la beta 8 al canell, tria «Actualitza per OTA → Comprova la versió inclosa → Envia per Bluetooth». Amb la beta 7 o anterior, connecta un cable USB de dades al mòbil i tria «Actualitza per USB → Actualitza i conserva les dades». També pots desar i compartir còpies, instal·lar des del Catàleg i crear mascotes al Taller.
+També hem agilitzat el dibuix de les cinc esferes Aire. La web i el punt d’accés de la Mica comparteixen les cinc pestanyes de Pocket. Pots guardar còpies, recuperar els ajustos que triïs, consultar el diagnòstic i instal·lar des del Catàleg. A Pocket pots triar quines notificacions vols rebre i respondre per Bluetooth.
+
+Fes una còpia i obre «Rellotge → Actualització i formatatge». Si tens la beta 8 o 9 al canell, tria «Actualitza per OTA → Comprova la versió inclosa → Envia per Bluetooth». Amb la beta 7 o anterior, connecta un cable USB de dades al mòbil i tria «Actualitza per USB → Actualitza i conserva les dades».
 
 Per a Android 13 o posterior i la Waveshare ESP32-S3 Touch AMOLED 1.75C de 32 MB. Verificat en emuladors d’Android i ESP32-S3. Pendent de provar aquesta beta a la placa física.

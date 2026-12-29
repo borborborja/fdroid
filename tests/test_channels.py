@@ -10,9 +10,10 @@ from assemble import APPS, ROOT, checked_versions, is_beta
 
 class ReleaseChannels(unittest.TestCase):
     def test_only_approved_apk_is_beta(self):
-        digest = "dfdc30c649f4a1b1c1e159f0c92ccb0e2c91e91394aec6690f8b7ad1da9d1d92"
+        digest = "7c1f318405a15e73bb7fc2b7bd765d76674c45d28df0c599acbbd8fed695f3f1"
         for pkg, sha, beta in (("cat.micaos.android", digest, True),
                                ("cat.micaos.android", "a" * 64, False),
+                               ("cat.micaos.android", "dfdc30c649f4a1b1c1e159f0c92ccb0e2c91e91394aec6690f8b7ad1da9d1d92", False),
                                ("cat.micaos.android", "c5e28e28240951861ed31549d4aca7ceaf6f7b093f721ccfbdd5b78910752301", False),
                                ("cat.micaos.android", "f2f155ef4e62f1b450f0525e0b50b63dba8d5f4478d31f04e7304da09c429871", False),
                                ("cat.micaos.android", "7ff431f88deff190faf6948108bb0e3983c8b805de30724cb67b7e0f32a20cec", False),
@@ -25,8 +26,8 @@ class ReleaseChannels(unittest.TestCase):
                                ("cat.micaos.android", "80ec63ddd9e64c98359390020ebb3e6e7b6ffc2e5704d3470ae459ae49aeffc6", False),
                                ("org.example.other", digest, False)):
             app = dict(sha256=sha, signer="b" * 64)
-            version = dict(file=dict(name=f"/{pkg}_24.apk", sha256=sha),
-                           manifest=dict(versionCode=24, signer=dict(sha256=[app["signer"]])))
+            version = dict(file=dict(name=f"/{pkg}_25.apk", sha256=sha),
+                           manifest=dict(versionCode=25, signer=dict(sha256=[app["signer"]])))
             entry = {"versions": {sha: version}}
             for channels in ([], ["Beta"], ["Beta", "Nightly"]):
                 with self.subTest(package=pkg, sha=sha, channels=channels):

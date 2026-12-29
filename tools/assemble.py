@@ -14,9 +14,9 @@ WATCH = {pkg: app["wear"] for pkg, app in APPS.items() if "wear" in app}
 
 
 def is_beta(package, record):
-    """Excepción manual para el APK de Mica Pocket 0.9.0-rc15.9, sin ampliar la revisión diaria."""
+    """Excepción manual para el APK de Mica Pocket 0.9.0-rc15.10, sin ampliar la revisión diaria."""
     return (package == "cat.micaos.android"
-            and record["sha256"] == "dfdc30c649f4a1b1c1e159f0c92ccb0e2c91e91394aec6690f8b7ad1da9d1d92")
+            and record["sha256"] == "7c1f318405a15e73bb7fc2b7bd765d76674c45d28df0c599acbbd8fed695f3f1")
 
 
 def slot(record):
