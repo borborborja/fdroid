@@ -1,1 +1,1 @@
-Controla la Mica por Wi-Fi en casa mientras está enchufada.
+Habla con OpenClaw y recibe texto en el reloj sin Realtime.

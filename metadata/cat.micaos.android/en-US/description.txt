@@ -1,7 +1,7 @@
-Beta 12 updates your existing Mica Pocket app. The watch can keep Wi-Fi on with the screen off while plugged in and at or above a battery level you choose. The default is 50% or more, including 100%. The icon at the top shows whether Pocket is using Bluetooth or Wi-Fi.
+Mica Pocket beta 13 includes the watch firmware and lets you send voice notes to OpenClaw. If text chat works, keep your current node. In «Rellotge → Assistent i veu → Mode», choose «Nota de veu · resposta escrita» and allow voice for this watch. Your server needs to support transcribing audio files.
 
-Update the watch too. Connect over Bluetooth with the watch unlocked. Open “Rellotge → Wi-Fi amb USB”, turn it on and tap “Autoritza i activa”. In “Xarxes de la Mica”, read the network list, set your network to “Casa” or “De confiança” and confirm on the watch. Other networks only provide internet access. Set the preferred connection in “Settings → Connections” on the watch. Unplugging restores the usual order.
+You can also choose a mode on the watch under Settings → OpenClaw node → Voice. Other options include Realtime, Talk dictation and local dictation on compatible Android phones. Hold the pet, wait for the watch to start listening, speak and release. With «Sempre connectada», voice notes and Realtime can run in the background while the watch is unlocked.
 
-Make a backup and open “Rellotge → Actualització i formatatge”. From watch beta 8, 9, 10 or 11, choose “Actualitza per OTA → Comprova la versió inclosa → Envia per Bluetooth”. From beta 7 or earlier, use a USB data cable with your phone and choose “Actualitza per USB → Actualitza i conserva les dades”.
+Make a backup and open “Rellotge → Actualització i formatatge”. From watch beta 8, 9, 10, 11 or 12, choose “Actualitza per OTA → Comprova la versió inclosa → Envia per Bluetooth”. From beta 7 or earlier, use a USB data cable with your phone and choose “Actualitza per USB → Actualitza i conserva les dades”.
 
 Requires Android 13 or later and the 32 MB Waveshare ESP32-S3 Touch AMOLED 1.75C. Tested in Android and ESP32-S3 emulators. Physical hardware verification is still pending.
