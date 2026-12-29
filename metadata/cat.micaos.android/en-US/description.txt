@@ -1,7 +1,7 @@
-Beta 11 updates the same Mica Pocket app. In “Rellotge → Assistent i veu”, check chat, dictation and watch permission. If the node was registered without chat, “Recupera el xat” keeps the same watch identity. You can check the VPS dictation service without opening the microphone or sending audio. Sharing your voice requires permission.
+Beta 12 updates your existing Mica Pocket app. The watch can keep Wi-Fi on with the screen off while plugged in and at or above a battery level you choose. The default is 50% or more, including 100%. The icon at the top shows whether Pocket is using Bluetooth or Wi-Fi.
 
-Open a recording in “Notes” and tap “Escolta”. On the watch, adjust volume or skip 15 seconds in either direction. Watch faces distinguish charging from USB power. Try “Tapa per apagar” in “Ajustos → Pantalla” before enabling the gesture. Optional diagnostics include audio failures and battery status.
+Update the watch too. Connect over Bluetooth with the watch unlocked. Open “Rellotge → Wi-Fi amb USB”, turn it on and tap “Autoritza i activa”. In “Xarxes de la Mica”, read the network list, set your network to “Casa” or “De confiança” and confirm on the watch. Other networks only provide internet access. Set the preferred connection in “Settings → Connections” on the watch. Unplugging restores the usual order.
 
-Make a backup and open “Rellotge → Actualització i formatatge”. From watch beta 8, 9 or 10, choose “Actualitza per OTA → Comprova la versió inclosa → Envia per Bluetooth”. From beta 7 or earlier, use a USB data cable with your phone and choose “Actualitza per USB → Actualitza i conserva les dades”.
+Make a backup and open “Rellotge → Actualització i formatatge”. From watch beta 8, 9, 10 or 11, choose “Actualitza per OTA → Comprova la versió inclosa → Envia per Bluetooth”. From beta 7 or earlier, use a USB data cable with your phone and choose “Actualitza per USB → Actualitza i conserva les dades”.
 
 Requires Android 13 or later and the 32 MB Waveshare ESP32-S3 Touch AMOLED 1.75C. Tested in Android and ESP32-S3 emulators. Physical hardware verification is still pending.
