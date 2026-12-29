@@ -1,8 +1,10 @@
+Per investigar errors de veu, activa «Ajustos → Diagnòstic» al rellotge i «Ajustos → Diagnòstic i registres» al mòbil. Reprodueix el problema i recull els registres per Bluetooth. Pots revisar, desar i compartir un únic fitxer de text. El registre no inclou l’àudio ni el text de les converses.
+
 A «Rellotge → Catàleg → Mascotes → Importa de ChatGPT Pets», tria el PNG o WebP transparent amb les animacions. Pocket converteix al mòbil els fulls de 57 o 73 fotogrames. Prova els gestos i envia la mascota al canell per Bluetooth. També pots instal·lar esferes i apps, afegir repositoris i retirar contingut.
 
-La beta 6 actualitza la mateixa aplicació per a Android 13 o posterior. Si encara fas servir l’app antiga «Mica», exporta primer les notes que només tinguis al mòbil.
+La beta 7 actualitza la mateixa aplicació per a Android 13 o posterior. Si encara fas servir l’app antiga «Mica», exporta primer les notes que només tinguis al mòbil.
 
-Per al node d’OpenClaw, instal·la USB beta 6 a la Waveshare ESP32-S3 Touch AMOLED 1.75C de 32 MB. Connecta-la amb un cable de dades a un mòbil amb USB Host. A «Rellotge → Instal·la per USB» tria «Actualitza i conserva les dades». Formatar esborra les dades i els vincles.
+Per al diagnòstic i el node d’OpenClaw, instal·la USB beta 7 a la Waveshare ESP32-S3 Touch AMOLED 1.75C de 32 MB. Connecta-la amb un cable de dades a un mòbil amb USB Host. A «Rellotge → Instal·la per USB» tria «Actualitza i conserva les dades». Formatar esborra les dades i els vincles.
 
 A «Ajustos → Assistent → Configura OpenClaw com a node», escaneja el QR temporal del servidor i confirma l’adreça al rellotge. La Mica manté la identitat quan passa de Bluetooth a una Wi-Fi coneguda i quan torna al mòbil. Per parlar per Wi-Fi cal configurar la transcripció al servidor. També pots escriure i triar altres assistents a Pocket.
 

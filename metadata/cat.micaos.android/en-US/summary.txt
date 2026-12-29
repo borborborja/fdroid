@@ -1,1 +1,1 @@
-Import ChatGPT pets, pair with OpenClaw and update your watch over USB.
+Share watch and phone diagnostics and update your Mica over USB.
