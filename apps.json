@@ -1,10 +1,10 @@
 {
   "cat.micaos.android": {
-    "asset": "Mica-Pocket-0.9.0-rc15.10.apk",
+    "asset": "Mica-Pocket-0.9.0-rc15.11.apk",
     "project": "micaOS",
-    "sha256": "7c1f318405a15e73bb7fc2b7bd765d76674c45d28df0c599acbbd8fed695f3f1",
+    "sha256": "083ec8880c3c8e6768be2f3d3bdcec52bd59aa762e8d47dc8f2e57cbba5ceb9b",
     "signer": "86aba812e082a4af2065acc8b30dff3162cf4fd2cf1dd45970f31b43f0fb4d0c",
-    "tag": "pocket-v0.9.0-rc15.10"
+    "tag": "pocket-v0.9.0-rc15.11"
   },
   "cat.plou": {
     "asset": "plou-1.2.1.apk",

@@ -1,9 +1,7 @@
-Beta 10 updates the same Mica Pocket app. In “Rellotge → Taller → Mascotes → Mascota de ChatGPT”, open the original animation sheet as a transparent PNG or WebP. Compare both styles before sending your pet. Píxel is the default and uses less space. Suau preserves more detail and needs beta 10 on the watch. To recover details lost in an older pixel art pet, import the original sheet again.
+Beta 11 updates the same Mica Pocket app. In “Rellotge → Assistent i veu”, check chat, dictation and watch permission. If the node was registered without chat, “Recupera el xat” keeps the same watch identity. You can check the VPS dictation service without opening the microphone or sending audio. Sharing your voice requires permission.
 
-Use «Rellotge → Assistent i veu» to check your assistant, speech recognition and watch permission. For OpenClaw, scan the QR code or paste the temporary code and tap «Envia al rellotge». With beta 10 the unlocked watch shows the domain for your approval. Pocket shows when the request arrives and when chat is available.
+Open a recording in “Notes” and tap “Escolta”. On the watch, adjust volume or skip 15 seconds in either direction. Watch faces distinguish charging from USB power. Try “Tapa per apagar” in “Ajustos → Pantalla” before enabling the gesture. Optional diagnostics include audio failures and battery status.
 
-All five Aire watch faces now take less work to draw. Mica Web and the watch hotspot share the five Pocket tabs. You can save backups, restore selected settings, review diagnostics and install items from the catalogue. In Pocket you can choose which notifications to receive and reply to over Bluetooth.
+Make a backup and open “Rellotge → Actualització i formatatge”. From watch beta 8, 9 or 10, choose “Actualitza per OTA → Comprova la versió inclosa → Envia per Bluetooth”. From beta 7 or earlier, use a USB data cable with your phone and choose “Actualitza per USB → Actualitza i conserva les dades”.
 
-Back up the watch and open “Rellotge → Actualització i formatatge”. On watch beta 8 or 9, choose “Actualitza per OTA → Comprova la versió inclosa → Envia per Bluetooth”. On beta 7 or earlier, use a USB data cable with your phone and select “Actualitza per USB → Actualitza i conserva les dades”.
-
-For Android 13 or later and the 32 MB Waveshare ESP32-S3 Touch AMOLED 1.75C. Tested on emulated Android and ESP32-S3. Physical board testing is pending.
+Requires Android 13 or later and the 32 MB Waveshare ESP32-S3 Touch AMOLED 1.75C. Tested in Android and ESP32-S3 emulators. Physical hardware verification is still pending.

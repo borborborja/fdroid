@@ -1,1 +1,1 @@
-Tria Píxel o Suau per a la mascota i gestiona la Mica des del mòbil.
+Recupera el xat d’OpenClaw, comprova el dictat i escolta les notes.

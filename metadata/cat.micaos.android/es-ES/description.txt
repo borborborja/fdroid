@@ -1,9 +1,7 @@
-La beta 10 actualiza la misma aplicación Mica Pocket. En «Rellotge → Taller → Mascotes → Mascota de ChatGPT», abre la hoja de animaciones original en PNG o WebP con transparencia. Compara los dos acabados antes de enviar la mascota. Píxel es el predeterminado y ocupa menos. Suau conserva más detalle y requiere la beta 10 en el reloj. Para recuperar el detalle de una mascota pixelada, importa de nuevo la hoja original.
+La beta 11 actualiza la misma aplicación Mica Pocket. En «Rellotge → Assistent i veu» puedes revisar el chat, el dictado y el permiso del reloj. Si el nodo se registró sin chat, «Recupera el xat» mantiene la identidad de la Mica. La prueba de dictado del VPS funciona sin activar el micrófono ni enviar audio. El envío de voz requiere tu permiso.
 
-En «Rellotge → Assistent i veu» puedes revisar el asistente, el dictado y el permiso del reloj. Para OpenClaw, escanea el QR o pega el código temporal y pulsa «Envia al rellotge». Con la beta 10, la Mica desbloqueada muestra el dominio para que lo confirmes. Pocket indica si la petición ha llegado y cuándo puedes abrir el chat.
+En «Notes», abre la grabación y toca «Escolta». En el reloj puedes ajustar el volumen y avanzar o retroceder 15 segundos. La esfera distingue la carga de la alimentación por USB. Prueba «Tapa per apagar» en «Ajustos → Pantalla» antes de activar el gesto. El diagnóstico opcional incluye los errores de audio y el estado de la batería.
 
-También hemos agilizado el dibujo de las cinco esferas Aire. La web y el punto de acceso de la Mica comparten las cinco pestañas de Pocket. Puedes guardar copias, recuperar los ajustes que elijas, consultar el diagnóstico e instalar desde el Catálogo. En Pocket puedes elegir qué notificaciones recibir y responder por Bluetooth.
+Haz una copia y abre «Rellotge → Actualització i formatatge». Con la beta 8, 9 o 10 en el reloj, elige «Actualitza per OTA → Comprova la versió inclosa → Envia per Bluetooth». Con la beta 7 o anterior, conecta un cable USB de datos al móvil y elige «Actualitza per USB → Actualitza i conserva les dades».
 
-Haz una copia y abre «Rellotge → Actualització i formatatge». Si tienes la beta 8 o 9 en el reloj, elige «Actualitza per OTA → Comprova la versió inclosa → Envia per Bluetooth». Con la beta 7 o anterior, conecta un cable USB de datos al móvil y elige «Actualitza per USB → Actualitza i conserva les dades».
-
-Para Android 13 o posterior y Waveshare ESP32-S3 Touch AMOLED 1.75C de 32 MB. Verificado en emuladores de Android y ESP32-S3. Falta probar esta beta en la placa física.
+Para Android 13 o posterior y Waveshare ESP32-S3 Touch AMOLED 1.75C de 32 MB. Verificado en emuladores Android y ESP32-S3. Pendiente de probar esta beta en la placa física.
