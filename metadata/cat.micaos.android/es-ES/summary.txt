@@ -1,1 +1,1 @@
-Importa mascotas de ChatGPT, vincula OpenClaw y actualiza por USB.
+Comparte el diagnóstico del reloj y del móvil y actualiza por USB.

@@ -1,1 +1,1 @@
-Importa mascotes de ChatGPT, vincula OpenClaw i actualitza per USB.
+Comparteix el diagnòstic de la Mica i del mòbil i actualitza per USB.
