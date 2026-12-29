@@ -1,11 +1,9 @@
-To investigate voice issues, enable “Ajustos → Diagnòstic” on the watch and “Ajustos → Diagnòstic i registres” on the phone. Reproduce the issue and collect the logs over Bluetooth. Review, save or share a single text file. Logs exclude audio and conversation text.
+Use “Rellotge → Catàleg → Instal·la des d’un fitxer” to open watch apps, faces and pets from your phone. The catalogue also includes repositories and installed content. Open the workshop to create pets and designs with seven templates, editable layers and live previews.
 
-Open “Rellotge → Catàleg → Mascotes → Importa de ChatGPT Pets” and select the transparent PNG or WebP animation sheet. Pocket converts 57 or 73 frames on your phone. Preview the gestures and send your pet to the watch over Bluetooth. You can also install watch faces and apps, add repositories and remove content.
+Use “Còpies i restauració” to save a JSON profile or a full ZIP backup. You can encrypt it, share through Android and select which settings and files to restore over Bluetooth or USB. Exporting credentials and networks requires password protection. Backups exclude the screen PIN, Bluetooth bonds and OpenClaw node identity.
 
-Beta 7 updates the same Android app on Android 13 or later. If you still use the old “Mica” app, export any notes stored only on the phone first.
+“Rellotge → Actualització i formatatge” groups Bluetooth OTA, Wi-Fi instructions, USB installation and separate formatting controls. Beta 8 updates the same Android app on Android 13 or later.
 
-For diagnostics and the OpenClaw node, install USB beta 7 on the 32 MB Waveshare ESP32-S3 Touch AMOLED 1.75C. Use a data cable and a phone with USB Host. In “Rellotge → Instal·la per USB”, choose “Actualitza i conserva les dades” to keep your data. Formatting erases data and pairings.
+If the watch runs beta 7 or earlier, install the bundled firmware once with a USB data cable and a phone with USB Host. Select “Actualitza per USB → Actualitza i conserva les dades”. This enables watch backups and future wireless updates from Pocket. Formatting erases data and pairings.
 
-In “Ajustos → Assistent → Configura OpenClaw com a node”, scan the temporary QR code from your server and confirm the address on your watch. Mica keeps its identity as it switches from Bluetooth to a known Wi-Fi network and back to the phone. Voice over Wi-Fi requires transcription on the server. You can also type and choose other assistants in Pocket.
-
-Tested on emulated Android and ESP32-S3 in QEMU. This beta still needs testing on a physical board.
+For the 32 MB Waveshare ESP32-S3 Touch AMOLED 1.75C. Tested on emulated Android and ESP32-S3 in QEMU. Physical board testing is pending.
