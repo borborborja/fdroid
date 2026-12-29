@@ -1,1 +1,1 @@
-Controla la Mica per Wi-Fi a casa mentre està endollada.
+Parla amb OpenClaw i rep text al rellotge sense Realtime.

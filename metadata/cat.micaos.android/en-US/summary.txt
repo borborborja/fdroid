@@ -1,1 +1,1 @@
-Control your plugged-in Mica over a trusted Wi-Fi network.
+Send OpenClaw voice notes and read replies without Realtime.
