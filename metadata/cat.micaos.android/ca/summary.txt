@@ -1,1 +1,1 @@
-Comparteix el diagnòstic de la Mica i del mòbil i actualitza per USB.
+Crea còpies, instal·la fitxers i actualitza la Mica per OTA o USB.

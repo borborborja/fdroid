@@ -1,11 +1,9 @@
-Per investigar errors de veu, activa «Ajustos → Diagnòstic» al rellotge i «Ajustos → Diagnòstic i registres» al mòbil. Reprodueix el problema i recull els registres per Bluetooth. Pots revisar, desar i compartir un únic fitxer de text. El registre no inclou l’àudio ni el text de les converses.
+A «Rellotge → Catàleg → Instal·la des d’un fitxer» pots obrir apps, esferes i mascotes del mòbil. També hi trobaràs els repositoris i el contingut instal·lat. El Taller serveix per crear i editar mascotes i dissenys, amb set plantilles, capes i vista prèvia.
 
-A «Rellotge → Catàleg → Mascotes → Importa de ChatGPT Pets», tria el PNG o WebP transparent amb les animacions. Pocket converteix al mòbil els fulls de 57 o 73 fotogrames. Prova els gestos i envia la mascota al canell per Bluetooth. També pots instal·lar esferes i apps, afegir repositoris i retirar contingut.
+«Còpies i restauració» permet desar un perfil JSON o una còpia completa en ZIP. Pots xifrar la còpia, compartir-la amb Android i triar els ajustos i els fitxers que vols recuperar per Bluetooth o USB. Incloure claus i xarxes requereix contrasenya. El PIN, els vincles i la identitat d’OpenClaw es mantenen fora de la còpia.
 
-La beta 7 actualitza la mateixa aplicació per a Android 13 o posterior. Si encara fas servir l’app antiga «Mica», exporta primer les notes que només tinguis al mòbil.
+A «Rellotge → Actualització i formatatge» tens OTA per Bluetooth, informació per Wi-Fi, actualització per USB i formatatge separat. La beta 8 actualitza la mateixa aplicació per a Android 13 o posterior.
 
-Per al diagnòstic i el node d’OpenClaw, instal·la USB beta 7 a la Waveshare ESP32-S3 Touch AMOLED 1.75C de 32 MB. Connecta-la amb un cable de dades a un mòbil amb USB Host. A «Rellotge → Instal·la per USB» tria «Actualitza i conserva les dades». Formatar esborra les dades i els vincles.
+Si el rellotge encara té la beta 7 o una versió anterior, instal·la el firmware inclòs amb un cable USB de dades i un telèfon amb USB Host. Tria «Actualitza per USB → Actualitza i conserva les dades». Aquest primer pas habilita les còpies de la Mica i les properes actualitzacions de Pocket sense cable. Formatar esborra les dades i els vincles.
 
-A «Ajustos → Assistent → Configura OpenClaw com a node», escaneja el QR temporal del servidor i confirma l’adreça al rellotge. La Mica manté la identitat quan passa de Bluetooth a una Wi-Fi coneguda i quan torna al mòbil. Per parlar per Wi-Fi cal configurar la transcripció al servidor. També pots escriure i triar altres assistents a Pocket.
-
-Proves amb Android emulat i ESP32-S3 en QEMU. Queda pendent la prova d’aquesta beta a la placa física.
+Per a Waveshare ESP32-S3 Touch AMOLED 1.75C de 32 MB. Proves amb Android emulat i ESP32-S3 en QEMU. Queda pendent la prova d’aquesta beta a la placa física.

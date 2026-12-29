@@ -1,1 +1,1 @@
-Share watch and phone diagnostics and update your Mica over USB.
+Back up Mica, install local files and update over Bluetooth or USB.
