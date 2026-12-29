@@ -1,9 +1,9 @@
-A Mica Pocket, obre «Rellotge → Catàleg». Tria entre 9 esferes, 3 mascotes i 14 apps, envia-les per Bluetooth i confirma cada canvi a la Mica. A «Instal·lats» pots activar o desinstal·lar el contingut del rellotge. A «Repositoris» pots afegir fonts HTTPS de confiança i enviar-ne l’adreça al rellotge.
+A «Rellotge → Catàleg → Mascotes → Importa de ChatGPT Pets», tria el PNG o WebP transparent amb les animacions. Pocket converteix al mòbil els fulls de 57 o 73 fotogrames. Prova els gestos i envia la mascota al canell per Bluetooth. També pots instal·lar esferes i apps, afegir repositoris i retirar contingut.
 
-La beta 5 actualitza la mateixa aplicació d’Android 13 o posterior. Si encara fas servir l’app antiga «Mica», exporta primer les notes que només tinguis al mòbil.
+La beta 6 actualitza la mateixa aplicació per a Android 13 o posterior. Si encara fas servir l’app antiga «Mica», exporta primer les notes que només tinguis al mòbil.
 
-Per instal·lar USB beta 5 a la Waveshare ESP32-S3 Touch AMOLED 1.75C de 32 MB, connecta-la per cable de dades a un mòbil amb USB Host. A «Rellotge → Instal·la per USB» deixa seleccionada «Actualitza i conserva les dades». Formatar esborra les dades del rellotge.
+Per al node d’OpenClaw, instal·la USB beta 6 a la Waveshare ESP32-S3 Touch AMOLED 1.75C de 32 MB. Connecta-la amb un cable de dades a un mòbil amb USB Host. A «Rellotge → Instal·la per USB» tria «Actualitza i conserva les dades». Formatar esborra les dades i els vincles.
 
-Ja pots obrir «Apps → Catàleg → Explora per Wi-Fi» directament a la Mica. «Instal·lats» funciona fins i tot sense connexió. Treure un repositori conserva el contingut instal·lat. Desinstal·lar una app elimina les dades locals que hi estan associades.
+A «Ajustos → Assistent → Configura OpenClaw com a node», escaneja el QR temporal del servidor i confirma l’adreça al rellotge. La Mica manté la identitat quan passa de Bluetooth a una Wi-Fi coneguda i quan torna al mòbil. Per parlar per Wi-Fi cal configurar la transcripció al servidor. També pots escriure i triar altres assistents a Pocket.
 
-Pocket també permet configurar la pantalla, gestionar les notes i els avisos, compartir l’agenda i recuperar la connexió Bluetooth. La versió de prova s’ha verificat amb Android emulat i ESP32-S3 en QEMU. Queda pendent la prova a la placa física.
+Proves amb Android emulat i ESP32-S3 en QEMU. Queda pendent la prova d’aquesta beta a la placa física.

@@ -1,9 +1,9 @@
-Open “Rellotge → Catàleg” in Mica Pocket. Pick from 9 watch faces, 3 pets and 14 apps, transfer them over Bluetooth and confirm each change on your watch. Use “Instal·lats” to activate or uninstall content. Add trusted HTTPS sources under “Repositoris” and send their addresses to your watch.
+Open “Rellotge → Catàleg → Mascotes → Importa de ChatGPT Pets” and select the transparent PNG or WebP animation sheet. Pocket converts 57 or 73 frames on your phone. Preview the gestures and send your pet to the watch over Bluetooth. You can also install watch faces and apps, add repositories and remove content.
 
-Beta 5 updates the same Android 13+ app in place. The interface is in Catalan. If you still use the original Mica app, export any notes stored only on your phone before switching.
+Beta 6 updates the same Android app on Android 13 or later. If you still use the old “Mica” app, export any notes stored only on the phone first.
 
-To install USB beta 5 on a 32 MB Waveshare ESP32-S3 Touch AMOLED 1.75C, connect it to a USB Host phone with a data cable. Under “Rellotge → Instal·la per USB”, keep “Actualitza i conserva les dades” selected. Formatting deletes your watch data.
+For the OpenClaw node, install USB beta 6 on the 32 MB Waveshare ESP32-S3 Touch AMOLED 1.75C. Use a data cable and a phone with USB Host. In “Rellotge → Instal·la per USB”, choose “Actualitza i conserva les dades” to keep your data. Formatting erases data and pairings.
 
-Open “Apps → Catàleg → Explora per Wi-Fi” directly on the watch. “Instal·lats” works offline too. Removing a repository keeps installed content. Uninstalling an app deletes its local data.
+In “Ajustos → Assistent → Configura OpenClaw com a node”, scan the temporary QR code from your server and confirm the address on your watch. Mica keeps its identity as it switches from Bluetooth to a known Wi-Fi network and back to the phone. Voice over Wi-Fi requires transcription on the server. You can also type and choose other assistants in Pocket.
 
-Pocket also manages display settings, notes, alerts, calendar events and Bluetooth reconnection. Tested with emulated Android and ESP32-S3 in QEMU. Testing on the physical board is pending.
+Tested on emulated Android and ESP32-S3 in QEMU. This beta still needs testing on a physical board.
