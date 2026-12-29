@@ -1,9 +1,7 @@
-Use “Rellotge → Catàleg → Instal·la des d’un fitxer” to open watch apps, faces and pets from your phone. The catalogue also includes repositories and installed content. Open the workshop to create pets and designs with seven templates, editable layers and live previews.
+Beta 9 updates the same Mica Pocket app. In “Rellotge → Notificacions del mòbil”, select apps, grant Android notification access and authorize the watch. Pocket forwards only notifications from the selected apps over Bluetooth.
 
-Use “Còpies i restauració” to save a JSON profile or a full ZIP backup. You can encrypt it, share through Android and select which settings and files to restore over Bluetooth or USB. Exporting credentials and networks requires password protection. Backups exclude the screen PIN, Bluetooth bonds and OpenClaw node identity.
+Swipe down from the watch face and tap “Notificacions”. By default only the app name is shown. You can enable text, thumbnails and replies. When the source app supports direct replies, choose a quick reply or compose one and review it before sending. With “Esborra també al mòbil” enabled, you can dismiss one notification or all visible ones that Android allows. Chats stay intact.
 
-“Rellotge → Actualització i formatatge” groups Bluetooth OTA, Wi-Fi instructions, USB installation and separate formatting controls. Beta 8 updates the same Android app on Android 13 or later.
+Open “Rellotge → Actualització i formatatge”. If the watch runs beta 8, select “Actualitza per OTA → Comprova la versió inclosa → Envia per Bluetooth”. On beta 7 or earlier, use a USB data cable with your phone and select “Actualitza per USB → Actualitza i conserva les dades”. Pocket also supports shareable backups, installation from the catalogue and pet creation in the workshop.
 
-If the watch runs beta 7 or earlier, install the bundled firmware once with a USB data cable and a phone with USB Host. Select “Actualitza per USB → Actualitza i conserva les dades”. This enables watch backups and future wireless updates from Pocket. Formatting erases data and pairings.
-
-For the 32 MB Waveshare ESP32-S3 Touch AMOLED 1.75C. Tested on emulated Android and ESP32-S3 in QEMU. Physical board testing is pending.
+For Android 13 or later and the 32 MB Waveshare ESP32-S3 Touch AMOLED 1.75C. Tested on emulated Android and ESP32-S3. Physical board testing is pending.
