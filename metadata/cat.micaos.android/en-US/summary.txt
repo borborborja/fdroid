@@ -1,1 +1,1 @@
-Back up Mica, install local files and update over Bluetooth or USB.
+Choose which phone notifications to view and reply to on Mica.

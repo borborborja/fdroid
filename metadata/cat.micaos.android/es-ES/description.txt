@@ -1,9 +1,7 @@
-En «Rellotge → Catàleg → Instal·la des d’un fitxer» puedes abrir apps, esferas y mascotas del móvil. También encontrarás los repositorios y el contenido instalado. El Taller permite crear y editar mascotas y diseños con siete plantillas, capas y vista previa.
+La beta 9 actualiza la misma aplicación Mica Pocket. En «Rellotge → Notificacions del mòbil», elige las apps, concede acceso a las notificaciones de Android y autoriza el reloj. Pocket solo envía por Bluetooth las notificaciones de las apps seleccionadas.
 
-«Còpies i restauració» guarda un perfil JSON o una copia completa en ZIP. Puedes cifrar la copia, compartirla con Android y elegir los ajustes y archivos que quieres recuperar por Bluetooth o USB. Incluir claves y redes requiere contraseña. El PIN, los vínculos y la identidad de OpenClaw quedan fuera de la copia.
+Desliza hacia abajo desde la esfera de la Mica y toca «Notificacions». Por defecto solo verás de qué app proceden. Puedes activar el texto, las miniaturas y las respuestas. Cuando la app de origen lo permita, podrás elegir una respuesta rápida o escribir una y confirmarla. Con «Esborra també al mòbil» puedes retirar una notificación o todas las visibles que Android permita descartar. Las conversaciones se conservan.
 
-«Rellotge → Actualització i formatatge» incluye OTA por Bluetooth, indicaciones para Wi-Fi, actualización por USB y formateo aparte. La beta 8 actualiza la misma aplicación para Android 13 o posterior.
+En «Rellotge → Actualització i formatatge», si tienes la beta 8 en el reloj, elige «Actualitza per OTA → Comprova la versió inclosa → Envia per Bluetooth». Con la beta 7 o anterior, conecta un cable USB de datos al móvil y elige «Actualitza per USB → Actualitza i conserva les dades». También puedes guardar y compartir copias, instalar desde el Catálogo y crear mascotas en el Taller.
 
-Si el reloj aún tiene la beta 7 o una versión anterior, instala el firmware incluido con un cable USB de datos y un móvil con USB Host. Elige «Actualitza per USB → Actualitza i conserva les dades». Este primer paso habilita las copias de la Mica y las futuras actualizaciones inalámbricas de Pocket. Formatear borra los datos y los vínculos.
-
-Para Waveshare ESP32-S3 Touch AMOLED 1.75C de 32 MB. Pruebas con Android emulado y ESP32-S3 en QEMU. Falta probar esta beta en la placa física.
+Para Android 13 o posterior y Waveshare ESP32-S3 Touch AMOLED 1.75C de 32 MB. Verificado en emuladores de Android y ESP32-S3. Falta probar esta beta en la placa física.

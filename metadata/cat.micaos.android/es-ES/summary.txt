@@ -1,1 +1,1 @@
-Crea copias, instala archivos y actualiza la Mica por OTA o USB.
+Elige qué notificaciones ver y responder desde la Mica.
