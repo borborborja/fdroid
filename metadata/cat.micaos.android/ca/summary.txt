@@ -1,1 +1,1 @@
-Recupera el xat d’OpenClaw, comprova el dictat i escolta les notes.
+Controla la Mica per Wi-Fi a casa mentre està endollada.

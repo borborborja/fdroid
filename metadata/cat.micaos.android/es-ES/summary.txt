@@ -1,1 +1,1 @@
-Recupera el chat de OpenClaw, comprueba el dictado y escucha las notas.
+Controla la Mica por Wi-Fi en casa mientras está enchufada.
