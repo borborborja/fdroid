@@ -4,7 +4,7 @@ License: Unknown
 IssueTracker: https://github.com/borborborja/fdroid/issues
 Changelog: https://github.com/borborborja/fdroid/releases?q=clawtempo
 Name: ClawTempo
-CurrentVersion: 1.1.0
-CurrentVersionCode: 3
+CurrentVersion: 1.2.0
+CurrentVersionCode: 4
 AllowedAPKSigningKeys:
 - ead4a8d091e59ea1bd4e23d729b9399547d8c09e9e35a0e3870bcc032f82259b
