@@ -1,8 +1,8 @@
-La beta 17 incluye el firmware del reloj. Mejora la estabilidad del catálogo por Wi-Fi y del panel web al terminar una transferencia o cerrar una sesión.
+La beta 17.1 actualiza Pocket en Android. Si la Mica ya tiene la beta 17, conserva el firmware y la vinculación.
 
-En «Rellotge → Ajuda amb el PIN i l’enllaç» puedes comprobar qué código usar antes de conectar. Si ya tenías vinculada la Mica, prueba «Reconnecta». Tras cinco intentos fallidos en el panel web, pulsa «Abrir» en el reloj para obtener un PIN nuevo o «Bluetooth» para volver a Pocket.
+En «Rellotge → Assistent i veu», elige «Nota de veu», «Dictat Talk» o «Realtime» con OpenClaw. Autoriza la voz en la Mica y activa «Sempre connectada». Permite las notificaciones. Desbloquea solo la Mica y toca el micrófono. En «Últim intent» puedes comprobar si Pocket ha recibido la consulta en segundo plano.
 
-Toca el micrófono de la esfera para hablar. Si no llega la respuesta, consulta «Rellotge → Assistent i veu → Últim intent». Con un cable de datos, pulsa «Rellotge → Envia contingut per USB» para instalar mascotas, esferas y apps.
+Si Android limita la conexión en reposo, abre «Amb el mòbil bloquejat → Evita pauses d’Android». Esta opción puede aumentar el consumo. Tras reiniciar el móvil, desbloquéalo una vez. El dictado local de Android requiere tener Pocket abierto.
 
 Haz una copia y desbloquea la Mica. Con una beta de la 8 a la 16, conecta el reloj a Pocket y pulsa «Rellotge → Comprova la beta 17 · OTA». Envíala y comprueba el código en el reloj. Con la beta 7 o anterior, conecta un cable USB de datos al móvil y elige «Actualització i formatatge → Actualitza per USB → Actualitza i conserva les dades».
 

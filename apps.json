@@ -1,10 +1,10 @@
 {
   "cat.micaos.android": {
-    "asset": "Mica-Pocket-0.9.0-rc15.17.apk",
+    "asset": "Mica-Pocket-0.9.0-rc15.17.1.apk",
     "project": "micaOS",
-    "sha256": "c704b137e77a1db47923202921581a4d6911540dd50a167b0ef938fff6ea1d35",
+    "sha256": "96375d15038dde8d7efd7f1bd6f81ffa3c4abee11aaedaa67e74d5dd0ed047d4",
     "signer": "86aba812e082a4af2065acc8b30dff3162cf4fd2cf1dd45970f31b43f0fb4d0c",
-    "tag": "pocket-v0.9.0-rc15.17"
+    "tag": "pocket-v0.9.0-rc15.17.1"
   },
   "cat.plou": {
     "asset": "plou-1.2.1.apk",
@@ -318,19 +318,19 @@
     "tag": "v0.30.2"
   },
   "io.github.borborborja.clawtempo": {
-    "asset": "ClawTempo-1.0.1-wear.apk",
+    "asset": "ClawTempo-1.1.0-wear.apk",
     "device": "Wear OS",
     "project": "fdroid",
-    "sha256": "c5d426dde6b3291d73654fc22e915f672042ff17ad1d3d69affb31ad21eb0239",
+    "sha256": "e6044cd72541c440b09b026256f90cab09a2d9fec09692b01785845aee46f7dd",
     "signer": "ead4a8d091e59ea1bd4e23d729b9399547d8c09e9e35a0e3870bcc032f82259b",
-    "tag": "clawtempo-v1.0.1"
+    "tag": "clawtempo-v1.1.0"
   },
   "io.github.borborborja.clawtempo.link": {
-    "asset": "ClawTempo-Link-1.0.1.apk",
+    "asset": "ClawTempo-Link-1.1.0.apk",
     "project": "fdroid",
-    "sha256": "b2397a7ae038e6a3ec953c55ddc0a7cd8feea2efc113a7f7ac114206f84a4a66",
+    "sha256": "31d95a9404505299f40350803b7bc35a4a4f1ddb3571786f5221c8fcb023696d",
     "signer": "ead4a8d091e59ea1bd4e23d729b9399547d8c09e9e35a0e3870bcc032f82259b",
-    "tag": "clawtempo-v1.0.1"
+    "tag": "clawtempo-v1.1.0"
   },
   "io.github.borborborja.negativevibes": {
     "asset": "negative-vibes-android-0.1.0.apk",
