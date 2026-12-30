@@ -1,1 +1,1 @@
-Habla con OpenClaw y recibe texto en el reloj sin Realtime.
+Cambia de agente, habla desde Inicio y envía mascotas por USB.

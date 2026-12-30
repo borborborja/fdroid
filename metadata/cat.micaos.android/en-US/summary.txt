@@ -1,1 +1,1 @@
-Send OpenClaw voice notes and read replies without Realtime.
+Switch agents, talk from the watch face and send pets over USB.
