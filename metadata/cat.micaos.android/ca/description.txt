@@ -1,9 +1,11 @@
-La beta 17.1 actualitza Pocket a Android. Si la Mica ja té la beta 17, conserva el firmware i la vinculació.
+Actualitza Pocket i la Mica a la beta 18. A «Xat → ⋯ → Agents i mascotes», tria fins a tres agents del mateix servidor OpenClaw o reserva el tercer perfil per a un altre assistent. A «Taller → Mascotes», assigna una mascota a cada perfil.
+
+Toca una mascota per continuar la seva conversa. El xat mostra els missatges seguits. Pots veure només l’última pregunta i resposta si ho prefereixes. Quan OpenClaw comunica una tasca, en veuràs l’activitat al mòbil i al canell. Desplega «Activitat de l’agent» a Pocket per consultar els passos.
 
 A «Rellotge → Assistent i veu», tria «Nota de veu», «Dictat Talk» o «Realtime» amb OpenClaw. Autoritza la veu a la Mica i activa «Sempre connectada». Permet les notificacions. Desbloqueja només la Mica i toca el micròfon. A «Últim intent» podràs comprovar si Pocket ha rebut la consulta en segon pla.
 
 Si Android limita la connexió quan el mòbil està en repòs, obre «Amb el mòbil bloquejat → Evita pauses d’Android». Aquesta opció pot augmentar el consum. Després de reiniciar el mòbil cal desbloquejar-lo una vegada. El dictat local d’Android necessita Pocket obert.
 
-Fes una còpia i desbloqueja la Mica. Amb una beta de la 8 a la 16, connecta el rellotge a Pocket i toca «Rellotge → Comprova la beta 17 · OTA». Envia-la i comprova el codi al canell. Amb la beta 7 o anterior, connecta un cable USB de dades al mòbil i tria «Actualització i formatatge → Actualitza per USB → Actualitza i conserva les dades».
+Fes una còpia i desbloqueja la Mica. Amb una beta de la 8 a la 17, connecta el rellotge a Pocket i toca «Rellotge → Comprova la beta 18 · OTA». Envia-la i comprova el codi al canell. Amb la beta 7 o anterior, connecta un cable USB de dades al mòbil i tria «Actualització i formatatge → Actualitza per USB → Actualitza i conserva les dades».
 
 Per a Android 13 o posterior i la Waveshare ESP32-S3 Touch AMOLED 1.75C de 32 MB. Verificat en emuladors d’Android i ESP32-S3. Pendent de provar aquesta beta a la placa física.

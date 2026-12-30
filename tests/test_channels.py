@@ -10,9 +10,10 @@ from assemble import APPS, ROOT, checked_versions, is_beta
 
 class ReleaseChannels(unittest.TestCase):
     def test_only_approved_apk_is_beta(self):
-        digest = "96375d15038dde8d7efd7f1bd6f81ffa3c4abee11aaedaa67e74d5dd0ed047d4"
+        digest = "e33afdd301282bad88e8b6f28185c0dfa10ddbfd386c9a21217b0f456dec6e49"
         for pkg, sha, beta in (("cat.micaos.android", digest, True),
                                ("cat.micaos.android", "a" * 64, False),
+                               ("cat.micaos.android", "96375d15038dde8d7efd7f1bd6f81ffa3c4abee11aaedaa67e74d5dd0ed047d4", False),
                                ("cat.micaos.android", "c704b137e77a1db47923202921581a4d6911540dd50a167b0ef938fff6ea1d35", False),
                                ("cat.micaos.android", "0a35c68c2c69abe15fb1d88439771c5e1ae454330ae6cc92cbbfd7de013bbd89", False),
                                ("cat.micaos.android", "dd584c3ca082f3a93e885ba66831199d068d1ee52fa1bb1b197da713c6b24224", False),
