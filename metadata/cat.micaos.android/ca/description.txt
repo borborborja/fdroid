@@ -1,9 +1,9 @@
-La beta 15 inclou el firmware de la Mica. A l’esfera de la mascota, toca el micròfon, espera «Escoltant» i toca «Envia» quan acabis. També pots mantenir premut el nom i deixar-lo anar per enviar la pregunta.
+La beta 16 inclou el firmware del rellotge. Toca el micròfon de l’esfera, espera «Escoltant», parla i toca «Envia». Veuràs el nivell del micròfon i el temps que queda abans de l’enviament automàtic. També pots mantenir premut el nom i deixar-lo anar per enviar la pregunta.
 
-A «Xat», toca el nom de l’agent per canviar de conversa. Cada perfil té el seu esborrany. A «Rellotge → Assistent i veu → Agents i perfils» pots triar dos agents del mateix node d’OpenClaw i afegir un assistent del mòbil.
+A «Rellotge → Assistent i veu», «Últim intent» indica si Pocket ha rebut l’àudio i si té resposta. Si falla, obre el diagnòstic. A «Xat», cada perfil té el seu esborrany.
 
-Quan connectis el cable de dades, a «Rellotge» veuràs «Envia contingut per USB» per instal·lar mascotes, esferes i apps. Si hi ha una actualització compatible, toca «Comprova la beta 15 · OTA». Confirma-la al canell.
+Amb el cable de dades connectat, toca «Rellotge → Envia contingut per USB» per instal·lar mascotes, esferes i apps. Les pestanyes i els accessos a USB i OTA s’adapten a la lletra gran.
 
-Fes una còpia i obre «Rellotge → Actualització i formatatge». Si tens la beta 8, 9, 10, 11, 12, 13 o 14 al canell, tria «Actualitza per OTA → Comprova la versió inclosa → Envia per Bluetooth». Amb la beta 7 o anterior, connecta un cable USB de dades al mòbil i tria «Actualitza per USB → Actualitza i conserva les dades».
+Fes una còpia i desbloqueja la Mica. Amb una beta de la 8 a la 15, connecta el rellotge a Pocket i toca «Rellotge → Comprova la beta 16 · OTA». Envia-la i comprova el codi al canell. Amb la beta 7 o anterior, connecta un cable USB de dades al mòbil i tria «Actualització i formatatge → Actualitza per USB → Actualitza i conserva les dades».
 
 Per a Android 13 o posterior i la Waveshare ESP32-S3 Touch AMOLED 1.75C de 32 MB. Verificat en emuladors d’Android i ESP32-S3. Pendent de provar aquesta beta a la placa física.

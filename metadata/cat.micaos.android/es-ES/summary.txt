@@ -1,1 +1,1 @@
-Habla con un toque, cambia de agente y envía contenido por USB.
+Comprueba la voz de la Mica y envía mascotas y apps por USB.
