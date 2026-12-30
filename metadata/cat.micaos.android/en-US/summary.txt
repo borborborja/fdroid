@@ -1,1 +1,1 @@
-Check watch voice input and send pets, faces and apps over USB.
+Pair your Mica and send pets, watch faces and apps over USB.

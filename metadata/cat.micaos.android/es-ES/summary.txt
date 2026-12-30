@@ -1,1 +1,1 @@
-Comprueba la voz de la Mica y envía mascotas y apps por USB.
+Vincula la Mica y envía mascotas, esferas y apps por USB.

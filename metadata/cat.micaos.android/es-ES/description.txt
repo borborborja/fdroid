@@ -1,9 +1,9 @@
-La beta 16 incluye el firmware del reloj. Toca el micrófono de la esfera, espera a que diga «Escuchando», habla y pulsa «Enviar». Verás el nivel del micrófono y el tiempo que queda antes del envío automático. También puedes mantener pulsado el nombre y soltarlo para enviar la pregunta.
+La beta 17 incluye el firmware del reloj. Mejora la estabilidad del catálogo por Wi-Fi y del panel web al terminar una transferencia o cerrar una sesión.
 
-En «Rellotge → Assistent i veu», «Últim intent» indica si Pocket recibió el audio y si tiene respuesta. Si falla, abre el diagnóstico. En «Xat», cada perfil tiene su borrador.
+En «Rellotge → Ajuda amb el PIN i l’enllaç» puedes comprobar qué código usar antes de conectar. Si ya tenías vinculada la Mica, prueba «Reconnecta». Tras cinco intentos fallidos en el panel web, pulsa «Abrir» en el reloj para obtener un PIN nuevo o «Bluetooth» para volver a Pocket.
 
-Con el cable de datos conectado, toca «Rellotge → Envia contingut per USB» para instalar mascotas, esferas y apps. Las pestañas y los accesos a USB y OTA se adaptan al texto grande.
+Toca el micrófono de la esfera para hablar. Si no llega la respuesta, consulta «Rellotge → Assistent i veu → Últim intent». Con un cable de datos, pulsa «Rellotge → Envia contingut per USB» para instalar mascotas, esferas y apps.
 
-Haz una copia y desbloquea la Mica. Con una beta de la 8 a la 15, conecta el reloj a Pocket y pulsa «Rellotge → Comprova la beta 16 · OTA». Envíala y comprueba el código en el reloj. Con la beta 7 o anterior, conecta un cable USB de datos al móvil y elige «Actualització i formatatge → Actualitza per USB → Actualitza i conserva les dades».
+Haz una copia y desbloquea la Mica. Con una beta de la 8 a la 16, conecta el reloj a Pocket y pulsa «Rellotge → Comprova la beta 17 · OTA». Envíala y comprueba el código en el reloj. Con la beta 7 o anterior, conecta un cable USB de datos al móvil y elige «Actualització i formatatge → Actualitza per USB → Actualitza i conserva les dades».
 
 Para Android 13 o posterior y Waveshare ESP32-S3 Touch AMOLED 1.75C de 32 MB. Verificado en emuladores Android y ESP32-S3. Pendiente de probar esta beta en la placa física.

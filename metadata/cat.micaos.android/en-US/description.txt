@@ -1,9 +1,9 @@
-Beta 16 includes the watch firmware. Tap the microphone on the pet face, wait for Listening, speak and tap Send. Check the microphone level and the time before automatic submission. You can also hold the name and release it to send your question.
+Beta 17 includes the watch firmware. It improves stability when a Wi-Fi catalogue transfer ends or the web panel closes.
 
-Open “Rellotge → Assistent i veu” to check the latest attempt under “Últim intent”. See whether Pocket received your recording and got a reply. Open diagnostics if it failed. Each profile keeps its own draft in “Xat”.
+Open “Rellotge → Ajuda amb el PIN i l’enllaç” for help choosing the right PIN before connecting. If you have already paired the watch, try “Reconnecta” first. After five failed web panel attempts, tap Open on the watch for a fresh PIN or Bluetooth to return to Pocket.
 
-With a data cable connected, tap “Rellotge → Envia contingut per USB” to install pets, watch faces and apps. Tabs and the USB and OTA shortcuts adapt to large text.
+Tap the microphone on your watch face to speak. Check “Rellotge → Assistent i veu → Últim intent” if you get no reply. With a USB data cable connected, tap “Rellotge → Envia contingut per USB” to install pets, watch faces and apps.
 
-Make a backup and unlock your Mica. For watch betas 8 to 15, connect the watch to Pocket and tap “Rellotge → Comprova la beta 16 · OTA”. Send the update and check the code on the watch. For beta 7 or earlier, connect a USB data cable to your phone and choose “Actualització i formatatge → Actualitza per USB → Actualitza i conserva les dades”.
+Make a backup and unlock your Mica. For watch betas 8 to 16, connect the watch to Pocket and tap “Rellotge → Comprova la beta 17 · OTA”. Send the update and check the code on the watch. For beta 7 or earlier, connect a USB data cable to your phone and choose “Actualització i formatatge → Actualitza per USB → Actualitza i conserva les dades”.
 
 Requires Android 13 or later and the 32 MB Waveshare ESP32-S3 Touch AMOLED 1.75C. Tested in Android and ESP32-S3 emulators. Physical hardware verification is still pending.
