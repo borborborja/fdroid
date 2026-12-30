@@ -2,6 +2,8 @@ A Rellotge, escaneja el codi temporal d’OpenClaw i el QR del rellotge. Comprov
 
 A Cotxe, vincula el mòbil amb un codi diferent. Tria agent i sessió, escriu o dicta un missatge i llegeix o escolta la resposta. Atura demana cancel·lar les tasques actives i en cua d’aquella sessió. Link xifra les credencials i els xats recents al mòbil. Desvincula’l per esborrar-los.
 
+Amb el cotxe aparcat, inicia Talk al mòbil per conversar per veu amb subtítols. Cal un servidor compatible, permís de micròfon i una notificació permanent. Talk pot continuar actiu fins a 15 minuts amb la pantalla bloquejada. Pots silenciar el micro, finalitzar Talk o aturar l’agent.
+
 Amb el cotxe aparcat, activa Android Auto i envia el primer missatge des del mòbil. Els equips compatibles permeten escoltar i respondre a les notificacions dels missatges. Android Auto decideix què es mostra i pot requerir ajustos de desenvolupador per a les aplicacions d’aquesta botiga. Aquesta edició fa servir notificacions. La versió de prova amb pantalla pròpia es distribueix per separat de manera privada.
 
 Cal Android 9 o posterior i un servidor OpenClaw propi accessible per WSS. En anglès, castellà i català. Client independent amb repositori de codi privat.

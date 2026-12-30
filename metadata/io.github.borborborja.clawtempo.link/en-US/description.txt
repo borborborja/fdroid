@@ -2,6 +2,8 @@ In Watch, scan a temporary OpenClaw code and the watch QR. Check the six charact
 
 In Car, use a separate code to pair your phone. Choose an agent and a session, type or dictate a message and read or listen to the answer. Stop requests cancellation of active and queued work in that session. Link encrypts device credentials and recent conversations on the phone. Unlink the phone to erase them.
 
+Start Talk on your phone while parked for live voice and captions. This requires a compatible Gateway, microphone access and a persistent notification. Talk can stay active with the screen locked for up to 15 minutes. You can mute the microphone, end Talk or stop the agent.
+
 While parked, enable Android Auto and send the first message on the phone. Compatible head units can read and reply to messaging notifications. Android Auto controls what you can see and may require developer settings for apps from this store. This edition uses notifications. The separate dashboard test build is available privately.
 
 Requires Android 9 or later and your own reachable OpenClaw Gateway over WSS. English, Spanish and Catalan. Independent client with a private source repository.
