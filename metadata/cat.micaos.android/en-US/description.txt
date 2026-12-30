@@ -1,7 +1,9 @@
-Beta 14 includes the watch firmware. On the pet face, hold the microphone next to the name, wait for the watch to start listening, speak and release. Continue in chat and choose whether the watch should retain up to eight text exchanges per profile across restarts.
+Beta 15 includes the watch firmware. Tap the microphone on the pet face, wait for the watch to start listening and tap Send when you finish. You can also hold the name and release it to send your question.
 
-Open «Rellotge → Assistent i veu → Agents i perfils» for two agents on one OpenClaw node and an optional assistant through Pocket. Tap a side pet to switch. In «Catàleg» or «Taller», tap «USB» to send pets, faces and apps over a data cable. This version also speeds up Bluetooth transfers and improves pattern unlock responsiveness.
+Switch agents in “Xat” without losing your draft. Open “Rellotge → Assistent i veu → Agents i perfils” to select two agents on one OpenClaw node and add a phone assistant.
 
-Make a backup and open “Rellotge → Actualització i formatatge”. From watch beta 8, 9, 10, 11, 12 or 13, choose “Actualitza per OTA → Comprova la versió inclosa → Envia per Bluetooth”. From beta 7 or earlier, use a USB data cable with your phone and choose “Actualitza per USB → Actualitza i conserva les dades”.
+Plug in a data cable and tap “Envia contingut per USB” under “Rellotge” to install pets, watch faces and apps. When a compatible update is available, tap “Comprova la beta 15 · OTA” and confirm on the watch.
+
+Make a backup and open “Rellotge → Actualització i formatatge”. From watch beta 8, 9, 10, 11, 12, 13 or 14, choose “Actualitza per OTA → Comprova la versió inclosa → Envia per Bluetooth”. From beta 7 or earlier, use a USB data cable with your phone and choose “Actualitza per USB → Actualitza i conserva les dades”.
 
 Requires Android 13 or later and the 32 MB Waveshare ESP32-S3 Touch AMOLED 1.75C. Tested in Android and ESP32-S3 emulators. Physical hardware verification is still pending.

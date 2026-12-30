@@ -1,1 +1,1 @@
-Canvia d’agent, conversa des de l’inici i envia mascotes per USB.
+Parla amb un toc, canvia d’agent i envia contingut per USB.
