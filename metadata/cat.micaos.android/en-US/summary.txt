@@ -1,1 +1,1 @@
-Tap to talk, switch agents and send pets, faces and apps over USB.
+Check watch voice input and send pets, faces and apps over USB.
