@@ -1,0 +1,30 @@
+{
+  "io.github.borborborja.clawtempo": {
+    "abi": "arm64-v8a armeabi-v7a x86 x86_64",
+    "asset": "ClawTempo-1.1.0-wear.apk",
+    "code": 3,
+    "device": "Wear OS",
+    "package": "io.github.borborborja.clawtempo",
+    "project": "fdroid",
+    "sdk": 30,
+    "sha256": "e6044cd72541c440b09b026256f90cab09a2d9fec09692b01785845aee46f7dd",
+    "signer": "ead4a8d091e59ea1bd4e23d729b9399547d8c09e9e35a0e3870bcc032f82259b",
+    "tag": "clawtempo-v1.1.0",
+    "title": "ClawTempo",
+    "version": "1.1.0"
+  },
+  "io.github.borborborja.clawtempo.link": {
+    "abi": "arm64-v8a armeabi-v7a x86 x86_64",
+    "asset": "ClawTempo-Link-1.1.0.apk",
+    "code": 3,
+    "device": "Móvil",
+    "package": "io.github.borborborja.clawtempo.link",
+    "project": "fdroid",
+    "sdk": 28,
+    "sha256": "31d95a9404505299f40350803b7bc35a4a4f1ddb3571786f5221c8fcb023696d",
+    "signer": "ead4a8d091e59ea1bd4e23d729b9399547d8c09e9e35a0e3870bcc032f82259b",
+    "tag": "clawtempo-v1.1.0",
+    "title": "ClawTempo Link",
+    "version": "1.1.0"
+  }
+}
