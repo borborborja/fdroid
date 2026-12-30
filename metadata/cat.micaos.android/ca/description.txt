@@ -1,8 +1,8 @@
-La beta 17 inclou el firmware del rellotge. Millora l’estabilitat del catàleg per Wi-Fi i del panell web quan acaba una transferència o es tanca una sessió.
+La beta 17.1 actualitza Pocket a Android. Si la Mica ja té la beta 17, conserva el firmware i la vinculació.
 
-A «Rellotge → Ajuda amb el PIN i l’enllaç» pots consultar quin codi necessites abans de connectar. Si ja havies vinculat la Mica, prova «Reconnecta». Després de cinc intents fallits al panell web, toca «Obre» al rellotge per obtenir un PIN nou o «Bluetooth» per tornar a Pocket.
+A «Rellotge → Assistent i veu», tria «Nota de veu», «Dictat Talk» o «Realtime» amb OpenClaw. Autoritza la veu a la Mica i activa «Sempre connectada». Permet les notificacions. Desbloqueja només la Mica i toca el micròfon. A «Últim intent» podràs comprovar si Pocket ha rebut la consulta en segon pla.
 
-Toca el micròfon de l’esfera per parlar i consulta «Rellotge → Assistent i veu → Últim intent» si no arriba la resposta. Amb un cable de dades, toca «Rellotge → Envia contingut per USB» per instal·lar mascotes, esferes i apps.
+Si Android limita la connexió quan el mòbil està en repòs, obre «Amb el mòbil bloquejat → Evita pauses d’Android». Aquesta opció pot augmentar el consum. Després de reiniciar el mòbil cal desbloquejar-lo una vegada. El dictat local d’Android necessita Pocket obert.
 
 Fes una còpia i desbloqueja la Mica. Amb una beta de la 8 a la 16, connecta el rellotge a Pocket i toca «Rellotge → Comprova la beta 17 · OTA». Envia-la i comprova el codi al canell. Amb la beta 7 o anterior, connecta un cable USB de dades al mòbil i tria «Actualització i formatatge → Actualitza per USB → Actualitza i conserva les dades».
 
