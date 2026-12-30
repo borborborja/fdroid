@@ -14,6 +14,25 @@ OWNER = "borborborja"
 CATALOG = json.loads((ROOT / "site/repo/index-v2.json").read_text())["packages"]
 
 
+# El catálogo también distribuye APK de proyectos privados. Un alta desde
+# esa publicación compartida requiere una revisión previa de los bytes exactos.
+# Una vez incorporada a APPS se usa exclusivamente el historial firmado.
+FIRST_RELEASES = {
+    "news.facet.app": dict(
+        project="fdroid", tag="facet-news-v1.0.0", asset="facet-news-1.0.0.apk",
+        version="1.0.0", code=7, device="Móvil", sdk=26,
+        signer="e6c6a804d49f144321a3c4a682f5f555bade2a7d86a3af33dc4b51ba27f1ab0f",
+        sha256="83a2fde7f57dcf37dfeb12f5a1c8d746fdf24140287914eefb1f642bbdd28241",
+    ),
+}
+
+
+def check_debut(item):
+    expected = FIRST_RELEASES.get(item["package"])
+    if not expected or any(item.get(k) != v for k, v in expected.items()):
+        raise ValueError("el APK no coincide con el alta revisada")
+
+
 def api(endpoint, query, extra=()):
     proc = subprocess.run(["gh", "api", *extra, endpoint, "--jq", query],
                           text=True, capture_output=True, timeout=100)
@@ -101,6 +120,8 @@ def inspect_asset(project, tag, asset, known):
             raise ValueError("la variante anterior no coincide con el registro")
         if details["code"] <= old["manifest"]["versionCode"]:
             raise ValueError("el código de versión no ha aumentado")
+    elif app in FIRST_RELEASES:
+        check_debut(details | record)
     elif known and (details["device"] == "Móvil" or details["signer"] not in {a["signer"] for a in known.values()}):
         raise ValueError("paquete distinto del registrado")
     return details | record
@@ -146,7 +167,12 @@ def inspect(project):
         else:
             item = variants[0]
             if item["package"] not in APPS:
-                item.update(new_card(project, item["tag"], item["device"]))
+                if item["package"] in FIRST_RELEASES:
+                    folder = Path("metadata") / item["package"]
+                    summary = (ROOT / folder / "es-ES/summary.txt").read_text().strip()
+                    item.update(icon=str(folder / "en-US/icon.png"), summary=summary, license="Unknown")
+                else:
+                    item.update(new_card(project, item["tag"], item["device"]))
             updates.append(item)
     return updates, notes
 

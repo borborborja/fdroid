@@ -1,0 +1,11 @@
+Categories:
+- Reading
+- Multimedia
+License: Unknown
+IssueTracker: https://github.com/borborborja/fdroid/issues
+Changelog: https://github.com/borborborja/fdroid/releases?q=facet-news
+Name: facet.news
+CurrentVersion: 1.0.0
+CurrentVersionCode: 7
+AllowedAPKSigningKeys:
+- e6c6a804d49f144321a3c4a682f5f555bade2a7d86a3af33dc4b51ba27f1ab0f

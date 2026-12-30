@@ -8,6 +8,7 @@ import subprocess
 import sys
 
 from assemble import APPS, WATCH, slot, valid_ref
+from review import FIRST_RELEASES, check_debut
 
 BRANCH = "bot/actualizaciones"
 FILE = "propuestas.json"
@@ -38,6 +39,8 @@ def validate(plan):
                 raise ValueError("La propuesta no corresponde al dispositivo registrado")
             if record["project"] != pinned["project"] or record["signer"] != pinned["signer"]:
                 raise ValueError(f"Cambio de proyecto o firma en {package}")
+        elif package in FIRST_RELEASES or (record["project"] == "fdroid" and record["device"] == "Móvil"):
+            check_debut(record)
         for key in ("title", "version", "device", "abi"):
             if not isinstance(record[key], str) or not record[key].isprintable():
                 raise ValueError("Texto inesperado en la propuesta")

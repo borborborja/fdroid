@@ -63,6 +63,48 @@ class Candidates(unittest.TestCase):
             self.assertEqual(notes,[])
 
 
+class ApprovedMirror(unittest.TestCase):
+    def setUp(self):
+        self.pkg = "news.facet.app"
+        self.pin = review.FIRST_RELEASES[self.pkg]
+        self.assertRegex(self.pin["sha256"], r"^[a-f0-9]{64}$")
+        self.assertIn("- " + self.pin["signer"], (review.ROOT / "metadata" / (self.pkg + ".yml")).read_text())
+        self.known = {k: v for k, v in review.APPS.items() if k != self.pkg}
+        self.record = dict(self.pin, package=self.pkg, title="facet.news", abi="Universal")
+
+    def inspect(self, record):
+        details = {k: v for k, v in record.items() if k not in ("asset", "tag", "project", "sha256")}
+        asset = dict(name=record["asset"], digest="sha256:" + record["sha256"])
+        with patch.object(review, "APPS", self.known), patch.object(review, "acquire"), \
+             patch.object(review, "inspect_apk", return_value=details), \
+             patch.object(review, "latest", return_value=dict(tag=record["tag"], assets=[asset])), \
+             patch.object(review, "api", side_effect=AssertionError("Se debe utilizar la ficha revisada")):
+            return review.inspect(record["project"])
+
+    def test_exact_first_release_and_card(self):
+        rows, notes = self.inspect(self.record)
+        self.assertFalse(notes)
+        self.assertEqual(len(rows), 1)
+        item = rows[0]
+        self.assertEqual(item["icon"], "metadata/news.facet.app/en-US/icon.png")
+        self.assertTrue((review.ROOT / item["icon"]).is_file())
+        self.assertIn("RSS", item["summary"])
+        with patch.object(queue_pr, "APPS", self.known):
+            queue_pr.validate({self.pkg: item})
+
+    def test_unapproved_first_release(self):
+        for key, wrong in dict(tag="v1", project="otro", asset="otro.apk", device="Android TV",
+                               signer="0"*64, sha256="1"*64, version="1.0.1", code=8, sdk=27,
+                               package="com.example.changed").items():
+            record = self.record | {key: wrong}
+            with self.subTest(field=key), patch.object(queue_pr, "APPS", self.known):
+                rows, notes = self.inspect(record)
+                self.assertFalse(rows)
+                self.assertTrue(notes)
+                with self.assertRaises(ValueError):
+                    queue_pr.validate({record["package"]: record})
+
+
 class Queue(unittest.TestCase):
     def simulate(self, plan, pending=True, manual=False):
         writes=[]
