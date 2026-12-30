@@ -1,1 +1,1 @@
-Tap to talk, switch agents and send pets, faces and apps over USB.
+Pair your Mica and send pets, watch faces and apps over USB.
