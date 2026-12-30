@@ -1,9 +1,11 @@
-La beta 17.1 actualiza Pocket en Android. Si la Mica ya tiene la beta 17, conserva el firmware y la vinculación.
+Actualiza Pocket y la Mica a la beta 18. En «Xat → ⋯ → Agents i mascotes», elige hasta tres agentes del mismo servidor OpenClaw o reserva el tercer perfil para otro asistente. En «Taller → Mascotes», asigna una mascota a cada perfil.
+
+Toca una mascota para seguir su conversación. El chat muestra los mensajes seguidos. Si lo prefieres, puedes ver solo la última pregunta y respuesta. Cuando OpenClaw comunica una tarea, verás su actividad en el móvil y en el reloj. Despliega «Activitat de l’agent» en Pocket para consultar los pasos.
 
 En «Rellotge → Assistent i veu», elige «Nota de veu», «Dictat Talk» o «Realtime» con OpenClaw. Autoriza la voz en la Mica y activa «Sempre connectada». Permite las notificaciones. Desbloquea solo la Mica y toca el micrófono. En «Últim intent» puedes comprobar si Pocket ha recibido la consulta en segundo plano.
 
 Si Android limita la conexión en reposo, abre «Amb el mòbil bloquejat → Evita pauses d’Android». Esta opción puede aumentar el consumo. Tras reiniciar el móvil, desbloquéalo una vez. El dictado local de Android requiere tener Pocket abierto.
 
-Haz una copia y desbloquea la Mica. Con una beta de la 8 a la 16, conecta el reloj a Pocket y pulsa «Rellotge → Comprova la beta 17 · OTA». Envíala y comprueba el código en el reloj. Con la beta 7 o anterior, conecta un cable USB de datos al móvil y elige «Actualització i formatatge → Actualitza per USB → Actualitza i conserva les dades».
+Haz una copia y desbloquea la Mica. Con una beta de la 8 a la 17, conecta el reloj a Pocket y pulsa «Rellotge → Comprova la beta 18 · OTA». Envíala y comprueba el código en el reloj. Con la beta 7 o anterior, conecta un cable USB de datos al móvil y elige «Actualització i formatatge → Actualitza per USB → Actualitza i conserva les dades».
 
 Para Android 13 o posterior y Waveshare ESP32-S3 Touch AMOLED 1.75C de 32 MB. Verificado en emuladores Android y ESP32-S3. Pendiente de probar esta beta en la placa física.

@@ -1,9 +1,11 @@
-Beta 17.1 updates Pocket for Android. If your watch already has beta 17, keep the current firmware and pairing.
+Update Pocket and Mica to beta 18. In “Xat → ⋯ → Agents i mascotes”, choose up to three agents on the same OpenClaw server or use the third profile for another assistant. Assign a pet to each profile in “Taller → Mascotes”.
+
+Tap a pet to continue its conversation. Chat shows a continuous thread by default. You can also show just the last exchange. When OpenClaw reports a task, you can follow it on your phone and watch. Expand “Activitat de l’agent” in Pocket to review the steps.
 
 Open “Rellotge → Assistent i veu” and choose “Nota de veu”, “Dictat Talk” or “Realtime” with OpenClaw. Authorize voice for your watch, enable “Sempre connectada” and allow notifications. Unlock just the watch and tap its microphone. Check “Últim intent” to see whether Pocket received your request in the background.
 
 If Android pauses the network in deep sleep, open “Amb el mòbil bloquejat → Evita pauses d’Android”. This option may increase battery use. Unlock the phone once after a reboot. Android’s on-device dictation requires Pocket in the foreground.
 
-Make a backup and unlock your Mica. For watch betas 8 to 16, connect the watch to Pocket and tap “Rellotge → Comprova la beta 17 · OTA”. Send the update and check the code on the watch. For beta 7 or earlier, connect a USB data cable to your phone and choose “Actualització i formatatge → Actualitza per USB → Actualitza i conserva les dades”.
+Make a backup and unlock your Mica. For watch betas 8 to 17, connect the watch to Pocket and tap “Rellotge → Comprova la beta 18 · OTA”. Send the update and check the code on the watch. For beta 7 or earlier, connect a USB data cable to your phone and choose “Actualització i formatatge → Actualitza per USB → Actualitza i conserva les dades”.
 
 Requires Android 13 or later and the 32 MB Waveshare ESP32-S3 Touch AMOLED 1.75C. Tested in Android and ESP32-S3 emulators. Physical hardware verification is still pending.
