@@ -1,0 +1,7 @@
+Elige un nombre para tu perfil y entra en tu servidor facet.news con tu usuario. Puedes guardar varios perfiles y usar la verificación en dos pasos.
+
+Organiza tus fuentes RSS y guarda artículos para leerlos sin conexión. En Actualidad, descubre cómo cuentan la misma noticia otros medios. Revisa las citas, las cifras y las fechas y abre las fuentes para contrastarlas. Una coincidencia entre medios no garantiza que el dato sea correcto.
+
+Descarga episodios, organiza la cola de podcasts y sigue escuchando en segundo plano. Los cambios pendientes se sincronizan al recuperar la conexión.
+
+Necesitas una cuenta en un servidor facet.news con HTTPS. Los módulos disponibles y el uso de IA dependen de la configuración del servidor.

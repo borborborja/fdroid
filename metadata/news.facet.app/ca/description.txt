@@ -1,0 +1,7 @@
+Tria un nom per al perfil i entra al teu servidor facet.news amb el teu usuari. Pots desar diversos perfils i fer servir la verificació en dos passos.
+
+Organitza les fonts RSS i desa articles per llegir-los sense connexió. A Actualitat, descobreix com expliquen la mateixa notícia altres mitjans. Revisa les citacions, les xifres i les dates i obre les fonts per contrastar-les. Una coincidència entre mitjans no garanteix que la dada sigui correcta.
+
+Descarrega episodis, organitza la cua de pòdcasts i continua escoltant-los en segon pla. Els canvis pendents se sincronitzen quan recuperes la connexió.
+
+Et cal un compte en un servidor facet.news amb HTTPS. Els mòduls disponibles i l’ús de la IA depenen de la configuració del servidor.

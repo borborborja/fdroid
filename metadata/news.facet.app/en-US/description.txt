@@ -1,0 +1,7 @@
+Name your profile and sign in to your facet.news server. Save multiple profiles and use two-factor authentication.
+
+Organize RSS feeds and save articles for offline reading. See how other outlets cover the same story. Compare quotes, figures and dates, then follow links to check the sources. Agreement between outlets does not guarantee accuracy.
+
+Download episodes, manage the podcast queue and keep listening in the background. Pending changes sync when your connection returns.
+
+You need an account on a facet.news server with HTTPS. Available modules and AI features depend on the server configuration.

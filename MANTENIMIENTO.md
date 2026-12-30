@@ -39,6 +39,12 @@ El APK firmado y su suma SHA-256 se publican en [Releases del catálogo](https:/
 
 Al dar de alta una aplicación, el publicador conserva su ficha si ya existe en `metadata/` de main. La firma debe coincidir con `AllowedAPKSigningKeys`. El sitio utiliza el resumen en castellano cuando está disponible y ofrece la descarga del APK cuando la ficha carece de enlace al código.
 
+### facet.news
+
+El APK estable de `news.facet.app` y su suma SHA-256 se publican en las [releases del catálogo](https://github.com/borborborja/fdroid/releases?q=facet-news) con la etiqueta `facet-news-vX.Y.Z`. Conserva el APK original y su firma. Marca la publicación como más reciente hasta que la revisión haya preparado su propuesta y se haya firmado el catálogo.
+
+El catálogo ya distribuye varios paquetes de móvil. Para el alta inicial de facet.news, la revisión y el publicador cotejan la versión 1.0.0, código 7, con la huella exacta del APK y el certificado aprobados en `tools/review.py`. La ficha de `metadata/news.facet.app.yml` fija el mismo certificado. Una vez dado de alta, se aplica la comprobación habitual contra el historial firmado. Para actualizarlo conserva la firma y aumenta el código de versión.
+
 ## Operación y recuperación
 
 La revisión usa dos trabajos separados. El que examina los APK tiene acceso de lectura. El que mantiene la PR solo recibe datos JSON y necesita permisos de escritura en el contenido y las pull requests del catálogo. En este repositorio está activada la opción de GitHub para que los flujos puedan crear PR. El flujo deja la aprobación y la firma al propietario.
