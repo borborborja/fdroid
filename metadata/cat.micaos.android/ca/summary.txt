@@ -1,1 +1,1 @@
-Parla amb OpenClaw i rep text al rellotge sense Realtime.
+Canvia d’agent, conversa des de l’inici i envia mascotes per USB.

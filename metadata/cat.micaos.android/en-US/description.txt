@@ -1,7 +1,7 @@
-Mica Pocket beta 13 includes the watch firmware and lets you send voice notes to OpenClaw. If text chat works, keep your current node. In «Rellotge → Assistent i veu → Mode», choose «Nota de veu · resposta escrita» and allow voice for this watch. Your server needs to support transcribing audio files.
+Beta 14 includes the watch firmware. On the pet face, hold the microphone next to the name, wait for the watch to start listening, speak and release. Continue in chat and choose whether the watch should retain up to eight text exchanges per profile across restarts.
 
-You can also choose a mode on the watch under Settings → OpenClaw node → Voice. Other options include Realtime, Talk dictation and local dictation on compatible Android phones. Hold the pet, wait for the watch to start listening, speak and release. With «Sempre connectada», voice notes and Realtime can run in the background while the watch is unlocked.
+Open «Rellotge → Assistent i veu → Agents i perfils» for two agents on one OpenClaw node and an optional assistant through Pocket. Tap a side pet to switch. In «Catàleg» or «Taller», tap «USB» to send pets, faces and apps over a data cable. This version also speeds up Bluetooth transfers and improves pattern unlock responsiveness.
 
-Make a backup and open “Rellotge → Actualització i formatatge”. From watch beta 8, 9, 10, 11 or 12, choose “Actualitza per OTA → Comprova la versió inclosa → Envia per Bluetooth”. From beta 7 or earlier, use a USB data cable with your phone and choose “Actualitza per USB → Actualitza i conserva les dades”.
+Make a backup and open “Rellotge → Actualització i formatatge”. From watch beta 8, 9, 10, 11, 12 or 13, choose “Actualitza per OTA → Comprova la versió inclosa → Envia per Bluetooth”. From beta 7 or earlier, use a USB data cable with your phone and choose “Actualitza per USB → Actualitza i conserva les dades”.
 
 Requires Android 13 or later and the 32 MB Waveshare ESP32-S3 Touch AMOLED 1.75C. Tested in Android and ESP32-S3 emulators. Physical hardware verification is still pending.
