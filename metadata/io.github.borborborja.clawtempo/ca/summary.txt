@@ -1,0 +1,1 @@
+Parla amb els teus agents d’OpenClaw per veu o text des de Wear OS.

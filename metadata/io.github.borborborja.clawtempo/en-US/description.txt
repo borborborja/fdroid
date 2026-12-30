@@ -1,0 +1,7 @@
+Choose an agent and tap the microphone to record a voice note or start a live conversation with OpenClaw Talk. You can also type a message and choose written or spoken replies for each profile.
+
+Switch agents, sessions and servers on the watch. Customize the dial, add a tile or a watch face complication, and clear encrypted history manually or after a number of hours. The watch can keep the last ten sent notes for replay if you opt in.
+
+Requires Wear OS 3 or later and your own reachable OpenClaw Gateway over WSS. Audio understanding, speech synthesis and realtime voice depend on the configured providers. Run openclaw qr --limited --url wss://claw.example.org with your own address. You may scan the setup code with the optional ClawTempo Link phone app.
+
+Available in English, Spanish and Catalan. Independent client. The source repository is private.

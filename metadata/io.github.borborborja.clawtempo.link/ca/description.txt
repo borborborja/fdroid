@@ -1,0 +1,5 @@
+Aplicació opcional per configurar ClawTempo a Wear OS. Escaneja el codi temporal d’OpenClaw i el QR del rellotge, compara els sis caràcters i confirma l’enviament xifrat per la xarxa Wi-Fi local. També pots importar una imatge QR o enganxar el codi de configuració.
+
+Link manté el codi a la memòria durant la vinculació. No accedeix a les converses ni desa credencials del Gateway. Un cop configurat, el rellotge es connecta directament a OpenClaw.
+
+Cal Android 9 o posterior i tots dos dispositius connectats a la mateixa xarxa Wi-Fi privada. Disponible en anglès, castellà i català. Client independent amb el repositori de codi privat.

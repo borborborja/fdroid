@@ -1,0 +1,7 @@
+Tria un agent i toca el micròfon per enviar una nota de veu o parlar en directe amb OpenClaw Talk. També pots escriure i triar si vols llegir o escoltar les respostes de cada perfil.
+
+Canvia d’agent, de sessió o de servidor des del rellotge. Personalitza els colors, afegeix un mosaic o una complicació i esborra l’historial xifrat a mà o al cap de les hores que triïs. Pots desar les deu darreres notes enviades per tornar-les a escoltar.
+
+Cal Wear OS 3 o posterior i un Gateway d’OpenClaw propi accessible per WSS. Les funcions d’àudio depenen dels proveïdors configurats. Executa openclaw qr --limited --url wss://claw.example.org amb la teva adreça. Si vols escanejar el codi des del mòbil, instal·la ClawTempo Link.
+
+Disponible en anglès, castellà i català. Client independent amb el repositori de codi privat.

@@ -1,7 +1,9 @@
-La beta 14 incluye el firmware del reloj. En la esfera de la mascota, mantén pulsado el micrófono con el nombre, espera a que indique que escucha, habla y suelta. Puedes seguir la conversación y elegir si el reloj conserva hasta ocho turnos de texto por perfil al reiniciar.
+La beta 15 incluye el firmware de la Mica. En la esfera de la mascota, toca el micrófono, espera a que indique «Escoltant» y pulsa «Envia» cuando termines. También puedes mantener pulsado el nombre y soltarlo para enviar la pregunta.
 
-En «Rellotge → Assistent i veu → Agents i perfils» puedes elegir dos agentes de tu nodo OpenClaw y añadir un asistente que funcione a través de Pocket. Toca una mascota lateral para cambiar de agente. En «Catàleg» o «Taller», pulsa «USB» para enviar mascotas, esferas y apps con un cable de datos. También se agilizan las transferencias por Bluetooth y el desbloqueo por patrón.
+En «Xat», toca el nombre del agente para cambiar de conversación. Cada perfil conserva su borrador. En «Rellotge → Assistent i veu → Agents i perfils» puedes elegir dos agentes del mismo nodo de OpenClaw y añadir un asistente del móvil.
 
-Haz una copia y abre «Rellotge → Actualització i formatatge». Con la beta 8, 9, 10, 11, 12 o 13 en el reloj, elige «Actualitza per OTA → Comprova la versió inclosa → Envia per Bluetooth». Con la beta 7 o anterior, conecta un cable USB de datos al móvil y elige «Actualitza per USB → Actualitza i conserva les dades».
+Al conectar un cable de datos, verás «Envia contingut per USB» en «Rellotge» para instalar mascotas, esferas y apps. Si hay una actualización compatible, pulsa «Comprova la beta 15 · OTA» y confirma en el reloj.
+
+Haz una copia y abre «Rellotge → Actualització i formatatge». Con la beta 8, 9, 10, 11, 12, 13 o 14 en el reloj, elige «Actualitza per OTA → Comprova la versió inclosa → Envia per Bluetooth». Con la beta 7 o anterior, conecta un cable USB de datos al móvil y elige «Actualitza per USB → Actualitza i conserva les dades».
 
 Para Android 13 o posterior y Waveshare ESP32-S3 Touch AMOLED 1.75C de 32 MB. Verificado en emuladores Android y ESP32-S3. Pendiente de probar esta beta en la placa física.

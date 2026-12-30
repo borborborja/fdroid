@@ -1,1 +1,1 @@
-Cambia de agente, habla desde Inicio y envía mascotas por USB.
+Habla con un toque, cambia de agente y envía contenido por USB.
