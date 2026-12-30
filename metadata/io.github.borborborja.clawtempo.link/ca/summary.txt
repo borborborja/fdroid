@@ -1,1 +1,1 @@
-Vincula ClawTempo amb OpenClaw des del mòbil Android.
+Vincula el rellotge i parla amb OpenClaw des del mòbil o Android Auto.

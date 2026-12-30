@@ -1,5 +1,7 @@
-Aplicación opcional para configurar ClawTempo en Wear OS. Escanea el código temporal de OpenClaw y el QR del reloj, compara los seis caracteres y confirma el envío cifrado por la red Wi-Fi local. También puedes importar una imagen QR o pegar el código de configuración.
+En Reloj, escanea el código temporal de OpenClaw y el QR del reloj. Comprueba los seis caracteres y confirma el envío cifrado por una red Wi-Fi privada. También puedes importar una imagen o pegar el código. Las credenciales y el chat se quedan en el reloj.
 
-Link mantiene el código en memoria durante la vinculación. No accede a tus conversaciones ni guarda credenciales del Gateway. Tras la configuración, el reloj se conecta directamente a OpenClaw.
+En Coche, vincula el móvil con un código distinto. Elige agente y sesión, escribe o dicta un mensaje y lee o escucha la respuesta. Parar pide cancelar las tareas activas y en cola de esa sesión. Link cifra las credenciales y los chats recientes en el móvil. Desvincúlalo para borrarlos.
 
-Requiere Android 9 o posterior y ambos dispositivos en la misma red Wi-Fi privada. Disponible en inglés, castellano y catalán. Cliente independiente con repositorio de código privado.
+Con el coche aparcado, activa Android Auto y envía el primer mensaje desde el móvil. Los equipos compatibles permiten escuchar y responder a las notificaciones de mensajes. Android Auto decide qué se muestra y puede requerir ajustes de desarrollador para aplicaciones de esta tienda. Esta edición utiliza notificaciones. La versión de prueba con pantalla propia se distribuye por separado de forma privada.
+
+Requiere Android 9 o posterior y un servidor OpenClaw propio accesible por WSS. En inglés, castellano y catalán. Cliente independiente con repositorio de código privado.
