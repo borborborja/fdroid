@@ -1,0 +1,7 @@
+Elige un agente y toca el micrófono para enviar una nota de voz o hablar en directo con OpenClaw Talk. También puedes escribir y elegir si quieres leer o escuchar las respuestas de cada perfil.
+
+Cambia de agente, sesión o servidor desde el reloj. Personaliza los colores, añade un mosaico o una complicación y borra el historial cifrado a mano o al cabo de las horas que elijas. Puedes guardar las diez últimas notas enviadas para volver a escucharlas.
+
+Requiere Wear OS 3 o posterior y un Gateway de OpenClaw propio accesible por WSS. Las funciones de audio dependen de los proveedores configurados. Ejecuta openclaw qr --limited --url wss://claw.example.org con tu dirección. Si quieres escanear el código desde el móvil, instala ClawTempo Link.
+
+Disponible en inglés, castellano y catalán. Cliente independiente con repositorio de código privado.

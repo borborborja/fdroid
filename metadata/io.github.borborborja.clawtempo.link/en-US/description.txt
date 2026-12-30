@@ -1,0 +1,5 @@
+Optional companion for ClawTempo on Wear OS. Scan the temporary OpenClaw code and the QR on your watch, compare the six characters, and confirm the encrypted transfer over local Wi-Fi. You can also import a QR image or paste the setup code.
+
+Link keeps the setup code in memory during pairing. It has no access to your chats and does not store Gateway credentials. The watch connects directly to OpenClaw after setup.
+
+Requires Android 9 or later and both devices on the same private Wi-Fi network. Available in English, Spanish and Catalan. Independent client. The source repository is private.
