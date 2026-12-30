@@ -1,10 +1,10 @@
 {
   "cat.micaos.android": {
-    "asset": "Mica-Pocket-0.9.0-rc15.1.apk",
+    "asset": "Mica-Pocket-0.9.0-rc15.14.apk",
     "project": "micaOS",
-    "sha256": "b86c930ac03fee448a9ffa2ff52f047f97ff2589eac1bd2fef2ef9798ab57971",
+    "sha256": "117b96ba696a41680eea73d7974df7082f518bc511e3a550869cdca221a7ef9c",
     "signer": "86aba812e082a4af2065acc8b30dff3162cf4fd2cf1dd45970f31b43f0fb4d0c",
-    "tag": "pocket-v0.9.0-rc15.1"
+    "tag": "pocket-v0.9.0-rc15.14"
   },
   "cat.plou": {
     "asset": "plou-1.2.1.apk",
@@ -261,18 +261,18 @@
     "tag": "v2.0.0"
   },
   "com.bor_devs.shoplist": {
-    "asset": "Haul-v1.16.0.apk",
+    "asset": "Haul-v1.17.0.apk",
     "project": "haul",
-    "sha256": "d376fcf5bba114333e594f25a661bf4aa2def3c82bd323bed9a159fbd19e3ab0",
+    "sha256": "17bea3b94bd3db38e7ebfd13fca39d3522c12e023ae96884cc3179a0d7d30afd",
     "signer": "5a57168c2c24413310aa1156b9545e0b3dcdc58a38fd7569aa2a2244b23914f3",
-    "tag": "v1.16.0",
+    "tag": "v1.17.0",
     "wear": {
-      "asset": "Haul-wear-v1.16.0.apk",
+      "asset": "Haul-wear-v1.17.0.apk",
       "device": "Wear OS",
       "project": "haul",
-      "sha256": "a6908a4d5c9ebc569e3b7eae2dcef8e8d22384ca75e152f0a11af6f91f4595f1",
+      "sha256": "71571f269c13e238ba39f2b0842f8bc5e666041af03428a8f5ec92458afdda06",
       "signer": "5a57168c2c24413310aa1156b9545e0b3dcdc58a38fd7569aa2a2244b23914f3",
-      "tag": "v1.16.0"
+      "tag": "v1.17.0"
     }
   },
   "com.borja.langtooldroid": {

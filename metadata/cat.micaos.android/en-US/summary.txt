@@ -1,1 +1,1 @@
-Set up micaOS over Bluetooth and update your watch over USB.
+Switch agents, talk from the watch face and send pets over USB.

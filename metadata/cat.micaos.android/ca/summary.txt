@@ -1,1 +1,1 @@
-Configura micaOS per Bluetooth i actualitza el rellotge per USB.
+Canvia d’agent, conversa des de l’inici i envia mascotes per USB.

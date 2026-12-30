@@ -1,1 +1,1 @@
-Configura micaOS por Bluetooth y actualiza el reloj por USB.
+Cambia de agente, habla desde Inicio y envía mascotas por USB.

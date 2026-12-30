@@ -1,7 +1,7 @@
-Choose a watch face, turn the screen off during standby and stay connected over Bluetooth. Manage notes, alerts and calendar events from your phone. The interface is in Catalan. Requires Android 13 or later.
+Beta 14 includes the watch firmware. On the pet face, hold the microphone next to the name, wait for the watch to start listening, speak and release. Continue in chat and choose whether the watch should retain up to eight text exchanges per profile across restarts.
 
-When moving from the original RC15, export any notes you keep only on your phone and uninstall Mica before installing this version. The Android signing certificate has changed.
+Open «Rellotge → Assistent i veu → Agents i perfils» for two agents on one OpenClaw node and an optional assistant through Pocket. Tap a side pet to switch. In «Catàleg» or «Taller», tap «USB» to send pets, faces and apps over a data cable. This version also speeds up Bluetooth transfers and improves pattern unlock responsiveness.
 
-To update a 32 MB Waveshare ESP32-S3 Touch AMOLED 1.75C running micaOS RC15, use a phone with USB Host and a data cable. In Rellotge, tap “Instal·la per USB” and “Comprova el cable”. Grant USB access and confirm with “Instal·la”. The firmware is included. Leave the cable connected until the watch starts.
+Make a backup and open “Rellotge → Actualització i formatatge”. From watch beta 8, 9, 10, 11, 12 or 13, choose “Actualitza per OTA → Comprova la versió inclosa → Envia per Bluetooth”. From beta 7 or earlier, use a USB data cable with your phone and choose “Actualitza per USB → Actualitza i conserva les dades”.
 
-Beta software. Flashing has been tested in emulation. The physical USB connection to a phone still needs testing.
+Requires Android 13 or later and the 32 MB Waveshare ESP32-S3 Touch AMOLED 1.75C. Tested in Android and ESP32-S3 emulators. Physical hardware verification is still pending.

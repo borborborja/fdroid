@@ -1,7 +1,7 @@
-Amb Mica Pocket pots triar l’esfera, apagar la pantalla en repòs i mantenir la connexió Bluetooth. Gestiona les notes, els avisos i l’agenda des del mòbil. Cal Android 13 o posterior.
+La beta 14 inclou el firmware del rellotge. A l’esfera de la mascota, mantén premut el micròfon amb el nom, espera «Escoltant», parla i deixa’l anar. Pots seguir la conversa i triar si el rellotge conserva fins a vuit torns de text per perfil després de reiniciar.
 
-Si fas servir la RC15 anterior, exporta les notes que només tinguis al mòbil i desinstal·la Mica abans d’instal·lar aquesta versió. Ha canviat la signatura d’Android.
+A «Rellotge → Assistent i veu → Agents i perfils» pots triar dos agents del teu node OpenClaw i afegir un assistent que funcioni a través de Pocket. Toca una mascota lateral per canviar d’agent. A «Catàleg» o «Taller», toca «USB» per enviar mascotes, esferes i apps amb un cable de dades. També s’ha accelerat l’enviament per Bluetooth i la resposta del desbloqueig per patró.
 
-Per actualitzar una Waveshare ESP32-S3 Touch AMOLED 1.75C de 32 MB amb micaOS RC15, fes servir un mòbil amb USB Host i un cable de dades. A Rellotge, toca «Instal·la per USB» i «Comprova el cable». Accepta el permís i confirma amb «Instal·la». El firmware està inclòs. Mantén el cable connectat fins que arrenqui el rellotge.
+Fes una còpia i obre «Rellotge → Actualització i formatatge». Si tens la beta 8, 9, 10, 11, 12 o 13 al canell, tria «Actualitza per OTA → Comprova la versió inclosa → Envia per Bluetooth». Amb la beta 7 o anterior, connecta un cable USB de dades al mòbil i tria «Actualitza per USB → Actualitza i conserva les dades».
 
-Versió de prova. S’ha comprovat el protocol d’escriptura en emulació. Falta validar el cable en un telèfon físic.
+Per a Android 13 o posterior i la Waveshare ESP32-S3 Touch AMOLED 1.75C de 32 MB. Verificat en emuladors d’Android i ESP32-S3. Pendent de provar aquesta beta a la placa física.
