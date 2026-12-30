@@ -1,1 +1,1 @@
-Vincula la Mica y envía mascotas, esferas y apps por USB.
+Habla con el asistente desde la Mica con el móvil bloqueado.

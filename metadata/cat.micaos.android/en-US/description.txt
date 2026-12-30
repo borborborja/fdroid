@@ -1,8 +1,8 @@
-Beta 17 includes the watch firmware. It improves stability when a Wi-Fi catalogue transfer ends or the web panel closes.
+Beta 17.1 updates Pocket for Android. If your watch already has beta 17, keep the current firmware and pairing.
 
-Open “Rellotge → Ajuda amb el PIN i l’enllaç” for help choosing the right PIN before connecting. If you have already paired the watch, try “Reconnecta” first. After five failed web panel attempts, tap Open on the watch for a fresh PIN or Bluetooth to return to Pocket.
+Open “Rellotge → Assistent i veu” and choose “Nota de veu”, “Dictat Talk” or “Realtime” with OpenClaw. Authorize voice for your watch, enable “Sempre connectada” and allow notifications. Unlock just the watch and tap its microphone. Check “Últim intent” to see whether Pocket received your request in the background.
 
-Tap the microphone on your watch face to speak. Check “Rellotge → Assistent i veu → Últim intent” if you get no reply. With a USB data cable connected, tap “Rellotge → Envia contingut per USB” to install pets, watch faces and apps.
+If Android pauses the network in deep sleep, open “Amb el mòbil bloquejat → Evita pauses d’Android”. This option may increase battery use. Unlock the phone once after a reboot. Android’s on-device dictation requires Pocket in the foreground.
 
 Make a backup and unlock your Mica. For watch betas 8 to 16, connect the watch to Pocket and tap “Rellotge → Comprova la beta 17 · OTA”. Send the update and check the code on the watch. For beta 7 or earlier, connect a USB data cable to your phone and choose “Actualització i formatatge → Actualitza per USB → Actualitza i conserva les dades”.
 
