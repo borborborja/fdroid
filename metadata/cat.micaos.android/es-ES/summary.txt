@@ -1,1 +1,1 @@
-Habla desde el reloj y lee la conversación en el mismo chat.
+Elige uno o dos idiomas para transcribir notas y hablar con Mica.
