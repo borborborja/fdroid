@@ -1,1 +1,1 @@
-Elige tres agentes con mascota propia y sigue sus tareas.
+Habla desde el reloj y lee la conversación en el mismo chat.

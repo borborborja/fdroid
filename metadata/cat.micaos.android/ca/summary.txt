@@ -1,1 +1,1 @@
-Tria tres agents amb mascota pròpia i segueix les seves tasques.
+Parla des del rellotge i llegeix la conversa al mateix xat.
