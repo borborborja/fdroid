@@ -4,10 +4,10 @@ A Cotxe, vincula el mòbil amb un codi diferent. Tria agent i sessió, escriu o 
 
 Amb el cotxe aparcat, inicia Talk al mòbil per conversar per veu amb subtítols. Cal un servidor compatible, permís de micròfon i una notificació permanent. Talk pot continuar actiu fins a 15 minuts amb la pantalla bloquejada. Pots silenciar el micro, finalitzar Talk o aturar l’agent.
 
-Amb el cotxe aparcat, obre Ajustos del cotxe i activa Fes servir Android Auto. Envia el primer missatge des del mòbil o prem Mostra l’última resposta. En un cotxe compatible, fes servir la campana de notificacions per escoltar i respondre per veu.
+Amb el cotxe aparcat, vincula el mòbil, activa Fes servir Android Auto i connecta el cotxe. A Link 1.5, prem Inicia una conversa al cotxe i confirma-ho al mòbil. Obre Link a Android Auto per veure fragments dels últims cinc missatges, inclosos els teus. Tria un missatge per escoltar-lo. Busca Parla al reproductor o a Més.
 
-A partir de Link 1.4 també pots activar Àudio de respostes. El reproductor de Link al menú del cotxe permet escoltar fins a 12 respostes desades amb una veu sense connexió. Els controls només afecten l’àudio. Per demanar que es cancel·li la feina de l’agent, prem Atura a Link o respon «atura».
+Parla inicia una conversa en directe amb OpenClaw amb el micròfon que triï el mòbil, fins i tot blocat. Finalitza Talk tanca el micro. Atura la tasca també demana cancel·lar la feina. La sessió acaba quan la tanques, quan desconnectes el cotxe o al cap de 15 minuts. Els passatgers poden veure i sentir missatges i altres pantalles podrien desar els fragments.
 
-Android Auto decideix quines apps i avisos apareixen. Si hi falta Link, consulta la guia d’instal·lació des de F-Droid a Ajustos del cotxe. La versió de prova amb pantalla pròpia continua sent privada.
+Àudio de respostes permet escoltar fins a 12 respostes de l’agent amb una veu sense connexió. També pots dictar des de la campana de notificacions. Android Auto decideix quines apps i quins botons mostra. A Ajustos del cotxe tens una guia per a F-Droid. La versió de prova amb pantalla pròpia continua sent privada.
 
 Cal Android 9 o posterior i un servidor OpenClaw propi accessible per WSS. En anglès, castellà i català. Client independent amb repositori de codi privat.

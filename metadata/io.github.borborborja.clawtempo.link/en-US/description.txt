@@ -4,10 +4,10 @@ In Car, use a separate code to pair your phone. Choose an agent and a session, t
 
 Start Talk on your phone while parked for live voice and captions. This requires a compatible Gateway, microphone access and a persistent notification. Talk can stay active with the screen locked for up to 15 minutes. You can mute the microphone, end Talk or stop the agent.
 
-While parked, open Car settings and turn on Use Android Auto. Send your first message from the phone or choose Show latest reply. On a compatible car, use the notification bell to listen and dictate a reply.
+While parked, pair your phone, turn on Use Android Auto and connect the car. In Link 1.5, choose Start car conversation on the phone and confirm. Open Link on Android Auto to see short previews of the latest five messages from both speakers. Select a message to listen. Look for Speak in the player or under More.
 
-From Link 1.4, you can also turn on Reply audio. The Link player in the car’s app menu reads up to 12 saved replies using an offline voice. Playback controls only affect audio. Use Stop in Link or reply “stop” to request cancellation of the agent’s work.
+Speak starts live audio with OpenClaw using the microphone selected by your phone, even when locked. End Talk closes the mic. Stop agent also requests cancellation. Closing the conversation, disconnecting the car or reaching 15 minutes ends sharing. Passengers can see or hear messages and other media displays may keep previews.
 
-Android Auto decides which apps and notifications appear. If Link is missing, see the guide in Car settings for F-Droid installations. The separate dashboard test build remains private.
+Reply audio remains optional. It reads up to 12 saved agent replies with an offline voice. You can also dictate from the notification bell. Android Auto controls app visibility and button placement. For help with F-Droid, see Car settings. The separate dashboard test build remains private.
 
 Requires Android 9 or later and your own reachable OpenClaw Gateway over WSS. English, Spanish and Catalan. Independent client with a private source repository.
