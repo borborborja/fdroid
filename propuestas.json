@@ -1,0 +1,16 @@
+{
+  "io.github.borborborja.clawtempo.link": {
+    "abi": "arm64-v8a armeabi-v7a x86 x86_64",
+    "asset": "ClawTempo-Link-1.5.0.apk",
+    "code": 10,
+    "device": "Móvil",
+    "package": "io.github.borborborja.clawtempo.link",
+    "project": "fdroid",
+    "sdk": 28,
+    "sha256": "16553b2297aa1ce3adf689c3ffac322d6aca9ee1e7a723c7e2300a2333a5cd46",
+    "signer": "ead4a8d091e59ea1bd4e23d729b9399547d8c09e9e35a0e3870bcc032f82259b",
+    "tag": "clawtempo-v1.5.0",
+    "title": "ClawTempo Link",
+    "version": "1.5.0"
+  }
+}
