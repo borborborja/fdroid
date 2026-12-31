@@ -326,11 +326,11 @@
     "tag": "clawtempo-v1.3.0"
   },
   "io.github.borborborja.clawtempo.link": {
-    "asset": "ClawTempo-Link-1.4.0.apk",
+    "asset": "ClawTempo-Link-1.5.0.apk",
     "project": "fdroid",
-    "sha256": "fabaa992467726b8ce742cc259018603bad9519558d80ed363a2bf4ac2ae4489",
+    "sha256": "16553b2297aa1ce3adf689c3ffac322d6aca9ee1e7a723c7e2300a2333a5cd46",
     "signer": "ead4a8d091e59ea1bd4e23d729b9399547d8c09e9e35a0e3870bcc032f82259b",
-    "tag": "clawtempo-v1.4.0"
+    "tag": "clawtempo-v1.5.0"
   },
   "io.github.borborborja.negativevibes": {
     "asset": "negative-vibes-android-0.1.0.apk",
