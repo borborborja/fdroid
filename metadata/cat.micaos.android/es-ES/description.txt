@@ -1,11 +1,13 @@
-Actualiza Pocket y la Mica a la beta 18. En «Xat → ⋯ → Agents i mascotes», elige hasta tres agentes del mismo servidor OpenClaw o reserva el tercer perfil para otro asistente. En «Taller → Mascotes», asigna una mascota a cada perfil.
+Actualiza Pocket y el reloj a la beta 19. Mantén pulsado el nombre de la mascota en la esfera o la mascota dentro de «Assistent». Lee la respuesta en el chat mientras suena la voz. Desliza para ver el resto y pulsa «Parla» para continuar.
 
-Toca una mascota para seguir su conversación. El chat muestra los mensajes seguidos. Si lo prefieres, puedes ver solo la última pregunta y respuesta. Cuando OpenClaw comunica una tarea, verás su actividad en el móvil y en el reloj. Despliega «Activitat de l’agent» en Pocket para consultar los pasos.
+En «Assistent», toca el engranaje y elige «Xat continu → Fet» o «Últim torn». Si hay mensajes anteriores, pulsa «Xat» arriba a la izquierda para recuperarlos. En «Ajustos → Historial del xat» puedes conservar hasta ocho preguntas y respuestas por perfil. En Pocket, «Mostra tot el xat» recupera los mensajes de la sesión del móvil.
+
+En «Xat → ⋯ → Agents i mascotes», elige hasta tres agentes del mismo servidor OpenClaw o reserva el tercer perfil para otro asistente. En «Taller → Mascotes», asigna una mascota a cada perfil. Toca una mascota para seguir su conversación. Cuando OpenClaw comunica una tarea, verás su actividad en el móvil y en el reloj. Despliega «Activitat de l’agent» en Pocket para consultar los pasos.
 
 En «Rellotge → Assistent i veu», elige «Nota de veu», «Dictat Talk» o «Realtime» con OpenClaw. Autoriza la voz en la Mica y activa «Sempre connectada». Permite las notificaciones. Desbloquea solo la Mica y toca el micrófono. En «Últim intent» puedes comprobar si Pocket ha recibido la consulta en segundo plano.
 
 Si Android limita la conexión en reposo, abre «Amb el mòbil bloquejat → Evita pauses d’Android». Esta opción puede aumentar el consumo. Tras reiniciar el móvil, desbloquéalo una vez. El dictado local de Android requiere tener Pocket abierto.
 
-Haz una copia y desbloquea la Mica. Con una beta de la 8 a la 17, conecta el reloj a Pocket y pulsa «Rellotge → Comprova la beta 18 · OTA». Envíala y comprueba el código en el reloj. Con la beta 7 o anterior, conecta un cable USB de datos al móvil y elige «Actualització i formatatge → Actualitza per USB → Actualitza i conserva les dades».
+Haz una copia y desbloquea la Mica. Con una beta de la 8 a la 18, conecta el reloj a Pocket y pulsa «Rellotge → Comprova la beta 19 · OTA». Envíala y comprueba el código en el reloj. Con la beta 7 o anterior, conecta un cable USB de datos al móvil y elige «Actualització i formatatge → Actualitza per USB → Actualitza i conserva les dades».
 
 Para Android 13 o posterior y Waveshare ESP32-S3 Touch AMOLED 1.75C de 32 MB. Verificado en emuladores Android y ESP32-S3. Pendiente de probar esta beta en la placa física.
