@@ -1,11 +1,7 @@
-Actualiza Pocket y la Mica a la beta 18. En «Xat → ⋯ → Agents i mascotes», elige hasta tres agentes del mismo servidor OpenClaw o reserva el tercer perfil para otro asistente. En «Taller → Mascotes», asigna una mascota a cada perfil.
+Mica Pocket es la aplicación de micaOS para la Waveshare ESP32-S3 Touch AMOLED 1.75C de 32 MiB. Requiere Android 13 o posterior. La aplicación está en catalán.
 
-Toca una mascota para seguir su conversación. El chat muestra los mensajes seguidos. Si lo prefieres, puedes ver solo la última pregunta y respuesta. Cuando OpenClaw comunica una tarea, verás su actividad en el móvil y en el reloj. Despliega «Activitat de l’agent» en Pocket para consultar los pasos.
+Conecta la Mica por Bluetooth o en una red Wi-Fi de confianza. Elige las notificaciones y los calendarios que quieres ver en la muñeca. Instala esferas, mascotas y apps desde el catálogo o crea las tuyas en el taller.
 
-En «Rellotge → Assistent i veu», elige «Nota de veu», «Dictat Talk» o «Realtime» con OpenClaw. Autoriza la voz en la Mica y activa «Sempre connectada». Permite las notificaciones. Desbloquea solo la Mica y toca el micrófono. En «Últim intent» puedes comprobar si Pocket ha recibido la consulta en segundo plano.
+Habla con OpenClaw desde la esfera y continúa la conversación en el chat. Puedes tener hasta tres perfiles con mascotas distintas y elegir uno o dos idiomas para el dictado. Para las notas de voz, elige entre la transcripción del servidor y Whisper en el móvil. El modelo local es una descarga opcional de 190 MB.
 
-Si Android limita la conexión en reposo, abre «Amb el mòbil bloquejat → Evita pauses d’Android». Esta opción puede aumentar el consumo. Tras reiniciar el móvil, desbloquéalo una vez. El dictado local de Android requiere tener Pocket abierto.
-
-Haz una copia y desbloquea la Mica. Con una beta de la 8 a la 17, conecta el reloj a Pocket y pulsa «Rellotge → Comprova la beta 18 · OTA». Envíala y comprueba el código en el reloj. Con la beta 7 o anterior, conecta un cable USB de datos al móvil y elige «Actualització i formatatge → Actualitza per USB → Actualitza i conserva les dades».
-
-Para Android 13 o posterior y Waveshare ESP32-S3 Touch AMOLED 1.75C de 32 MB. Verificado en emuladores Android y ESP32-S3. Pendiente de probar esta beta en la placa física.
+La versión 1.0 incluye el firmware firmado del reloj y un icono adaptativo. Si ya tienes Pocket, actualiza la misma aplicación. Haz una copia y, desde las betas 8 a 20, desbloquea la Mica y pulsa «Rellotge → Comprova micaOS 1.0.0 · OTA». Compara el código y confirma en el reloj. Para betas anteriores, elige «Actualització i formatatge → Actualitza per USB → Actualitza i conserva les dades».

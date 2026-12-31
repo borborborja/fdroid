@@ -10,9 +10,11 @@ from assemble import APPS, ROOT, checked_versions, is_beta
 
 class ReleaseChannels(unittest.TestCase):
     def test_only_approved_apk_is_beta(self):
-        digest = "e33afdd301282bad88e8b6f28185c0dfa10ddbfd386c9a21217b0f456dec6e49"
+        digest = "3f679a70c6f5fe69e25cc64be4f2b20002176b9933fc81305d924d55786536ca"
         for pkg, sha, beta in (("cat.micaos.android", digest, True),
                                ("cat.micaos.android", "a" * 64, False),
+                               ("cat.micaos.android", "f74411e39c418c4dcef54060a52358c3bc2fea132fe945906283df972084fb76", False),
+                               ("cat.micaos.android", "e33afdd301282bad88e8b6f28185c0dfa10ddbfd386c9a21217b0f456dec6e49", False),
                                ("cat.micaos.android", "96375d15038dde8d7efd7f1bd6f81ffa3c4abee11aaedaa67e74d5dd0ed047d4", False),
                                ("cat.micaos.android", "c704b137e77a1db47923202921581a4d6911540dd50a167b0ef938fff6ea1d35", False),
                                ("cat.micaos.android", "0a35c68c2c69abe15fb1d88439771c5e1ae454330ae6cc92cbbfd7de013bbd89", False),
@@ -54,6 +56,26 @@ class ReleaseChannels(unittest.TestCase):
             index = json.loads((ROOT / "site/repo" / name).read_text())
             self.assertNotIn("cat.micaos.pocket", index["packages"])
             self.assertIn(pocket[0], index["packages"])
+
+    def test_stable_pocket_is_the_recommended_update(self):
+        pkg = "cat.micaos.android"
+        record = APPS[pkg]
+        if is_beta(pkg, record):
+            self.skipTest("La única ficha todavía ofrece la beta autorizada")
+        repo = ROOT / "site/repo"
+        v1 = json.loads((repo / "index-v1.json").read_text())
+        v2 = json.loads((repo / "index-v2.json").read_text())["packages"][pkg]
+        listing = next(a for a in v1["apps"] if a["packageName"] == pkg)
+        (_, version), = checked_versions(pkg, record, v2)
+        manifest = version["manifest"]
+        self.assertGreater(manifest["versionCode"], 36)
+        self.assertEqual(int(listing["suggestedVersionCode"]), manifest["versionCode"])
+        self.assertEqual(listing["suggestedVersionName"], manifest["versionName"])
+        self.assertFalse(version.get("releaseChannels"))
+        for locale in ("ca", "es-ES", "en-US"):
+            summary = v2["metadata"]["summary"][locale]
+            self.assertFalse(summary.startswith("Beta · "))
+            self.assertEqual(listing["localized"][locale]["summary"], summary)
 
     def test_beta_listing_in_both_indexes_and_website(self):
         repo = ROOT / "site/repo"

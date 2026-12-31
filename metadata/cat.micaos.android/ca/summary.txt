@@ -1,1 +1,1 @@
-Tria tres agents amb mascota pròpia i segueix les seves tasques.
+Configura la Mica, parla amb els teus agents i actualitza per OTA o USB

@@ -29,9 +29,9 @@ Para nuevas aplicaciones, revisa especialmente el origen y la primera huella de 
 
 ### Mica Pocket
 
-La beta [Mica Pocket 0.9.0-rc15.18](https://github.com/borborborja/micaOS/releases/tag/pocket-v0.9.0-rc15.18) se publica en la única ficha de micaOS. El código 34 actualiza los códigos 16 a 33 con la misma firma de `cat.micaos.android`. Pocket incluye el firmware **beta 18** para la Waveshare 1.75C de 32 MB. Para usar una mascota en cada uno de los tres perfiles, el chat continuo y la actividad de OpenClaw en el reloj, actualiza primero la aplicación y luego el firmware. Las betas 8 a 17 admiten la actualización desde Pocket por Bluetooth o por la conexión Wi-Fi local si está disponible. Si el reloj tiene la beta 7 o una anterior, requiere una actualización inicial por USB. La actualización USB habitual conserva los datos y el formateo requiere una confirmación aparte. La primera RC15 usaba `cat.micaos.pocket` y otro certificado. Para migrar desde aquella edición, exporta los datos que solo tengas en el móvil antes de desinstalar Mica.
+[Mica Pocket 1.0.0](https://github.com/borborborja/micaOS/releases/tag/micaOS-v1.0.0) pasa al canal estable con el código 37. Actualiza la ficha existente de `cat.micaos.android` con el mismo certificado y un único APK para móvil. La excepción de la beta 20 queda limitada al SHA-256 de aquel archivo. La revisión diaria detecta las nuevas versiones estables y el proceso de firma fija la versión recomendada en los índices.
 
-Solo el SHA-256 aprobado del nuevo paquete se publica como Beta. Mientras no haya versión estable, `CurrentVersionCode` vale 0. El índice v2 indica el canal y el resumen traducido identifica la beta también en v1. Para las siguientes actualizaciones conserva el certificado de este paquete y aumenta el código de versión. La excepción caduca al cambiar el APK y la revisión diaria sigue buscando versiones estables.
+El APK incluye el firmware firmado para la Waveshare 1.75C de 32 MiB. Desde las betas 8 a 20 se puede enviar por Bluetooth o por Wi-Fi local. Las anteriores requieren una primera actualización por USB. Para conservar los datos, elige «Actualitza i conserva les dades». La RC15 original usaba `cat.micaos.pocket` y otro certificado. Para migrar desde aquella edición, exporta los datos que solo tengas en el móvil antes de desinstalar Mica.
 
 ### Negative Vibes
 
