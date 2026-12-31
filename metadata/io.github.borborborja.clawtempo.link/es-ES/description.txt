@@ -4,6 +4,10 @@ En Coche, vincula el móvil con un código distinto. Elige agente y sesión, esc
 
 Con el coche aparcado, inicia Talk en el móvil para conversar por voz con subtítulos. Necesitas un servidor compatible, permiso de micrófono y una notificación permanente. Talk puede seguir activo hasta 15 minutos con la pantalla bloqueada. Puedes silenciar el micro, finalizar Talk o parar al agente.
 
-Con el coche aparcado, activa Android Auto y envía el primer mensaje desde el móvil. Los equipos compatibles permiten escuchar y responder a las notificaciones de mensajes. Android Auto decide qué se muestra y puede requerir ajustes de desarrollador para aplicaciones de esta tienda. Esta edición utiliza notificaciones. La versión de prueba con pantalla propia se distribuye por separado de forma privada.
+Con el coche aparcado, abre Ajustes del coche y activa Usar Android Auto. Envía el primer mensaje desde el móvil o pulsa Mostrar última respuesta. En un coche compatible, usa la campana de notificaciones para escuchar y contestar por voz.
+
+Desde Link 1.4 también puedes activar Audio de respuestas. El reproductor de Link en el menú del coche permite escuchar hasta 12 respuestas guardadas con una voz sin conexión. Sus controles solo afectan al audio. Para pedir que se cancele el trabajo del agente, pulsa Parar en Link o responde «para».
+
+Android Auto decide qué apps y avisos aparecen. Si falta Link, consulta la guía de instalación desde F-Droid en Ajustes del coche. La versión de prueba con pantalla propia sigue siendo privada.
 
 Requiere Android 9 o posterior y un servidor OpenClaw propio accesible por WSS. En inglés, castellano y catalán. Cliente independiente con repositorio de código privado.
