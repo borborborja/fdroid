@@ -318,19 +318,19 @@
     "tag": "v0.30.2"
   },
   "io.github.borborborja.clawtempo": {
-    "asset": "ClawTempo-1.2.1-wear.apk",
+    "asset": "ClawTempo-1.3.0-wear.apk",
     "device": "Wear OS",
     "project": "fdroid",
-    "sha256": "91c7e26552a9a334334fbc38d92fa81e9543e292f1dc649490727fc41ab0ae20",
+    "sha256": "84c655304743cc38924d75b160449e2b217022ab6b385bc6c6cddbda71bec001",
     "signer": "ead4a8d091e59ea1bd4e23d729b9399547d8c09e9e35a0e3870bcc032f82259b",
-    "tag": "clawtempo-v1.2.1"
+    "tag": "clawtempo-v1.3.0"
   },
   "io.github.borborborja.clawtempo.link": {
-    "asset": "ClawTempo-Link-1.2.1.apk",
+    "asset": "ClawTempo-Link-1.3.0.apk",
     "project": "fdroid",
-    "sha256": "f8b7ea3cd94268789436ae850d496c34a7999dbfe9156ff650ee03c0c6779839",
+    "sha256": "caaacd9bc9ba05a192b2ea49046e62198adf63e97a0afc101467bddb9033d8c8",
     "signer": "ead4a8d091e59ea1bd4e23d729b9399547d8c09e9e35a0e3870bcc032f82259b",
-    "tag": "clawtempo-v1.2.1"
+    "tag": "clawtempo-v1.3.0"
   },
   "io.github.borborborja.negativevibes": {
     "asset": "negative-vibes-android-0.1.0.apk",
