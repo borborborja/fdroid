@@ -4,6 +4,10 @@ A Cotxe, vincula el mòbil amb un codi diferent. Tria agent i sessió, escriu o 
 
 Amb el cotxe aparcat, inicia Talk al mòbil per conversar per veu amb subtítols. Cal un servidor compatible, permís de micròfon i una notificació permanent. Talk pot continuar actiu fins a 15 minuts amb la pantalla bloquejada. Pots silenciar el micro, finalitzar Talk o aturar l’agent.
 
-Amb el cotxe aparcat, activa Android Auto i envia el primer missatge des del mòbil. Els equips compatibles permeten escoltar i respondre a les notificacions dels missatges. Android Auto decideix què es mostra i pot requerir ajustos de desenvolupador per a les aplicacions d’aquesta botiga. Aquesta edició fa servir notificacions. La versió de prova amb pantalla pròpia es distribueix per separat de manera privada.
+Amb el cotxe aparcat, obre Ajustos del cotxe i activa Fes servir Android Auto. Envia el primer missatge des del mòbil o prem Mostra l’última resposta. En un cotxe compatible, fes servir la campana de notificacions per escoltar i respondre per veu.
+
+A partir de Link 1.4 també pots activar Àudio de respostes. El reproductor de Link al menú del cotxe permet escoltar fins a 12 respostes desades amb una veu sense connexió. Els controls només afecten l’àudio. Per demanar que es cancel·li la feina de l’agent, prem Atura a Link o respon «atura».
+
+Android Auto decideix quines apps i avisos apareixen. Si hi falta Link, consulta la guia d’instal·lació des de F-Droid a Ajustos del cotxe. La versió de prova amb pantalla pròpia continua sent privada.
 
 Cal Android 9 o posterior i un servidor OpenClaw propi accessible per WSS. En anglès, castellà i català. Client independent amb repositori de codi privat.
