@@ -1,1 +1,1 @@
-Elige uno o dos idiomas para transcribir notas y hablar con Mica.
+Configura la Mica, habla con tus agentes y actualiza por OTA o USB

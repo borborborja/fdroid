@@ -1,11 +1,7 @@
-With beta 20 you can choose speech languages independently of the menus. If you speak Catalan and your notes appear in English, open “Notes”, select a recording and tap “Transcripció”. Choose “Català” and “Cap” or add a second language. Save and transcribe the recording again.
+Mica Pocket is the micaOS companion for the 32 MiB Waveshare ESP32-S3 Touch AMOLED 1.75C. Requires Android 13 or later. The Android interface is in Catalan.
 
-Use Android dictation or tap “Transcriu amb Whisper”. Whisper runs on your phone after an optional 190 MB download. You can remove the model from the language picker and keep your notes. Android’s automatic switching depends on your speech service and installed languages.
+Connect over Bluetooth or on a trusted Wi-Fi network. Pick the notifications and calendars you want to see on your wrist. Install faces, animated pets and apps from the catalogue or create your own in the workshop.
 
-On your phone open “Rellotge → Assistent i veu → Idiomes de veu” and check “Aplica-ho també a la Mica”. On your watch, open “Assistent”, tap the gear and select “Idiomes”.
+Speak to OpenClaw from the watch face and continue the conversation in chat. Set up to three profiles with their own pets and select one or two languages for dictation. For voice notes, choose between server transcription and Whisper on your phone. The local model is an optional 190 MB download.
 
-With OpenClaw in “Nota de veu” mode, select “Transcripció · Whisper al mòbil” to send just the text to your agent through Pocket. Turn on “Sempre connectada” to use this with the phone locked. When the watch connects directly over Wi-Fi without Pocket, voice notes go to the server as audio.
-
-Back up your data and update Pocket. For watch betas 8 through 19, connect and unlock the watch, tap “Rellotge → Comprova la beta 20 · OTA” and confirm the code on the watch. For beta 7 or earlier, use “Actualització i formatatge → Actualitza per USB → Actualitza i conserva les dades”.
-
-Requires Android 13 or later and the 32 MB Waveshare ESP32-S3 Touch AMOLED 1.75C. Tested in emulators. Physical board testing is pending.
+Version 1.0 includes signed watch firmware and an adaptive Android icon. If you have Pocket, update the existing app. Back up your data. From watch betas 8–20, unlock the watch and tap “Rellotge → Comprova micaOS 1.0.0 · OTA”. Check the code and confirm on the watch. For earlier betas, use “Actualització i formatatge → Actualitza per USB → Actualitza i conserva les dades”.
