@@ -1,5 +1,9 @@
-Optional companion for ClawTempo on Wear OS. Scan the temporary OpenClaw code and the QR on your watch, compare the six characters, and confirm the encrypted transfer over local Wi-Fi. You can also import a QR image or paste the setup code.
+In Watch, scan a temporary OpenClaw code and the watch QR. Check the six characters and confirm the encrypted transfer over private Wi-Fi. You can also import an image or paste a code. This step leaves the chat and credentials on the watch.
 
-Link keeps the setup code in memory during pairing. It has no access to your chats and does not store Gateway credentials. The watch connects directly to OpenClaw after setup.
+In Car, use a separate code to pair your phone. Choose an agent and a session, type or dictate a message and read or listen to the answer. Stop requests cancellation of active and queued work in that session. Link encrypts device credentials and recent conversations on the phone. Unlink the phone to erase them.
 
-Requires Android 9 or later and both devices on the same private Wi-Fi network. Available in English, Spanish and Catalan. Independent client. The source repository is private.
+Start Talk on your phone while parked for live voice and captions. This requires a compatible Gateway, microphone access and a persistent notification. Talk can stay active with the screen locked for up to 15 minutes. You can mute the microphone, end Talk or stop the agent.
+
+While parked, enable Android Auto and send the first message on the phone. Compatible head units can read and reply to messaging notifications. Android Auto controls what you can see and may require developer settings for apps from this store. This edition uses notifications. The separate dashboard test build is available privately.
+
+Requires Android 9 or later and your own reachable OpenClaw Gateway over WSS. English, Spanish and Catalan. Independent client with a private source repository.

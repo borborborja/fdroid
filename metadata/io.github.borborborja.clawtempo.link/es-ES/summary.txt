@@ -1,1 +1,1 @@
-Vincula ClawTempo con OpenClaw desde tu móvil Android.
+Vincula el reloj y habla con OpenClaw desde el móvil o Android Auto.
