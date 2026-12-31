@@ -6,6 +6,7 @@ SourceCode: https://github.com/borborborja/micaOS/tree/main
 IssueTracker: https://github.com/borborborja/micaOS/issues
 Changelog: https://github.com/borborborja/micaOS/releases
 Name: Mica Pocket
-CurrentVersionCode: 0
+CurrentVersionCode: 37
 AllowedAPKSigningKeys:
 - 86aba812e082a4af2065acc8b30dff3162cf4fd2cf1dd45970f31b43f0fb4d0c
+CurrentVersion: 1.0.0
