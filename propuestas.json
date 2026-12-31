@@ -1,4 +1,18 @@
 {
+  "cat.micaos.android": {
+    "abi": "arm64-v8a armeabi-v7a x86 x86_64",
+    "asset": "Mica-Pocket-1.0.0.apk",
+    "code": 37,
+    "device": "Móvil",
+    "package": "cat.micaos.android",
+    "project": "micaOS",
+    "sdk": 33,
+    "sha256": "f80f5c623b1a04a1358094df6d01aae7e669cc72cdaa52c7ac02017b5375bfe3",
+    "signer": "86aba812e082a4af2065acc8b30dff3162cf4fd2cf1dd45970f31b43f0fb4d0c",
+    "tag": "micaOS-v1.0.0",
+    "title": "Mica Pocket",
+    "version": "1.0.0"
+  },
   "news.facet.app": {
     "abi": "arm64-v8a armeabi-v7a x86 x86_64",
     "asset": "facet-news-1.0.0.apk",
