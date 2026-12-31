@@ -1,11 +1,7 @@
-Amb la beta 20 pots triar l’idioma de la veu independentment dels menús. Si parles en català i les notes et surten en anglès, obre «Notes», toca una gravació i entra a «Transcripció». Tria «Català» i «Cap» o afegeix un segon idioma. Desa i torna a transcriure la nota.
+Mica Pocket és l’aplicació de micaOS per a la Waveshare ESP32-S3 Touch AMOLED 1.75C de 32 MiB. Necessites Android 13 o posterior. L’aplicació és en català.
 
-Prova el dictat d’Android o toca «Transcriu amb Whisper». Whisper funciona al mòbil després de descarregar un model opcional de 190 MB. Pots eliminar-lo des del selector sense perdre les notes. El canvi automàtic del dictat d’Android depèn del reconeixedor i dels idiomes instal·lats.
+Connecta la Mica per Bluetooth o en una xarxa Wi-Fi de confiança. Tria quines notificacions i calendaris vols al canell. Al Catàleg pots instal·lar esferes, mascotes i apps. Al Taller pots crear les teves.
 
-Al mòbil, obre «Rellotge → Assistent i veu → Idiomes de veu» i marca «Aplica-ho també a la Mica». Al canell, obre «Assistent», toca l’engranatge i tria «Idiomes».
+Parla amb OpenClaw des de l’esfera i continua la conversa al xat. Pots tenir fins a tres perfils amb mascotes diferents i triar un o dos idiomes per al dictat. Per a les notes de veu, tria si les transcriu el servidor o Whisper al mòbil. El model local és una descàrrega opcional de 190 MB.
 
-Amb OpenClaw i «Nota de veu», selecciona «Transcripció · Whisper al mòbil» per enviar només el text al xat a través de Pocket. Activa «Sempre connectada» per fer-ho amb el mòbil bloquejat. Quan la Mica es connecta directament per Wi-Fi sense Pocket, la nota de veu s’envia al servidor.
-
-Fes una còpia i actualitza Pocket. Si el rellotge té una beta de la 8 a la 19, connecta’l, desbloqueja’l i toca «Rellotge → Comprova la beta 20 · OTA». Confirma el codi al canell. Amb la beta 7 o anterior, utilitza «Actualització i formatatge → Actualitza per USB → Actualitza i conserva les dades».
-
-Per a Android 13 o posterior i la Waveshare ESP32-S3 Touch AMOLED 1.75C de 32 MB. Verificat en emuladors. Pendent de provar aquesta beta a la placa física.
+La versió 1.0 inclou el firmware signat del rellotge i una icona adaptativa. Si ja tens Pocket, actualitza la mateixa aplicació. Fes una còpia i, des de les betes 8 a 20, desbloqueja la Mica i toca «Rellotge → Comprova micaOS 1.0.0 · OTA». Compara el codi i confirma al rellotge. Per a betes anteriors, tria «Actualització i formatatge → Actualitza per USB → Actualitza i conserva les dades».

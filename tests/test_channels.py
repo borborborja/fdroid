@@ -57,6 +57,26 @@ class ReleaseChannels(unittest.TestCase):
             self.assertNotIn("cat.micaos.pocket", index["packages"])
             self.assertIn(pocket[0], index["packages"])
 
+    def test_stable_pocket_is_the_recommended_update(self):
+        pkg = "cat.micaos.android"
+        record = APPS[pkg]
+        if is_beta(pkg, record):
+            self.skipTest("La única ficha todavía ofrece la beta autorizada")
+        repo = ROOT / "site/repo"
+        v1 = json.loads((repo / "index-v1.json").read_text())
+        v2 = json.loads((repo / "index-v2.json").read_text())["packages"][pkg]
+        listing = next(a for a in v1["apps"] if a["packageName"] == pkg)
+        (_, version), = checked_versions(pkg, record, v2)
+        manifest = version["manifest"]
+        self.assertGreater(manifest["versionCode"], 36)
+        self.assertEqual(int(listing["suggestedVersionCode"]), manifest["versionCode"])
+        self.assertEqual(listing["suggestedVersionName"], manifest["versionName"])
+        self.assertFalse(version.get("releaseChannels"))
+        for locale in ("ca", "es-ES", "en-US"):
+            summary = v2["metadata"]["summary"][locale]
+            self.assertFalse(summary.startswith("Beta · "))
+            self.assertEqual(listing["localized"][locale]["summary"], summary)
+
     def test_beta_listing_in_both_indexes_and_website(self):
         repo = ROOT / "site/repo"
         v1 = json.loads((repo / "index-v1.json").read_text())
