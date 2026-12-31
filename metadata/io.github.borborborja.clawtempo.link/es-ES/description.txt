@@ -4,10 +4,10 @@ En Coche, vincula el móvil con un código distinto. Elige agente y sesión, esc
 
 Con el coche aparcado, inicia Talk en el móvil para conversar por voz con subtítulos. Necesitas un servidor compatible, permiso de micrófono y una notificación permanente. Talk puede seguir activo hasta 15 minutos con la pantalla bloqueada. Puedes silenciar el micro, finalizar Talk o parar al agente.
 
-Con el coche aparcado, abre Ajustes del coche y activa Usar Android Auto. Envía el primer mensaje desde el móvil o pulsa Mostrar última respuesta. En un coche compatible, usa la campana de notificaciones para escuchar y contestar por voz.
+Con el coche aparcado, vincula el móvil, activa Usar Android Auto y conecta el coche. En Link 1.5, pulsa Iniciar conversación en el coche y confirma en el móvil. Abre Link en Android Auto para ver extractos de los últimos cinco mensajes, incluidos los tuyos. Elige un mensaje para escucharlo. Busca Hablar en el reproductor o en Más.
 
-Desde Link 1.4 también puedes activar Audio de respuestas. El reproductor de Link en el menú del coche permite escuchar hasta 12 respuestas guardadas con una voz sin conexión. Sus controles solo afectan al audio. Para pedir que se cancele el trabajo del agente, pulsa Parar en Link o responde «para».
+Hablar inicia una conversación en directo con OpenClaw por el micrófono que elija el móvil, incluso bloqueado. Finalizar Talk cierra el micro. Parar tarea también pide cancelar el trabajo. La sesión termina al cerrarla, al desconectar el coche o a los 15 minutos. Los pasajeros pueden ver y oír mensajes y otras pantallas podrían guardar los extractos.
 
-Android Auto decide qué apps y avisos aparecen. Si falta Link, consulta la guía de instalación desde F-Droid en Ajustes del coche. La versión de prueba con pantalla propia sigue siendo privada.
+Audio de respuestas permite escuchar hasta 12 respuestas del agente con una voz sin conexión. También puedes dictar desde la campana de notificaciones. Android Auto decide qué apps y botones muestra. En Ajustes del coche tienes una guía para F-Droid. La versión de prueba con pantalla propia sigue siendo privada.
 
 Requiere Android 9 o posterior y un servidor OpenClaw propio accesible por WSS. En inglés, castellano y catalán. Cliente independiente con repositorio de código privado.
