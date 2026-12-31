@@ -1,4 +1,32 @@
 {
+  "io.github.borborborja.clawtempo": {
+    "abi": "arm64-v8a armeabi-v7a x86 x86_64",
+    "asset": "ClawTempo-1.3.0-wear.apk",
+    "code": 8,
+    "device": "Wear OS",
+    "package": "io.github.borborborja.clawtempo",
+    "project": "fdroid",
+    "sdk": 30,
+    "sha256": "84c655304743cc38924d75b160449e2b217022ab6b385bc6c6cddbda71bec001",
+    "signer": "ead4a8d091e59ea1bd4e23d729b9399547d8c09e9e35a0e3870bcc032f82259b",
+    "tag": "clawtempo-v1.3.0",
+    "title": "ClawTempo",
+    "version": "1.3.0"
+  },
+  "io.github.borborborja.clawtempo.link": {
+    "abi": "arm64-v8a armeabi-v7a x86 x86_64",
+    "asset": "ClawTempo-Link-1.3.0.apk",
+    "code": 8,
+    "device": "Móvil",
+    "package": "io.github.borborborja.clawtempo.link",
+    "project": "fdroid",
+    "sdk": 28,
+    "sha256": "caaacd9bc9ba05a192b2ea49046e62198adf63e97a0afc101467bddb9033d8c8",
+    "signer": "ead4a8d091e59ea1bd4e23d729b9399547d8c09e9e35a0e3870bcc032f82259b",
+    "tag": "clawtempo-v1.3.0",
+    "title": "ClawTempo Link",
+    "version": "1.3.0"
+  },
   "news.facet.app": {
     "abi": "arm64-v8a armeabi-v7a x86 x86_64",
     "asset": "facet-news-1.0.0.apk",
