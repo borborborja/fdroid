@@ -1,13 +1,11 @@
-Actualitza Pocket i el rellotge a la beta 19. Mantén premut el nom de la mascota a l’esfera o la mascota dins d’«Assistent». Llegeix la resposta al fil mentre sona la veu. Llisca per veure la resta i toca «Parla» per continuar.
+Amb la beta 20 pots triar l’idioma de la veu independentment dels menús. Si parles en català i les notes et surten en anglès, obre «Notes», toca una gravació i entra a «Transcripció». Tria «Català» i «Cap» o afegeix un segon idioma. Desa i torna a transcriure la nota.
 
-A «Assistent», toca l’engranatge i tria «Xat continu → Fet» o «Últim torn». Si hi ha missatges anteriors, toca «Xat» a dalt a l’esquerra per recuperar-los. A «Ajustos → Historial del xat» pots conservar fins a vuit preguntes i respostes per perfil. A Pocket, «Mostra tot el xat» recupera els missatges de la sessió del mòbil.
+Prova el dictat d’Android o toca «Transcriu amb Whisper». Whisper funciona al mòbil després de descarregar un model opcional de 190 MB. Pots eliminar-lo des del selector sense perdre les notes. El canvi automàtic del dictat d’Android depèn del reconeixedor i dels idiomes instal·lats.
 
-A «Xat → ⋯ → Agents i mascotes», tria fins a tres agents del mateix servidor OpenClaw o reserva el tercer perfil per a un altre assistent. A «Taller → Mascotes», assigna una mascota a cada perfil. Toca una mascota per continuar la seva conversa. Quan OpenClaw comunica una tasca, en veuràs l’activitat al mòbil i al canell. Desplega «Activitat de l’agent» a Pocket per consultar els passos.
+Al mòbil, obre «Rellotge → Assistent i veu → Idiomes de veu» i marca «Aplica-ho també a la Mica». Al canell, obre «Assistent», toca l’engranatge i tria «Idiomes».
 
-A «Rellotge → Assistent i veu», tria «Nota de veu», «Dictat Talk» o «Realtime» amb OpenClaw. Autoritza la veu a la Mica i activa «Sempre connectada». Permet les notificacions. Desbloqueja només la Mica i toca el micròfon. A «Últim intent» podràs comprovar si Pocket ha rebut la consulta en segon pla.
+Amb OpenClaw i «Nota de veu», selecciona «Transcripció · Whisper al mòbil» per enviar només el text al xat a través de Pocket. Activa «Sempre connectada» per fer-ho amb el mòbil bloquejat. Quan la Mica es connecta directament per Wi-Fi sense Pocket, la nota de veu s’envia al servidor.
 
-Si Android limita la connexió quan el mòbil està en repòs, obre «Amb el mòbil bloquejat → Evita pauses d’Android». Aquesta opció pot augmentar el consum. Després de reiniciar el mòbil cal desbloquejar-lo una vegada. El dictat local d’Android necessita Pocket obert.
+Fes una còpia i actualitza Pocket. Si el rellotge té una beta de la 8 a la 19, connecta’l, desbloqueja’l i toca «Rellotge → Comprova la beta 20 · OTA». Confirma el codi al canell. Amb la beta 7 o anterior, utilitza «Actualització i formatatge → Actualitza per USB → Actualitza i conserva les dades».
 
-Fes una còpia i desbloqueja la Mica. Amb una beta de la 8 a la 18, connecta el rellotge a Pocket i toca «Rellotge → Comprova la beta 19 · OTA». Envia-la i comprova el codi al canell. Amb la beta 7 o anterior, connecta un cable USB de dades al mòbil i tria «Actualització i formatatge → Actualitza per USB → Actualitza i conserva les dades».
-
-Per a Android 13 o posterior i la Waveshare ESP32-S3 Touch AMOLED 1.75C de 32 MB. Verificat en emuladors d’Android i ESP32-S3. Pendent de provar aquesta beta a la placa física.
+Per a Android 13 o posterior i la Waveshare ESP32-S3 Touch AMOLED 1.75C de 32 MB. Verificat en emuladors. Pendent de provar aquesta beta a la placa física.
