@@ -1,0 +1,19 @@
+{
+  "news.facet.app": {
+    "abi": "arm64-v8a armeabi-v7a x86 x86_64",
+    "asset": "facet-news-1.0.0.apk",
+    "code": 7,
+    "device": "Móvil",
+    "icon": "metadata/news.facet.app/en-US/icon.png",
+    "license": "Unknown",
+    "package": "news.facet.app",
+    "project": "fdroid",
+    "sdk": 26,
+    "sha256": "83a2fde7f57dcf37dfeb12f5a1c8d746fdf24140287914eefb1f642bbdd28241",
+    "signer": "e6c6a804d49f144321a3c4a682f5f555bade2a7d86a3af33dc4b51ba27f1ab0f",
+    "summary": "Lee RSS, compara noticias y escucha podcasts en tu servidor facet.news",
+    "tag": "facet-news-v1.0.0",
+    "title": "facet.news",
+    "version": "1.0.0"
+  }
+}
