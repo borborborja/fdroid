@@ -1,4 +1,21 @@
 {
+  "cat.quinapro.android": {
+    "abi": "Universal",
+    "asset": "QuinaPro-v1.7.apk",
+    "code": 8,
+    "device": "Móvil",
+    "icon": "",
+    "license": "Unknown",
+    "package": "cat.quinapro.android",
+    "project": "quinapro",
+    "sdk": 26,
+    "sha256": "8ba0b29febf6bfbd924cb1c7997e7d4d095b6ba07ce2d14b257a2fb75b75e5f6",
+    "signer": "b67ae5f85cdde6a070e383aa9b187245930e2276f5fd78066518822381caa911",
+    "summary": "Control de cartrons i boles de la quina, lectura opcional amb OpenAI i funcionament local.",
+    "tag": "v1.7.0",
+    "title": "QuinaPro",
+    "version": "1.7.0"
+  },
   "news.facet.app": {
     "abi": "arm64-v8a armeabi-v7a x86 x86_64",
     "asset": "facet-news-1.0.0.apk",
