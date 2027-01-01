@@ -8,7 +8,7 @@ import re
 import subprocess
 import tempfile
 
-from assemble import APPS, ROOT, WATCH, acquire, slot, valid_ref, version_by_device
+from assemble import APPS, EXCLUDED_APPS, ROOT, WATCH, acquire, slot, valid_ref, version_by_device
 
 OWNER = "borborborja"
 CATALOG = json.loads((ROOT / "site/repo/index-v2.json").read_text())["packages"]
@@ -104,6 +104,8 @@ def inspect_asset(project, tag, asset, known):
         acquire(project, apk, record=record)
         details = inspect_apk(apk)
     app = details["package"]
+    if app in EXCLUDED_APPS:
+        raise ValueError("aplicación excluida por el propietario")
     if app in APPS:
         pinned = WATCH[app] if slot(details).startswith("wear:") else APPS[app]
         if app not in known or project != pinned["project"]:

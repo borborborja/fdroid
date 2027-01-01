@@ -7,7 +7,7 @@ import re
 import subprocess
 import sys
 
-from assemble import APPS, WATCH, slot, valid_ref
+from assemble import APPS, EXCLUDED_APPS, WATCH, slot, valid_ref
 from review import FIRST_RELEASES, check_debut
 
 BRANCH = "bot/actualizaciones"
@@ -22,6 +22,8 @@ def validate(plan):
         raise ValueError("Propuesta incorrecta")
     for key_id, record in plan.items():
         package = record["package"]
+        if package in EXCLUDED_APPS:
+            raise ValueError(f"Aplicación excluida: {package}")
         if key_id != slot(record):
             raise ValueError("La variante no coincide con su identificador de propuesta")
         if not re.fullmatch(r"[a-zA-Z][a-zA-Z0-9_]*(?:\.[a-zA-Z][a-zA-Z0-9_]*)+", package):

@@ -10,6 +10,9 @@ from urllib.parse import quote
 
 ROOT = Path(__file__).resolve().parents[1]
 APPS = json.loads((ROOT / "apps.json").read_text())
+EXCLUDED_APPS = frozenset(json.loads((ROOT / "excluded-apps.json").read_text()))
+if EXCLUDED_APPS.intersection(APPS):
+    raise ValueError("Hay aplicaciones excluidas en el catálogo")
 WATCH = {pkg: app["wear"] for pkg, app in APPS.items() if "wear" in app}
 
 

@@ -63,6 +63,20 @@ class Candidates(unittest.TestCase):
             self.assertEqual(notes,[])
 
 
+class Exclusions(unittest.TestCase):
+    def test_removed_packages_are_not_candidates(self):
+        for pkg in review.EXCLUDED_APPS:
+            with self.subTest(pkg=pkg), patch.object(review,"acquire"), \
+                 patch.object(review,"inspect_apk",return_value=dict(PLAN[APP],package=pkg)):
+                with self.assertRaisesRegex(ValueError,"excluida"):
+                    review.inspect_asset("nuevo","v2.0",ASSET,{})
+                with self.assertRaisesRegex(ValueError,"excluida"):
+                    queue_pr.validate({pkg:dict(PLAN[APP],package=pkg)})
+
+    def test_no_excluded_registered(self):
+        self.assertFalse(review.EXCLUDED_APPS.intersection(review.APPS))
+
+
 class ApprovedMirror(unittest.TestCase):
     def setUp(self):
         self.pkg = "news.facet.app"
