@@ -1,0 +1,9 @@
+Tria una mascota per a cada agent. Obre el xat, dicta una pregunta o conversa amb Talk. Prova els exemples sense compte i fes servir l’assistent de connexió per afegir el teu servidor d’OpenClaw o Hermes.
+
+Demana un giny per a qualsevol tema. Una excursió pot reunir el pressupost, els horaris i una llista d’equipatge. Toca un punt del gràfic per consultar-ne el valor. Pots veure el missatge original i desactivar les targetes en cada perfil.
+
+Des del mòbil pots enviar fotos, documents i àudio segons el proveïdor, afegir ginys a la pantalla d’inici i configurar models, skills i MCP. NiuPals mostra l’activitat que comunica el servidor.
+
+Continua el xat a Wear OS amb el mòbil vinculat o configura l’accés directe per wifi o LTE. En mode directe el rellotge ha de poder arribar al servidor. L’enllaç amb el telèfon utilitza els serveis de Google Play. Pots triar NiuPals com a assistent si el sistema ho permet.
+
+Android 9 o Wear OS 3 i versions posteriors. Interfície en castellà. Client independent de codi privat. Els missatges i els adjunts s’envien al servidor triat. Els exemples locals són ficticis.
