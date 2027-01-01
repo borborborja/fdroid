@@ -1,0 +1,9 @@
+Pick a pet for each agent. Open a chat, dictate a question or start a voice conversation with Talk. Try local examples without an account, then use guided setup to connect your OpenClaw or Hermes server.
+
+Ask for a widget on any topic. A day trip can combine a budget, a timeline and a packing list. Tap a point on a chart to see its value. View the original message or turn visual cards off for individual agents.
+
+On your phone, send photos, documents and audio where supported, add home screen widgets and configure models, skills and MCP. NiuPals displays activity reported by the server.
+
+Continue the conversation on Wear OS through your paired phone or connect directly over Wi-Fi or LTE. Direct mode requires the watch to reach your server. The phone link uses Google Play services. You can choose NiuPals as your assistant where the system allows it.
+
+Requires Android 9 or Wear OS 3 or later. Spanish interface. Independent, closed-source client. Messages and attachments go to the server you choose. Offline examples use fictional data.

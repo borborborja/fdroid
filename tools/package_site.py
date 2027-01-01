@@ -68,7 +68,11 @@ for package, app in index['packages'].items():
             links.append(f'<a href="repo{path}" download aria-label="Descargar {escape(title)} para {device} {name}">'
                          f'{device} ↓<small>v{name}</small></a>')
         downloads = '<div class="downloads">' + "".join(links) + '</div>'
-        primary = f'<a href="{escape(url)}/releases">Ver versiones ↗</a>'
+        # Un proyecto compartido puede alojar versiones de varias aplicaciones.
+        if info["project"] == "fdroid" and info["tag"] == info["wear"]["tag"]:
+            primary = f'<a href="{escape(url)}/releases/tag/{escape(info["tag"])}">Ver versión ↗</a>'
+        else:
+            primary = f'<a href="{escape(url)}/releases">Ver versiones ↗</a>'
     else:
         subtitle = "v" + escape(versions[0][1]["manifest"]["versionName"])
         primary = f'<a href="{escape(url)}/releases/tag/{escape(info["tag"])}">Ver versión ↗</a>'

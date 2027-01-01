@@ -19,7 +19,7 @@ Esta fuente independiente distribuye los APK originales de versiones públicas s
 
 ## Móvil, Wear OS y Android TV
 
-Usa **Borja · Apps** en todos los dispositivos. [Haul](https://borborborja.github.io/fdroid/#com.bor_devs.shoplist) y [Rumb](https://borborborja.github.io/fdroid/#cat.rumb.app) incluyen un APK para móvil y otro para reloj en la misma ficha. En la web puedes elegir **Móvil** o **Wear OS**. En NexoDroid, selecciona el reloj, activa **Borja · Apps** en **Repos** y actualiza el índice.
+Usa **Borja · Apps** en todos los dispositivos. [Haul](https://borborborja.github.io/fdroid/#com.bor_devs.shoplist), [NiuPals](https://borborborja.github.io/fdroid/#io.github.borborborja.niupals) y [Rumb](https://borborborja.github.io/fdroid/#cat.rumb.app) incluyen un APK para móvil y otro para reloj en la misma ficha. En la web puedes elegir **Móvil** o **Wear OS**. En NexoDroid, selecciona el reloj, activa **Borja · Apps** en **Repos** y actualiza el índice.
 
 Si utilizabas **Borja · Wear OS**, añade primero **Borja · Apps** si aún no la tienes. Actualiza el catálogo y elimina la fuente antigua de tu cliente. Las aplicaciones instaladas conservan su identificador, firma y datos.
 
