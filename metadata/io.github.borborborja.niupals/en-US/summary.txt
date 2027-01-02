@@ -1,1 +1,1 @@
-Use OpenClaw, Hermes, Ollama and more agents on Android and Wear OS.
+Connect OpenClaw, Hermes and LibreChat and keep chatting on Wear OS.

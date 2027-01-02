@@ -1,1 +1,1 @@
-OpenClaw, Hermes, Ollama i més agents a Android i Wear OS.
+Connecta OpenClaw, Hermes i LibreChat i continua els xats al Wear OS.

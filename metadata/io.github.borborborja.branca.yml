@@ -9,7 +9,7 @@ Summary: Explora y edita tu árbol de Gramps Web en Android. Siete vistas, álbu
   ADN, informes y exportación GEDCOM con archivos.
 Description: Explora y edita tu árbol de Gramps Web en Android. Siete vistas, álbum,
   mapas, ADN, informes y exportación GEDCOM con archivos.
-CurrentVersion: 1.1.0
-CurrentVersionCode: 2
+CurrentVersion: 1.1.1
+CurrentVersionCode: 3
 AllowedAPKSigningKeys:
 - 3392e62fa96ef55fc41dd573f928e9e1f83d4f1c5b2cba0e80c5d6b79f2a6e05
