@@ -1,4 +1,21 @@
 {
+  "io.github.borborborja.branca": {
+    "abi": "arm64-v8a armeabi-v7a x86 x86_64",
+    "asset": "Branca-1.0.0.apk",
+    "code": 1,
+    "device": "Móvil",
+    "icon": "fastlane/metadata/android/es-ES/images/icon.png",
+    "license": "AGPL-3.0",
+    "package": "io.github.borborborja.branca",
+    "project": "gramps-web-mobile",
+    "sdk": 26,
+    "sha256": "6eec56a9ae8d77b0479e1aec6ac010723cab8a0be9126f95fcaa7efee0b74093",
+    "signer": "3392e62fa96ef55fc41dd573f928e9e1f83d4f1c5b2cba0e80c5d6b79f2a6e05",
+    "summary": "Explora y edita tu árbol de Gramps Web en Android. Siete vistas, álbum, mapas, ADN, informes y exportación GEDCOM con archivos.",
+    "tag": "v1.0.0",
+    "title": "Branca",
+    "version": "1.0.0"
+  },
   "news.facet.app": {
     "abi": "arm64-v8a armeabi-v7a x86 x86_64",
     "asset": "facet-news-1.0.0.apk",
