@@ -1,9 +1,9 @@
-Elige una mascota para cada agente. Abre el chat, dicta una pregunta o conversa con Talk. Prueba los ejemplos sin cuenta y usa el asistente de conexión para añadir tu servidor de OpenClaw o Hermes.
+Crea una mascota para cada agente de OpenClaw o Hermes. Prueba los ejemplos sin cuenta y usa el asistente de conexión para añadir tu servidor. Puedes escribir, dictar o conversar con Talk. En el móvil también puedes enviar fotos, documentos y audio según el proveedor.
 
-Pide un widget para cualquier tema. Una excursión puede reunir el presupuesto, los horarios y una lista de equipaje. Toca un punto del gráfico para consultar su valor. Puedes ver el mensaje original y desactivar las tarjetas en cada perfil.
+Pregunta por el tiempo y recorre las horas en el gráfico del chat. Pide un paseo, toca las paradas del mapa y abre el recorrido en una app compatible. Ajusta las raciones de una receta, completa un cuestionario o guarda una lista en Mi día. Puedes desactivar las tarjetas por agente.
 
-Desde el móvil puedes enviar fotos, documentos y audio según el proveedor, añadir widgets a la pantalla de inicio y configurar modelos, skills y MCP. NiuPals muestra la actividad que comunica el servidor.
+El taller local incluye personajes ilustrados y un editor de píxeles. Personaliza colores, atajos y widgets. En el modo avanzado puedes revisar modelos, personalidad, ajustes del servidor, tareas programadas, skills y MCP según la conexión y los permisos.
 
-Continúa el chat en Wear OS con el móvil vinculado o configura el acceso directo por wifi o LTE. En modo directo el reloj necesita llegar al servidor. El enlace con el teléfono usa los servicios de Google Play. Puedes elegir NiuPals como asistente donde el sistema lo permita.
+Continúa las conversaciones en Wear OS con el móvil vinculado o configura el acceso directo por wifi o LTE. En modo directo el reloj necesita llegar al servidor. El enlace con el teléfono usa los servicios de Google Play. Puedes elegir NiuPals como asistente donde el sistema lo permita.
 
-Android 9 o Wear OS 3 en adelante. Interfaz en castellano. Cliente independiente de código privado. Los mensajes y adjuntos se envían al servidor elegido. Los ejemplos locales son ficticios.
+Android 9 o Wear OS 3 en adelante. Interfaz en castellano. Cliente independiente de código privado. Los mensajes y adjuntos se envían al servidor elegido. Las consultas opcionales de tiempo, calles y rutas utilizan servicios externos. Los ejemplos locales son ficticios.

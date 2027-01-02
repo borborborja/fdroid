@@ -319,18 +319,18 @@
     "tag": "negative-vibes-v0.1.0"
   },
   "io.github.borborborja.niupals": {
-    "asset": "NiuPals-0.2.0-android.apk",
+    "asset": "NiuPals-0.3.0-android.apk",
     "project": "fdroid",
-    "sha256": "8b57292626745577cae84ff71c764d59ce0e45c2c89fd9f213b988c0a499c8a7",
+    "sha256": "553ec64e5d2ca189db87f59f255eea9faf0e0603fffb02a06ec7bb683c2d3b6c",
     "signer": "517fc1a432b483d9d189b8f967e1eec52a2b47b553621e7736e466cc43eb5d8a",
-    "tag": "niupals-v0.2.0",
+    "tag": "niupals-v0.3.0",
     "wear": {
-      "asset": "NiuPals-0.2.0-wear.apk",
+      "asset": "NiuPals-0.3.0-wear.apk",
       "device": "Wear OS",
       "project": "fdroid",
-      "sha256": "f6f55dbf30a4d70cdbc639b5674e3fa96c0674c9bd43a86874c4f37cfc3505e2",
+      "sha256": "77ae5a6ceb32f19f704d84dc1c0a99bfe36b05e61698aa903cdfe260d5a6a568",
       "signer": "517fc1a432b483d9d189b8f967e1eec52a2b47b553621e7736e466cc43eb5d8a",
-      "tag": "niupals-v0.2.0"
+      "tag": "niupals-v0.3.0"
     }
   },
   "net.micapum.neopen": {
