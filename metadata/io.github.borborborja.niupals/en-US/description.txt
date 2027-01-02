@@ -1,4 +1,8 @@
-Create a pet for each OpenClaw or Hermes agent. Try the examples without an account, then use guided setup to add your server. Type, dictate or have a voice conversation with Talk. You can also send photos, documents and audio from your phone when supported by your provider.
+Choose the original home with pets or a streamlined layout with search, favorites and customizable shortcuts. You can choose a different layout on your phone and watch. Try the examples without an account, then use guided setup to add your server. Type, dictate or have a voice conversation with Talk. You can also send photos, documents and audio from your phone when supported by your provider.
+
+Connect to OpenClaw, Hermes, Ollama, LM Studio, Open WebUI, LibreChat, OpenRouter, OpenAI, Perplexity, Anthropic, Gemini, Groq, DeepSeek, Mistral, Azure OpenAI or a compatible gateway. Credentials and costs vary by service. With supported profiles you can enable web search for one message and review sources before opening them.
+
+Organize chats and notes in folders, branch from a reply or start a temporary chat. Closing a temporary chat discards it on this device unless you choose to save it. Your provider may retain data or run tools. A compatible Hermes API Server can track long requests and recover replies without resending the question.
 
 Sign in to the Hermes Webapp through your browser or use the API Server. With a compatible OpenClaw Gateway or Hermes Webapp, answer the agent’s questions in the chat and recover replies after a network interruption. Try “Paseo a medida” to see your choices change the route.
 
