@@ -4,6 +4,8 @@ Have more than one agent on the same OpenClaw server? Add an agent using a saved
 
 On a watch already paired with OpenClaw, add another agent without a new QR code when the Gateway allows it. The watch checks access using its own device identity.
 
+If a connection fails, open “Ajustes → Diagnóstico de conexión” to test access. Review and export a report from your phone or watch without keys, addresses or messages. You can clear or disable the encrypted local log.
+
 Connect to OpenClaw, Hermes, Ollama, LM Studio, Open WebUI, LibreChat, OpenRouter, OpenAI, Perplexity, Anthropic, Gemini, Groq, DeepSeek, Mistral, Azure OpenAI or a compatible gateway. Credentials and costs vary by service. With supported profiles you can enable web search for one message and review sources before opening them.
 
 Organize chats and notes in folders, branch from a reply or start a temporary chat. Closing a temporary chat discards it on this device unless you choose to save it. Your provider may retain data or run tools. A compatible Hermes API Server can track long requests and recover replies without resending the question.

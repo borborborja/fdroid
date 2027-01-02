@@ -1,8 +1,10 @@
 Elige entre el Nido con mascotas y el inicio profesional con búsqueda, favoritos y accesos configurables. Puedes cambiar de vista por separado en Android y Wear OS. Prueba los ejemplos sin cuenta y usa el asistente de conexión para añadir tu servidor. Escribe, dicta o conversa con Talk. En el móvil puedes enviar fotos, documentos y audio según el proveedor.
 
-Si tienes varios agentes de OpenClaw en el mismo servidor, abre Añadir y pulsa «Usar conexión guardada». Busca por nombre o ID y dale a cada uno su mascota, chats y ajustes. Puedes aprovechar una sesión de Hermes Webapp, elegir agentes de LibreChat o añadir otro modelo de una API conectada. El API Server de Hermes permite reutilizar la dirección y pide la clave propia de cada perfil.
+Si tienes varios agentes de OpenClaw, pulsa «Añadir → Usar conexión guardada». Busca por nombre o ID y dale a cada uno su mascota, chats y ajustes. Puedes aprovechar una sesión de Hermes Webapp, elegir agentes de LibreChat o añadir otro modelo de una API conectada. El API Server de Hermes permite reutilizar la dirección y pide la clave propia de cada perfil.
 
 Con un reloj ya autorizado en OpenClaw, añade otro agente sin generar otro QR si el Gateway se lo permite. El reloj comprueba el acceso con su propia identidad.
+
+Si falla la conexión, abre «Ajustes → Diagnóstico de conexión». Prueba el acceso y exporta un informe del móvil o del reloj sin claves, direcciones ni mensajes. Puedes borrar o desactivar el registro local cifrado.
 
 Además de OpenClaw y Hermes, conecta Ollama, LM Studio, Open WebUI, LibreChat, OpenRouter, OpenAI, Perplexity, Anthropic, Gemini, Groq, DeepSeek, Mistral, Azure OpenAI o una pasarela compatible. Las credenciales y los costes dependen del servicio. En perfiles compatibles puedes pedir una búsqueda web para un mensaje y revisar las fuentes antes de abrirlas.
 
