@@ -1,5 +1,9 @@
 Tria entre el Niu amb mascotes i l’inici professional amb cerca, preferits i accessos configurables. Pots canviar de vista per separat al mòbil i al rellotge. Prova els exemples sense compte i fes servir l’assistent de connexió per afegir el teu servidor. Escriu, dicta o conversa amb Talk. Des del mòbil pots enviar fotos, documents i àudio segons el proveïdor.
 
+Si tens diversos agents d’OpenClaw al mateix servidor, afegeix-ne un amb una connexió desada. Cerca’l pel nom o l’identificador i dona a cadascun la seva mascota, els seus xats i els seus ajustos. Pots aprofitar una sessió de la Webapp d’Hermes, triar agents de LibreChat o afegir un altre model d’una API connectada. L’API Server d’Hermes permet reutilitzar l’adreça i demana la clau pròpia de cada perfil.
+
+Si el rellotge ja té accés a OpenClaw, pots afegir un altre agent sense generar un altre QR quan el Gateway ho permeti. El rellotge comprova l’accés amb la seva pròpia identitat.
+
 A més d’OpenClaw i Hermes, connecta Ollama, LM Studio, Open WebUI, LibreChat, OpenRouter, OpenAI, Perplexity, Anthropic, Gemini, Groq, DeepSeek, Mistral, Azure OpenAI o una passarel·la compatible. Les credencials i els costos depenen del servei. En perfils compatibles pots demanar una cerca web per a un missatge i revisar les fonts abans d’obrir-les.
 
 Organitza xats i notes en carpetes, crea una branca a partir d’una resposta o obre un xat temporal. Quan el tanques, es descarta en aquest dispositiu, tret que decideixis desar-lo. El proveïdor pot conservar dades o executar eines. Amb una versió compatible de l’API Server d’Hermes pots seguir consultes llargues i recuperar una resposta sense tornar a enviar la pregunta.
