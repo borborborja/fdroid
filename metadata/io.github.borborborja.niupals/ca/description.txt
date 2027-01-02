@@ -4,6 +4,10 @@ Connecta la Webapp d’Hermes amb el navegador o fes servir l’API Server. Amb 
 
 Pregunta quin temps farà i ressegueix les hores al gràfic del xat. Demana una ruta, toca les parades del mapa i obre el recorregut en una aplicació compatible. Ajusta les racions d’una recepta, respon un qüestionari o desa una llista a Mi día. Pots desactivar les targetes de cada agent.
 
+Envia una còpia d’una resposta, una llista o un mapa al rellotge. A Mi día els pots consultar sense cobertura. Girona inclou un plànol local de l’Ajuntament de Girona. Mantén premut el mapa ampliat per ajustar una parada.
+
+A Android tria quina mascota apareix quan obres l’assistent. Accedeix-hi des dels ajustos ràpids o selecciona text en una altra aplicació per demanar ajuda. Pots desar previsions i resultats de tasques i rebre avisos només si falla una execució.
+
 També pots demanar una targeta en una tasca programada i consultar-ne els resultats al mòbil o al rellotge. Cal la safata d’entrada de la Webapp d’Hermes o els resums d’execució del Gateway d’OpenClaw.
 
 El taller local inclou personatges il·lustrats i un editor de píxels. Personalitza els colors, les dreceres i els ginys. Amb el mode avançat pots revisar els models, la personalitat, la configuració del servidor, les tasques programades, les habilitats i les connexions MCP segons la connexió i els permisos.

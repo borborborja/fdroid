@@ -4,6 +4,10 @@ Sign in to the Hermes Webapp through your browser or use the API Server. With a 
 
 Ask about the weather and explore the hourly chart in the chat. Ask for a walk, tap the stops on the map and open the route in a compatible app. Adjust recipe servings, take a quiz or save a checklist in Mi día. You can turn visual cards off for each agent.
 
+Take a copy of a reply, checklist or map with you on your watch. Open Mi día to use it offline. Girona includes a local street map from Ajuntament de Girona. Touch and hold the expanded map on your phone to adjust a stop.
+
+On Android, choose which companion appears when you call the assistant. Open it from Quick Settings or select text in another app to ask for help. Save a forecast or scheduled result for later and choose to receive alerts only when a job fails.
+
 Ask for an interactive card in a scheduled task and check the results on the phone or watch. Requires the Hermes Webapp inbox or OpenClaw Gateway run summaries.
 
 The local pet workshop includes illustrated characters and a pixel editor. Customize colors, shortcuts and widgets. Advanced mode lets you review models, personality, server settings, scheduled jobs, skills and MCP connections depending on your server and permissions.
