@@ -1,8 +1,16 @@
-Crea una mascota para cada agente de OpenClaw o Hermes. Prueba los ejemplos sin cuenta y usa el asistente de conexión para añadir tu servidor. Puedes escribir, dictar o conversar con Talk. En el móvil también puedes enviar fotos, documentos y audio según el proveedor.
+Elige entre el Nido con mascotas y el inicio profesional con búsqueda, favoritos y accesos configurables. Puedes cambiar de vista por separado en Android y Wear OS. Prueba los ejemplos sin cuenta y usa el asistente de conexión para añadir tu servidor. Escribe, dicta o conversa con Talk. En el móvil puedes enviar fotos, documentos y audio según el proveedor.
+
+Además de OpenClaw y Hermes, conecta Ollama, LM Studio, Open WebUI, LibreChat, OpenRouter, OpenAI, Perplexity, Anthropic, Gemini, Groq, DeepSeek, Mistral, Azure OpenAI o una pasarela compatible. Las credenciales y los costes dependen del servicio. En perfiles compatibles puedes pedir una búsqueda web para un mensaje y revisar las fuentes antes de abrirlas.
+
+Ordena chats y notas en carpetas, crea una rama desde una respuesta o abre un chat temporal. Un temporal se descarta en este dispositivo al cerrarlo, salvo que decidas guardarlo. El proveedor puede conservar datos o ejecutar herramientas. Con el API Server de Hermes compatible puedes seguir consultas largas y recuperar una respuesta sin reenviar la pregunta.
 
 Conecta Hermes Webapp con el navegador o usa el API Server. Con OpenClaw Gateway y Hermes Webapp compatibles, responde a las preguntas del agente dentro del chat y recupera respuestas tras un corte de red. Prueba «Paseo a medida» para dibujar un recorrido según tus elecciones.
 
 Pregunta por el tiempo y recorre las horas en el gráfico del chat. Pide un paseo, toca las paradas del mapa y abre el recorrido en una app compatible. Ajusta las raciones de una receta, completa un cuestionario o guarda una lista en Mi día. Puedes desactivar las tarjetas por agente.
+
+Lleva una copia de una respuesta, una lista o un mapa al reloj. En Mi día puedes consultarlos sin cobertura. Girona incluye un plano local del Ajuntament de Girona. Mantén pulsado el mapa ampliado para ajustar una parada.
+
+En Android elige qué mascota aparece al invocar al asistente. Ábrelo desde los ajustes rápidos o selecciona un texto en otra app para pedir ayuda. Puedes guardar previsiones y resultados de tareas y recibir avisos solo cuando falle una ejecución.
 
 También puedes pedir una tarjeta en una tarea programada y ver los resultados en el móvil o el reloj. Requiere la bandeja de Hermes Webapp o los resúmenes de ejecución del Gateway de OpenClaw.
 

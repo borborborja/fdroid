@@ -1,8 +1,16 @@
-Crea una mascota per a cada agent d’OpenClaw o Hermes. Prova els exemples sense compte i fes servir l’assistent de connexió per afegir el teu servidor. Pots escriure, dictar o conversar amb Talk. Des del mòbil també pots enviar fotos, documents i àudio segons el proveïdor.
+Tria entre el Niu amb mascotes i l’inici professional amb cerca, preferits i accessos configurables. Pots canviar de vista per separat al mòbil i al rellotge. Prova els exemples sense compte i fes servir l’assistent de connexió per afegir el teu servidor. Escriu, dicta o conversa amb Talk. Des del mòbil pots enviar fotos, documents i àudio segons el proveïdor.
+
+A més d’OpenClaw i Hermes, connecta Ollama, LM Studio, Open WebUI, LibreChat, OpenRouter, OpenAI, Perplexity, Anthropic, Gemini, Groq, DeepSeek, Mistral, Azure OpenAI o una passarel·la compatible. Les credencials i els costos depenen del servei. En perfils compatibles pots demanar una cerca web per a un missatge i revisar les fonts abans d’obrir-les.
+
+Organitza xats i notes en carpetes, crea una branca a partir d’una resposta o obre un xat temporal. Quan el tanques, es descarta en aquest dispositiu, tret que decideixis desar-lo. El proveïdor pot conservar dades o executar eines. Amb una versió compatible de l’API Server d’Hermes pots seguir consultes llargues i recuperar una resposta sense tornar a enviar la pregunta.
 
 Connecta la Webapp d’Hermes amb el navegador o fes servir l’API Server. Amb versions compatibles de l’OpenClaw Gateway i la Webapp d’Hermes, respon les preguntes de l’agent dins del xat i recupera les respostes després d’un tall de xarxa. Prova «Paseo a medida» per dibuixar un recorregut segons el que triïs.
 
 Pregunta quin temps farà i ressegueix les hores al gràfic del xat. Demana una ruta, toca les parades del mapa i obre el recorregut en una aplicació compatible. Ajusta les racions d’una recepta, respon un qüestionari o desa una llista a Mi día. Pots desactivar les targetes de cada agent.
+
+Envia una còpia d’una resposta, una llista o un mapa al rellotge. A Mi día els pots consultar sense cobertura. Girona inclou un plànol local de l’Ajuntament de Girona. Mantén premut el mapa ampliat per ajustar una parada.
+
+A Android tria quina mascota apareix quan obres l’assistent. Accedeix-hi des dels ajustos ràpids o selecciona text en una altra aplicació per demanar ajuda. Pots desar previsions i resultats de tasques i rebre avisos només si falla una execució.
 
 També pots demanar una targeta en una tasca programada i consultar-ne els resultats al mòbil o al rellotge. Cal la safata d’entrada de la Webapp d’Hermes o els resums d’execució del Gateway d’OpenClaw.
 

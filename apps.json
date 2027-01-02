@@ -297,11 +297,11 @@
     "tag": "v0.30.2"
   },
   "io.github.borborborja.branca": {
-    "asset": "Branca-1.0.0.apk",
+    "asset": "Branca-1.1.0.apk",
     "project": "gramps-web-mobile",
-    "sha256": "6eec56a9ae8d77b0479e1aec6ac010723cab8a0be9126f95fcaa7efee0b74093",
+    "sha256": "35ce5c796c6be15b5f4dbe25fd09a4bf01cf0b88d54b86ec75263c3260f2de56",
     "signer": "3392e62fa96ef55fc41dd573f928e9e1f83d4f1c5b2cba0e80c5d6b79f2a6e05",
-    "tag": "v1.0.0"
+    "tag": "v1.1.0"
   },
   "io.github.borborborja.clawtempo": {
     "asset": "ClawTempo-1.6.0-wear.apk",
@@ -326,18 +326,18 @@
     "tag": "negative-vibes-v0.1.0"
   },
   "io.github.borborborja.niupals": {
-    "asset": "NiuPals-0.4.0-android.apk",
+    "asset": "NiuPals-0.6.0-android.apk",
     "project": "fdroid",
-    "sha256": "cff1a260dad971f3bc58545ce0a361a93d22417b84922a3cd39cc72a5c4349b3",
+    "sha256": "d5151f8144ff96e9879101d9e667a8ae2e7bf3c14808094d5839d392375fb430",
     "signer": "517fc1a432b483d9d189b8f967e1eec52a2b47b553621e7736e466cc43eb5d8a",
-    "tag": "niupals-v0.4.0",
+    "tag": "niupals-v0.6.0",
     "wear": {
-      "asset": "NiuPals-0.4.0-wear.apk",
+      "asset": "NiuPals-0.6.0-wear.apk",
       "device": "Wear OS",
       "project": "fdroid",
-      "sha256": "c332ad6375b39eb50e7c1dfe35b2cb884216e8fd724005d5d3266ac7bb937d4f",
+      "sha256": "333cbc7b8d19215988612c9dd72414ce408b81c9082ff90535ddddc5654ca110",
       "signer": "517fc1a432b483d9d189b8f967e1eec52a2b47b553621e7736e466cc43eb5d8a",
-      "tag": "niupals-v0.4.0"
+      "tag": "niupals-v0.6.0"
     }
   },
   "net.micapum.neopen": {

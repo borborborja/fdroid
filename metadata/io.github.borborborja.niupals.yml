@@ -4,7 +4,7 @@ License: Unknown
 IssueTracker: https://github.com/borborborja/fdroid/issues
 Changelog: https://github.com/borborborja/fdroid/releases?q=niupals
 Name: NiuPals
-CurrentVersion: 0.4.0
-CurrentVersionCode: 40002
+CurrentVersion: 0.6.0
+CurrentVersionCode: 60002
 AllowedAPKSigningKeys:
 - 517fc1a432b483d9d189b8f967e1eec52a2b47b553621e7736e466cc43eb5d8a
