@@ -1,0 +1,13 @@
+Crea una mascota per a cada agent d’OpenClaw o Hermes. Prova els exemples sense compte i fes servir l’assistent de connexió per afegir el teu servidor. Pots escriure, dictar o conversar amb Talk. Des del mòbil també pots enviar fotos, documents i àudio segons el proveïdor.
+
+Connecta la Webapp d’Hermes amb el navegador o fes servir l’API Server. Amb versions compatibles de l’OpenClaw Gateway i la Webapp d’Hermes, respon les preguntes de l’agent dins del xat i recupera les respostes després d’un tall de xarxa. Prova «Paseo a medida» per dibuixar un recorregut segons el que triïs.
+
+Pregunta quin temps farà i ressegueix les hores al gràfic del xat. Demana una ruta, toca les parades del mapa i obre el recorregut en una aplicació compatible. Ajusta les racions d’una recepta, respon un qüestionari o desa una llista a Mi día. Pots desactivar les targetes de cada agent.
+
+També pots demanar una targeta en una tasca programada i consultar-ne els resultats al mòbil o al rellotge. Cal la safata d’entrada de la Webapp d’Hermes o els resums d’execució del Gateway d’OpenClaw.
+
+El taller local inclou personatges il·lustrats i un editor de píxels. Personalitza els colors, les dreceres i els ginys. Amb el mode avançat pots revisar els models, la personalitat, la configuració del servidor, les tasques programades, les habilitats i les connexions MCP segons la connexió i els permisos.
+
+Continua les converses a Wear OS amb el mòbil enllaçat o configura l’accés directe per wifi o LTE. En mode directe el rellotge ha de poder accedir al servidor. L’enllaç amb el telèfon utilitza els serveis de Google Play. Pots triar NiuPals com a assistent si el sistema ho permet.
+
+Android 9 o Wear OS 3 en endavant. Interfície en castellà. Client independent de codi privat. Els missatges i els adjunts s’envien al servidor triat. Les consultes opcionals del temps, els carrers i les rutes fan servir serveis externs. Les respostes de les mascotes d’exemple s’han preparat prèviament.

@@ -1,0 +1,13 @@
+Create a pet for each OpenClaw or Hermes agent. Try the examples without an account, then use guided setup to add your server. Type, dictate or have a voice conversation with Talk. You can also send photos, documents and audio from your phone when supported by your provider.
+
+Sign in to the Hermes Webapp through your browser or use the API Server. With a compatible OpenClaw Gateway or Hermes Webapp, answer the agent’s questions in the chat and recover replies after a network interruption. Try “Paseo a medida” to see your choices change the route.
+
+Ask about the weather and explore the hourly chart in the chat. Ask for a walk, tap the stops on the map and open the route in a compatible app. Adjust recipe servings, take a quiz or save a checklist in Mi día. You can turn visual cards off for each agent.
+
+Ask for an interactive card in a scheduled task and check the results on the phone or watch. Requires the Hermes Webapp inbox or OpenClaw Gateway run summaries.
+
+The local pet workshop includes illustrated characters and a pixel editor. Customize colors, shortcuts and widgets. Advanced mode lets you review models, personality, server settings, scheduled jobs, skills and MCP connections depending on your server and permissions.
+
+Continue your chats on Wear OS using a paired phone or set up direct access over Wi-Fi or LTE. In direct mode the watch needs network access to your server. The phone link uses Google Play services. You can choose NiuPals as your assistant on supported devices.
+
+Requires Android 9 or Wear OS 3 or later. Spanish interface. Independent, closed-source client. Messages and attachments go to the server you choose. Optional weather, street map and routing requests use external services. Local examples use sample replies.

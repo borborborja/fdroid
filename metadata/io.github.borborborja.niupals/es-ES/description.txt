@@ -1,0 +1,13 @@
+Crea una mascota para cada agente de OpenClaw o Hermes. Prueba los ejemplos sin cuenta y usa el asistente de conexión para añadir tu servidor. Puedes escribir, dictar o conversar con Talk. En el móvil también puedes enviar fotos, documentos y audio según el proveedor.
+
+Conecta Hermes Webapp con el navegador o usa el API Server. Con OpenClaw Gateway y Hermes Webapp compatibles, responde a las preguntas del agente dentro del chat y recupera respuestas tras un corte de red. Prueba «Paseo a medida» para dibujar un recorrido según tus elecciones.
+
+Pregunta por el tiempo y recorre las horas en el gráfico del chat. Pide un paseo, toca las paradas del mapa y abre el recorrido en una app compatible. Ajusta las raciones de una receta, completa un cuestionario o guarda una lista en Mi día. Puedes desactivar las tarjetas por agente.
+
+También puedes pedir una tarjeta en una tarea programada y ver los resultados en el móvil o el reloj. Requiere la bandeja de Hermes Webapp o los resúmenes de ejecución del Gateway de OpenClaw.
+
+El taller local incluye personajes ilustrados y un editor de píxeles. Personaliza colores, atajos y widgets. En el modo avanzado puedes revisar modelos, personalidad, ajustes del servidor, tareas programadas, skills y MCP según la conexión y los permisos.
+
+Continúa las conversaciones en Wear OS con el móvil vinculado o configura el acceso directo por wifi o LTE. En modo directo el reloj necesita llegar al servidor. El enlace con el teléfono usa los servicios de Google Play. Puedes elegir NiuPals como asistente donde el sistema lo permita.
+
+Android 9 o Wear OS 3 en adelante. Interfaz en castellano. Cliente independiente de código privado. Los mensajes y adjuntos se envían al servidor elegido. Las consultas opcionales de tiempo, calles y rutas utilizan servicios externos. Las respuestas de las mascotas de ejemplo están preparadas de antemano.

@@ -8,6 +8,10 @@ En cada proyecto se consulta la última publicación estable marcada por GitHub.
 
 Las aplicaciones registradas deben conservar el identificador, la firma y el dispositivo, además de aumentar el código de versión. Las variantes de reloj con el mismo identificador que la app móvil se revisan por separado bajo la misma ficha. El alta inicial de una pareja de APK requiere revisión manual. Cada variante con identificador independiente tiene su propia ficha. Los conflictos quedan en el resumen de Actions.
 
+## Aplicaciones retiradas
+
+`excluded-apps.json` registra los identificadores retirados del catálogo por el propietario. La revisión diaria y la validación de propuestas los excluyen aunque exista una publicación estable nueva. Retirar una app no elimina su proyecto ni sus versiones originales. Para reincorporarla, primero revisa y elimina su exclusión, y sigue el procedimiento de alta habitual.
+
 ## Una PR y un comando
 
 La rama reservada `bot/actualizaciones` agrupa todas las aplicaciones pendientes en `propuestas.json`. El flujo reutiliza la PR abierta, evita cambios idénticos y conserva las ediciones firmadas. Si no hay propuestas, no crea una PR. La rama puede actualizarse cuando aparezcan nuevas versiones. Revisa el resumen que muestra tu terminal antes de aprobar.

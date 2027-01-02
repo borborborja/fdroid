@@ -6,13 +6,6 @@
     "signer": "86aba812e082a4af2065acc8b30dff3162cf4fd2cf1dd45970f31b43f0fb4d0c",
     "tag": "micaOS-v1.0.0"
   },
-  "cat.plou": {
-    "asset": "plou-1.2.1.apk",
-    "project": "plou",
-    "sha256": "f9f5398a2fa75740a576f8ba8f22dd23cc9a05bfe8a878d74de826ca03c31193",
-    "signer": "3a283480f35a021ddd966f5ef1edc03b547625cd175c8d5747777367e2b70008",
-    "tag": "v1.2.1"
-  },
   "cat.quinapro.android": {
     "asset": "QuinaPro-v1.7.apk",
     "project": "quinapro",
@@ -282,27 +275,6 @@
       "tag": "v1.18.0"
     }
   },
-  "com.borja.langtooldroid": {
-    "asset": "app-release.apk",
-    "project": "langtooldroid",
-    "sha256": "35d4daf37fb38f922584e71518995a692e6522a87585987a73d3e96930cf3cf7",
-    "signer": "6629729b5692cb612d9a10b62c0d7cd097f60441fc2a7ce75a1294773790ae13",
-    "tag": "v0.1.10"
-  },
-  "com.deskpad.app": {
-    "asset": "deskpad-v0.1.1.apk",
-    "project": "deskpad",
-    "sha256": "42244f984f36f114bb205492e9b7c4036c68f4bfb39c60dffc7fedf2c8c5d928",
-    "signer": "dc338e32d97ceaa0ecfee96b2b5c0a4eb971abe71e70f74620068187d60f8044",
-    "tag": "v0.1.1"
-  },
-  "com.endurainbridge": {
-    "asset": "Endurain-Bridge.apk",
-    "project": "opentracks-endurain",
-    "sha256": "620fabf74589f7427ac883495dba8337fe240ac84161aeb4db9475f6d52c6c12",
-    "signer": "bedb1a6f30444e51d803bde29e9d9a45815a3948f7a8776f04b52f9d2d793796",
-    "tag": "v0.1.9"
-  },
   "com.gravo.grabadora": {
     "asset": "grabadora-v1.3.0.apk",
     "project": "gravo",
@@ -323,6 +295,13 @@
     "sha256": "5e8722fbea6ae9765d6141569d2a1994e2157107cd5c470766430926b7a18ff6",
     "signer": "bf01d6940a170e13c7ce673fea31813d6361b76c128d24e91ac3840fc0fb46d3",
     "tag": "v0.30.2"
+  },
+  "io.github.borborborja.branca": {
+    "asset": "Branca-1.0.0.apk",
+    "project": "gramps-web-mobile",
+    "sha256": "6eec56a9ae8d77b0479e1aec6ac010723cab8a0be9126f95fcaa7efee0b74093",
+    "signer": "3392e62fa96ef55fc41dd573f928e9e1f83d4f1c5b2cba0e80c5d6b79f2a6e05",
+    "tag": "v1.0.0"
   },
   "io.github.borborborja.clawtempo": {
     "asset": "ClawTempo-1.6.0-wear.apk",
@@ -346,12 +325,20 @@
     "signer": "433610b1881dc2020e3acc4401d136ecf120d7077cc744d259cf64f5224ddadf",
     "tag": "negative-vibes-v0.1.0"
   },
-  "me.ollomi.app": {
-    "asset": "ollomi.apk",
-    "project": "ollomi",
-    "sha256": "ea723084b7bf52efb11e18f4199431cd24d5756301407a660488ce8813af5b41",
-    "signer": "04391a47bf5fb1cd0626fb5624272caff6a004ce8627fd9de623f7d81d7127d2",
-    "tag": "v1.1.11"
+  "io.github.borborborja.niupals": {
+    "asset": "NiuPals-0.4.0-android.apk",
+    "project": "fdroid",
+    "sha256": "cff1a260dad971f3bc58545ce0a361a93d22417b84922a3cd39cc72a5c4349b3",
+    "signer": "517fc1a432b483d9d189b8f967e1eec52a2b47b553621e7736e466cc43eb5d8a",
+    "tag": "niupals-v0.4.0",
+    "wear": {
+      "asset": "NiuPals-0.4.0-wear.apk",
+      "device": "Wear OS",
+      "project": "fdroid",
+      "sha256": "c332ad6375b39eb50e7c1dfe35b2cb884216e8fd724005d5d3266ac7bb937d4f",
+      "signer": "517fc1a432b483d9d189b8f967e1eec52a2b47b553621e7736e466cc43eb5d8a",
+      "tag": "niupals-v0.4.0"
+    }
   },
   "net.micapum.neopen": {
     "asset": "neopen.apk",
