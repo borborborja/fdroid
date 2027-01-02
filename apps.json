@@ -296,6 +296,13 @@
     "signer": "bf01d6940a170e13c7ce673fea31813d6361b76c128d24e91ac3840fc0fb46d3",
     "tag": "v0.30.2"
   },
+  "io.github.borborborja.branca": {
+    "asset": "Branca-1.0.0.apk",
+    "project": "gramps-web-mobile",
+    "sha256": "6eec56a9ae8d77b0479e1aec6ac010723cab8a0be9126f95fcaa7efee0b74093",
+    "signer": "3392e62fa96ef55fc41dd573f928e9e1f83d4f1c5b2cba0e80c5d6b79f2a6e05",
+    "tag": "v1.0.0"
+  },
   "io.github.borborborja.clawtempo": {
     "asset": "ClawTempo-1.6.0-wear.apk",
     "device": "Wear OS",
