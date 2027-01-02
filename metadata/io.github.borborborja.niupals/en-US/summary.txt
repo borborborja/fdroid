@@ -1,1 +1,1 @@
-Talk to OpenClaw and Hermes on your phone or Wear OS watch.
+Use OpenClaw, Hermes, Ollama and more agents on Android and Wear OS.
